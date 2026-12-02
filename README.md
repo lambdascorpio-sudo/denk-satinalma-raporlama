@@ -2,14 +2,24 @@
 
 ERP'nizden aldığınız satınalma dökümlerini (Excel ya da CSV) tek yerde toplayıp anlaşılır raporlara çeviren,
 kendi bilgisayarınızda çalışan ücretsiz bir program. Sipariş, talep, teklif ve fatura verisinden tedarikçi,
-ürün, fiyat, teslim süresi ve tasarruf raporları çıkarır. Eksik veri "veri yok" diye gösterilir, sıfır gibi
-hesaba katılmaz.
+ürün, fiyat, teslim süresi ve tasarruf raporları çıkarır.
 
-- İnternet gerekmez; verileriniz kendi bilgisayarınızda kalır.
-- Telefon ve tablette de çalışır (ofis kullanımında).
-- Geliştiren: Sercan Başar · Sürüm 1.0.0
+**Neler yapıyor**
 
-<!-- Ekran görüntüleri: docs/ekran/ (eklenecek) -->
+- Teklifsiz sipariş, bölünmüş alım, mükerrer fatura, fiyat ve kur sapması gibi 19 kontrolü otomatik yapıyor.
+- Tedarikçi, ürün ve teklif mukayesesi tek ekranda.
+- Tedarikçinin karnesi, fiyat geçmişi ve açık siparişleri aynı yerde.
+- Fiyat, vade, teslim ve harcama analizleri çıkarıyor.
+- 53 hazır raporu; dün, geçen hafta, geçen ay ya da bu çeyrek gibi dönemlerle, istediğin gün ve saatte ekibin
+  önüne düşürüyor.
+
+İnternet gerekmez; verileriniz kendi bilgisayarınızda kalır. Telefon ve tablette de çalışır (ofis kullanımında).
+Geliştiren: Sercan Başar · Sürüm 1.0.0
+
+| | |
+|---|---|
+| ![Harcama özeti ve paranın yolu](docs/ekran/ekran-01.png) | ![Gözden kaçan kontroller](docs/ekran/ekran-02.png) |
+| ![Kaydın arkası](docs/ekran/ekran-03.png) | ![Analizler](docs/ekran/ekran-04.png) |
 
 ## Kurulum (Windows 10 / 11, 64 bit)
 
