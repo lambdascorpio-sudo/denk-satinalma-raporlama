@@ -31,6 +31,8 @@ jobs:
       - run: npm run build
   e2e:
     # Tur 18E5: kalıcı tarayıcı testleri (Playwright, Chromium). Uydurma veriyle kendi sunucusunu kurar (web/e2e/sunucu_e2e.py).
+    # Açık depoda koşmaz: 605 tarayıcı testi 20 dakikayı aşıyor, piksel ölçülü olanlar Linux yazı tipleriyle şaşıyor; yerelde (Windows) koşulur.
+    if: github.repository != 'lambdascorpio-sudo/denk-satinalma-raporlama'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     defaults:

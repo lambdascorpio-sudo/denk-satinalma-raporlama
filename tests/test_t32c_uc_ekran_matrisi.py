@@ -33,6 +33,8 @@ def XL(ekranlar):
 BEKLENEN = {
     "GET /api/auth/me": ORTAK,
     "GET /api/auth/ekranlar": ORTAK,
+    "GET /api/auth/kurulum": ORTAK,            # Tur 94-C: ilk açılış kurulumu, oturumsuz
+    "GET /api/surum": ORTAK,                   # Tur 94-B: sürüm ucu, veri taşımaz
     "GET /api/orders/": {'risk', 'siparisler'},
     "GET /api/orders/types/list": {'siparisler'},
     "GET /api/orders/items": {'siparisler'},

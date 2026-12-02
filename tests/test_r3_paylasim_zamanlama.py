@@ -459,8 +459,12 @@ def test_budama_eski_kayit_ve_dosyasini_siler(kur, monkeypatch):
 
 def test_dosya_yolu_klasor_disina_cikamaz():
     assert P.dosya_yolu("../procurement.db") is None
-    assert P.dosya_yolu("..\\x.xlsx") is None
     assert P.dosya_yolu(None) is None
+
+
+@pytest.mark.skipif(os.name != "nt", reason="Windows yolu: ters eğik çizgi yalnız Windows'ta ayırıcı (program yalnız Windows)")
+def test_dosya_yolu_ters_bolu_ile_klasor_disina_cikamaz():
+    assert P.dosya_yolu("..\\x.xlsx") is None
 
 
 # ═══ 6. Yeni uçlar firma-yetki gezgininde ═════════════════════════════════════════════════════════════════════════

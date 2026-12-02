@@ -56,6 +56,7 @@ def test_ortam_degiskeni_ini_yi_ezer(tmp_path, monkeypatch):
     assert config.veri_klasoru_coz() == (str(tmp_path / "ortam-veri"), "ortam")
 
 
+@pytest.mark.skipif(os.name != "nt", reason="Windows yolu: %DEGISKEN% açılımı yalnız Windows'ta (program yalnız Windows)")
 def test_ini_ortam_degiskeni_acilir_goreli_yol_programa_gore(tmp_path, monkeypatch):
     monkeypatch.setenv("DENK_T94B_KOK", str(tmp_path))
     _ini("[program]\nveri_klasoru = %DENK_T94B_KOK%\\Denk Satınalma Raporlama\n")
@@ -264,6 +265,7 @@ def test_port_ini_den_okunur():
         config.yukle()
 
 
+@pytest.mark.skipif(os.name != "nt", reason="Windows yolu: C:\\Veri yalnız Windows'ta mutlak (program yalnız Windows)")
 def test_ayarlar_yayin_yazimi_program_bolumunu_korur():
     _ini("[program]\nport = 9124\nveri_klasoru = C:\\Veri\n")
     config.ini_yaz("ozel-ag")

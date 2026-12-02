@@ -47,6 +47,7 @@ def _tmp_engelli(monkeypatch, yazma_hatasi=False):
     monkeypatch.setattr(config, "open", sahte, raising=False)
 
 
+@pytest.mark.skipif(os.name != "nt", reason="Windows yolu: C:\\Veri yalnız Windows'ta mutlak (program yalnız Windows)")
 def test_tmp_acilamazsa_yerinde_yazar(ini, monkeypatch, tmp_path):
     monkeypatch.delenv("DENK_VERI", raising=False)
     with monkeypatch.context() as m:

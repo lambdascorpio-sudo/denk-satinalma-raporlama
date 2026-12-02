@@ -608,13 +608,13 @@ ISIT_KAPSAM_EN_COK = 6
 
 
 def kullanici_kapsamlari(conn, en_cok: int) -> List[Tuple[Optional[FrozenSet[int]], tuple, Any]]:
-    """Etkin kullanıcıların farklı (izinli firmalar, sütun kuralları) kapsamları — tam kapsam (None, ()) ve boş firma
+    """Etkin kullanıcıların farklı (izinli firmalar, sütun kuralları) kapsamları — tam kapsam (None, (), None) ve boş firma
     kümesi (hiçbir veri) hariç; son oturumu en yeni olan önce, en çok `en_cok`. Profili atanmamış kullanıcı
     atlanır (göç yazımı ısıtmada yapılmaz; ilk isteğinde kendi kurar). Kapsam yetki_profili.kullanici_etkin'den —
     isteğin firma_kapsami'nın kullandığı TEK kaynak; anahtar normalleştirmesi database.gecici_kapsam ile aynı."""
     from app import yetki_profili
     from app.database import sutun_kurallari_normalle
-    out, gorulen = [], {(None, ())}
+    out, gorulen = [], {(None, (), None)}                                  # tam kapsam (Tur 77: tesis üçüncü parça)
     for r in conn.execute(
             "SELECT u.id FROM main.users u LEFT JOIN main.sessions s ON s.user_id = u.id "
             "WHERE u.is_active = 1 AND u.profile_id IS NOT NULL "
