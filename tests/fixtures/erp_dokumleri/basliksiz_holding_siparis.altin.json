@@ -1,0 +1,38 @@
+{
+ "dosya": "basliksiz_holding_siparis.xlsx",
+ "veri_turu": "orders",
+ "satir": 400,
+ "esleme": {
+  "company_code": "Sütun 1",
+  "company_name": "Sütun 2",
+  "order_no": "Sütun 3",
+  "malzeme_grubu": "Sütun 4",
+  "approval_date": "Sütun 5",
+  "product_code": "Sütun 6",
+  "product_name": "Sütun 7",
+  "quantity": "Sütun 8",
+  "unit": "Sütun 9",
+  "unit_price": "Sütun 10",
+  "currency": "Sütun 11",
+  "amount_excl_tax": "Sütun 12",
+  "supplier_name": "Sütun 13",
+  "supplier_vkn": "Sütun 14"
+ },
+ "basliksiz": true,
+ "ilk_satir": [
+  "2",
+  "Uyd Holding A.Ş.",
+  "01UYD-SAT-1429",
+  "Filtre",
+  "2024-06-21",
+  "P0001",
+  "Filtre Kartuş 18",
+  "600.0",
+  "ADET",
+  "26.85",
+  "EUR",
+  "16110.0",
+  "Uyd Özgür Teknik Tic. A.Ş.",
+  "8942062047"
+ ]
+}

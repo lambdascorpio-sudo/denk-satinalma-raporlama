@@ -1,0 +1,625 @@
+/* Mesaj 40 (Tur 52 P0) — tek tasarım dili: PageFrame · ActionBar · Tabs · CompactTable · KpiTile ekleri · Answer ·
+   InfoHint · EmptyState · ErrorState · Skeleton layout. YALNIZ mevcut tokenlar (tokens.css); sabit yükseklik yok,
+   iç dikey kaydırma yok (tek istisna çekmece gövdesi — Drawer'ın kendi kuralı). İş alanı kelimesi yok. */
+
+/* ── PageFrame ──────────────────────────────────────────────────────────────────────────────────── */
+.dui-pageframe {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dui-main-gap);
+  min-width: 0;
+}
+.dui-pageframe__bas--std {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--dui-space-3);
+  min-height: var(--dui-pagerow-h);
+}
+.dui-pageframe__ad {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dui-space-1);
+  min-width: 0;
+  flex: 1 1 auto;
+}
+.dui-pageframe__yol {
+  color: var(--dui-color-text-3);
+  font-size: var(--dui-type-small);
+}
+.dui-pageframe__bas--std .dui-pageframe__baslik {
+  margin: 0;
+  font-size: var(--dui-type-title);
+  font-weight: 600;
+}
+.dui-pageframe__amac {
+  margin: 0;
+  color: var(--dui-color-text-2);
+  font-size: var(--dui-type-body);
+}
+.dui-pageframe__eylemler {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--dui-space-2);
+}
+/* belge yoğunluğunda baş satırı (yol + başlık + eylem çubuğu) üst çubuğun altına yapışır; tablo başı onun altına */
+@media screen {
+  .dui-pageframe--belge {
+    --dui-tablo-ust: calc(var(--dui-sticky-top, 0px) + var(--dui-pageframe-bas-h, 0px));
+  }
+  .dui-pageframe--belge > .dui-pageframe__bas--std {
+    position: sticky;
+    top: var(--dui-sticky-top, 0px);
+    z-index: 4;
+    background: var(--dui-color-bg);
+  }
+}
+.dui-pageframe__iki {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: var(--dui-space-4);
+  align-items: start;
+}
+@media (max-width: 1023px) {
+  .dui-pageframe__iki {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ── ActionBar ──────────────────────────────────────────────────────────────────────────────────── */
+.dui-actionbar {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--dui-space-1);
+  position: relative;
+}
+.dui-actionbar .dui-eylem-cubugu__yuva {
+  position: relative;
+}
+.dui-eylem--tehlikeli {
+  color: var(--dui-color-danger);
+}
+.dui-eylem--basili {
+  border-color: var(--dui-color-accent);
+  color: var(--dui-color-accent);
+  background: var(--dui-color-accent-tint);
+}
+.dui-actionbar__kapsam {
+  position: absolute;
+  top: calc(100% + var(--dui-space-1));
+  left: 0;
+  z-index: 20;
+  min-width: max-content;
+}
+@media (pointer: coarse) {
+  .dui-actionbar .dui-btn {
+    min-height: var(--dui-hit-touch);
+  }
+}
+
+/* ── Tabs (kompakt boy sağ yuvası) ─────────────────────────────────────────────────────────────── */
+.dui-otabs__end {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--dui-space-2);
+}
+
+/* ── CompactTable ───────────────────────────────────────────────────────────────────────────────── */
+.dui-compact {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dui-space-1);
+  min-width: 0;
+}
+.dui-compact__alt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--dui-space-2);
+  font-size: var(--dui-type-small);
+}
+.dui-compact__tumu {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  color: var(--dui-color-accent);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ── KpiTile ekleri ─────────────────────────────────────────────────────────────────────────────── */
+.dui-kpi__taban,
+.dui-kpi__kaynak {
+  color: var(--dui-color-text-3);
+  font-size: var(--dui-type-small);
+}
+
+/* ── Answer · InfoHint ──────────────────────────────────────────────────────────────────────────── */
+.dui-answer__kismi {
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-warning);
+  border: 1px dashed var(--dui-color-warning);
+  border-radius: var(--dui-radius-pill);
+  padding: 0 var(--dui-space-2);
+  vertical-align: middle;
+}
+.dui-infohint {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--dui-space-1) var(--dui-space-3);
+  margin: 0;
+}
+.dui-infohint dt {
+  color: var(--dui-color-text-3);
+  font-weight: 600;
+}
+.dui-infohint dd {
+  margin: 0;
+}
+
+/* ── EmptyState · ErrorState ────────────────────────────────────────────────────────────────────── */
+.dui-empty-state {
+  display: grid;
+  justify-items: start;
+  gap: var(--dui-space-2);
+  padding: var(--dui-space-4);
+  border: 1px dashed var(--dui-color-line);
+  border-radius: var(--dui-radius-l);
+  background: var(--dui-hatch-bg);
+}
+.dui-empty-state__ikon {
+  color: var(--dui-color-text-3);
+}
+.dui-empty-state__baslik {
+  margin: 0;
+  font-size: var(--dui-type-section);
+  font-weight: 600;
+}
+.dui-empty-state__neden {
+  margin: 0;
+  color: var(--dui-color-text-2);
+}
+.dui-error-state {
+  display: grid;
+  gap: var(--dui-space-2);
+  padding: var(--dui-space-3) var(--dui-space-4);
+  border: 1px solid var(--dui-color-danger);
+  border-radius: var(--dui-radius-l);
+}
+.dui-error-state p {
+  margin: 0;
+}
+.dui-error-state__alt {
+  display: flex;
+  align-items: center;
+  gap: var(--dui-space-3);
+}
+.dui-error-state__kod {
+  color: var(--dui-color-text-3);
+}
+
+/* ── Skeleton layout (son düzenin ölçüsü: tokenlardan) ───────────────────────────────────────────── */
+.dui-skel {
+  display: grid;
+  gap: var(--dui-space-1);
+}
+.dui-skel .dui-skel__parca {
+  display: block;
+  width: 100%;
+  height: var(--dui-type-body);
+}
+.dui-skel--tablo .dui-skel__parca {
+  height: calc(var(--dui-row-h) - var(--dui-space-1));
+}
+.dui-skel--tablo .dui-skel__parca--bas {
+  opacity: 0.6;
+}
+.dui-skel--kpi,
+.dui-skel--kart {
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: var(--dui-space-3);
+}
+.dui-skel--kpi .dui-skel__parca {
+  height: calc(var(--dui-kpistrip-h) - var(--dui-space-4));
+}
+.dui-skel--kart .dui-skel__parca {
+  height: calc(var(--dui-kpistrip-h) * 2);
+}
+.dui-skel--cumle .dui-skel__parca {
+  height: var(--dui-type-sentence);
+  width: 70%;
+}
+.dui-skel--satirlar .dui-skel__parca:last-child {
+  width: 60%;
+}
+
+/* Tur 52a-D: satır / kart içi eylem grubu (eski dui-pagehead__actions'ın sayfa dışı kullanımları) */
+.dui-eylem-grubu {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--dui-space-2);
+}
+
+/* Tur 52a ölçüm (768/412): KPI şeridi kendi içinde yatay kaymaz — sığmayan kart alt satıra iner (M40 A: iç kutu kaymaz;
+   H: telefonda KPI 2 sütun). Tek satıra sığdığında yükseklik eskisi gibi 96 px. */
+.dui-kpistrip {
+  grid-auto-flow: row;
+  grid-template-columns: repeat(auto-fit, minmax(168px, 1fr));
+  overflow-x: visible;
+}
+.dui-ritim > .dui-ritim__kpi {
+  height: auto;
+  min-height: var(--dui-kpistrip-h);
+  overflow: visible;
+}
+@media (max-width: 600px) {
+  .dui-kpistrip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+/* Tur 79 ölçüm (768): 7 kart 4+3 satırında boş yuva kalıyordu (asimetri) — alta inen satır kartları eşit genişlikle doldurur.
+   Taban genişlik ızgarayla aynı (168 px); tek satırda sığınca kartlar eskisi gibi eşit. Telefon 2 sütun ızgarada kalır. */
+@media (min-width: 601px) {
+  .dui-kpistrip {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .dui-kpistrip > * {
+    flex: 1 1 168px;
+  }
+}
+/* Tur 79 etki ölçümü: tek satıra sığmayan şeritte alt satırın 1-2 kartı dev genişliğe şişiyordu (1024: 5+1, tek kart 1000 px).
+   Sığmayan 4-8 kart iki dengeli satıra oturur: 12 sütunluk ızgara, her satır kendi içinde eşit, boş yuva yok. Eşik: n kart × 168 + ara. */
+@media (min-width: 601px) and (max-width: 1423px) {
+  .dui-kpistrip:has(> :nth-child(8):last-child) {
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+  .dui-kpistrip:has(> :nth-child(8):last-child) > * {
+    grid-column: span 3;
+  }
+}
+@media (min-width: 601px) and (max-width: 1247px) {
+  .dui-kpistrip:has(> :nth-child(7):last-child) {
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+  .dui-kpistrip:has(> :nth-child(7):last-child) > * {
+    grid-column: span 3;
+  }
+  .dui-kpistrip:has(> :nth-child(7):last-child) > :nth-child(n + 5) {
+    grid-column: span 4;
+  }
+}
+@media (min-width: 601px) and (max-width: 1071px) {
+  .dui-kpistrip:has(> :nth-child(6):last-child) {
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+  .dui-kpistrip:has(> :nth-child(6):last-child) > * {
+    grid-column: span 4;
+  }
+}
+@media (min-width: 601px) and (max-width: 895px) {
+  .dui-kpistrip:has(> :nth-child(5):last-child) {
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+  .dui-kpistrip:has(> :nth-child(5):last-child) > * {
+    grid-column: span 4;
+  }
+  .dui-kpistrip:has(> :nth-child(5):last-child) > :nth-child(n + 4) {
+    grid-column: span 6;
+  }
+}
+@media (min-width: 601px) and (max-width: 719px) {
+  .dui-kpistrip:has(> :nth-child(4):last-child) {
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+  .dui-kpistrip:has(> :nth-child(4):last-child) > * {
+    grid-column: span 6;
+  }
+}
+/* Tur 52a ölçüm (412): tablo çatısı sonuç satırı telefonda kırılır — uzun not (ör. "tutar yok: …") sayfayı genişletmez */
+@media (max-width: 600px) {
+  .dui-cati .dui-tf-sonuc {
+    white-space: normal;
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+}
+
+/* Tur 52b ölçüm (768): iç kutu kaymaz (M40 A) — akış şeması kutuya ölçeklenir (viewBox var), Analizler alt menüsü
+   sığmayınca alt satıra iner */
+.dui-flow {
+  overflow-x: visible;
+}
+.dui-flow__svg {
+  max-width: 100%;
+  height: auto;
+}
+.dui-subnav,
+.dui-subnav ul {
+  flex-wrap: wrap;
+  row-gap: 0;
+}
+.dui-subnav {
+  overflow-x: visible;
+}
+/* Tur 52b ölçüm (768): kart içindeki seçici satırı (Keşfet "Görünüm") kaymaz, sığmayan seçici alt satıra iner */
+.dui-card > .dui-fbar__items {
+  flex-wrap: wrap;
+  overflow: visible;
+}
+/* Tur 52b ölçüm (412): telefon Özet KPI rayı yana kaymaz — M40 H "telefonda KPI 2 sütun" */
+.dui-kpi-rail {
+  grid-auto-flow: row;
+  grid-auto-columns: auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  overflow-x: visible;
+  scroll-snap-type: none;
+  margin: 0;
+  padding: 2px 0 6px;
+}
+/* Tur 94-E (ekran kuralı 2-3): telefon göstergesi tek satır — ad solda, değer ve fark sağda; kutu değerinden büyük kalmaz */
+.dui-kpi-rail {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  padding: 0;
+}
+.dui-kpi-rail > .dui-kpi {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  column-gap: 8px;
+  padding: 6px 0;
+  border: 0;
+  border-bottom: 1px solid var(--dui-color-line);
+  border-radius: 0;
+  background: none;
+}
+.dui-kpi-rail > .dui-kpi > .dui-kpi__head {
+  grid-column: 1;
+  justify-content: flex-start;
+  min-width: 0;
+}
+.dui-kpi-rail .dui-kpi__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dui-kpi-rail > .dui-kpi > .dui-kpi__value {
+  grid-column: 2;
+  font-size: 18px;
+  min-height: 0;
+  white-space: nowrap;
+}
+.dui-kpi-rail .dui-kpi__unit {
+  font-size: 14px;
+}
+.dui-kpi-rail .dui-kpi__ghost {
+  display: none;
+}
+.dui-kpi-rail > .dui-kpi > :not(.dui-kpi__head):not(.dui-kpi__value) {
+  grid-column: 3;
+  grid-row: 1;
+  white-space: nowrap;
+}
+
+/* Tur 52b ölçüm (412/768): pano satırındaki KPI kutuları tablet+telefonda tek sütuna düşmez — M40 H "telefonda KPI 2 sütun" */
+@media (max-width: 1023px) {
+  .dui-pano .dui-pano__satir.dui-pano__satir > .dui-kpi:nth-child(n) {
+    grid-column: span 6;
+  }
+}
+
+/* ── Tur 54 — sıkışık sayfa (karar: "kocaman başlık, altına yazı, altına KPI… bu kadar uzatma") ─────────────────────
+   Liste ve pano yoğunluğunda başlık + amaç görsel olarak çizilmez (PageFrame: h1/amaç .dui-sr). Eylemler kendi satırını
+   açmaz: süzgeç satırının (arama + sekmeler) ya da sekme satırının SAĞ ucuna girer; yoksa dış uç (Analizler alt sekme
+   satırı) ya da cevap cümlesinin sağı. Sıra: [arama+sekmeler+eylemler] → [KPI] → [bulgu + tablo araçları] → tablo. */
+.dui-pageframe--liste {
+  gap: var(--dui-space-2);
+}
+.dui-pageframe__suzgec,
+.dui-pageframe__sekmeler {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--dui-space-2);
+  min-width: 0;
+}
+.dui-pageframe__suzgec > *,
+.dui-pageframe__sekmeler > * {
+  max-width: 100%;
+}
+.dui-pageframe__sekmeler > :not(.dui-pageframe__eylemler) {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.dui-pageframe__suzgec > .dui-pageframe__eylemler,
+.dui-pageframe__sekmeler > .dui-pageframe__eylemler {
+  margin-left: auto;
+}
+/* süzgeç satırında kendi satırını isteyen öğe (ör. Raporlar konu çipleri): eylemlerden SONRA, tam satır, sarar */
+.dui-pageframe__tamsatir {
+  order: 1;
+  flex: 1 0 100%;
+  min-width: 0;
+}
+/* dış uç (Analizler alt sekme satırının sağı) ve cevap cümlesinin sağı */
+.dui-subnav__uc {
+  margin-left: auto;
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--dui-space-2);
+}
+.dui-subnav__uc:empty,
+.dui-decision__uc:empty,
+.dui-ritim__arac:empty {
+  display: none;
+}
+.dui-subnav + .dui-pageframe {
+  margin-top: calc(var(--dui-space-2) - var(--dui-main-gap));
+}
+.dui-decision__satir {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--dui-space-3);
+  min-width: 0;
+}
+.dui-decision__cevap {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.dui-decision__uc {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--dui-space-2);
+}
+/* bulgu satırı: solda cümle, sağda sayfanın ilk tablosunun çatısı (sayım · Görünüm · Filtre ekle · indir · Sütunlar);
+   sığmazsa çatı alt satıra iner (yükseklik içerikten — 36 px yalnız tek satır) */
+.dui-ritim__satir {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--dui-space-3);
+  row-gap: 0;
+  min-width: 0;
+}
+.dui-ritim > .dui-ritim__satir {
+  height: auto;
+  min-height: var(--dui-findrow-h);
+}
+.dui-ritim__satir > .dui-ritim__sol {
+  flex: 1 1 240px;
+}
+.dui-ritim__arac {
+  flex: 0 1 auto;
+  min-width: 0;
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+.dui-ritim__arac > .dui-cati {
+  flex: 1 1 auto;
+  min-height: var(--dui-findrow-h);
+  padding: 0;
+  border-bottom: 0;
+}
+/* Tur 56 — TEK araç satırı: [süzgeç: segment + arama] [bulgu cümlesi, kalan genişlik] [çatı] [⋯]. Bulgu cümlesi
+   satırı itmez (taban 12rem): sığmazsa tek satır üç nokta (FindingRow ipucu tam metni taşır); yer kalmayınca alta iner. */
+.dui-ritim__bas,
+.dui-ritim__son {
+  flex: none;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  min-height: var(--dui-findrow-h);
+}
+.dui-ritim__bas:empty,
+.dui-ritim__son:empty {
+  display: none;
+}
+.dui-ritim__satir > .dui-ritim__bas ~ .dui-ritim__sol {
+  flex: 1 1 12rem;
+}
+.dui-ritim__son {
+  margin-left: auto;
+}
+.dui-ritim__arac:not(:empty) + .dui-ritim__son {
+  margin-left: 0;
+}
+.dui-pageframe__suzgec--satir {
+  flex-wrap: nowrap;
+}
+.dui-pageframe__suzgec--satir > .dui-input {
+  width: 16rem;
+  max-width: 100%;
+}
+/* KAPI 1366 ölçümü (Siparişler: "⋯" tek başına 2. satıra düşüyordu): ≥1024 px araç satırı SARMAZ. Yer bulgu cümlesinden,
+   sonra çatının sol metninden ("N sütun gizli · göster", filtre çipleri: tek satır, üç nokta, tam metin ipucunda) ve arama
+   kutusundan açılır; düğmeler, sayaç ve "⋯" daralmaz. Sarma yalnız <1024. */
+@media (min-width: 1024px) {
+  .dui-ritim__satir,
+  .dui-ritim > .dui-ritim__satir {
+    flex-wrap: nowrap;
+  }
+  .dui-ritim__satir > .dui-ritim__bas ~ .dui-ritim__sol,
+  .dui-ritim__satir > .dui-ritim__sol {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .dui-ritim__bas {
+    flex: 0 1 auto;
+  }
+  .dui-ritim__bas .dui-pageframe__suzgec--satir > .dui-input {
+    flex: 0 1 16rem;
+    width: auto;
+    min-width: 8rem;
+  }
+  .dui-ritim__arac {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+  .dui-ritim__arac > .dui-cati,
+  .dui-ritim__arac .dui-cati__sol {
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+  .dui-ritim__arac .dui-cati__sol {
+    flex: 0 1 auto;
+    overflow: hidden;
+  }
+  .dui-ritim__arac .dui-cati__sol > * {
+    flex: none;
+  }
+  .dui-ritim__arac .dui-cati__sol > .dui-cati__not {
+    display: inline-block;
+    flex: 0 1 auto;
+    min-width: 2.5rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    line-height: 26px;
+  }
+  .dui-ritim__arac .dui-cati__sag,
+  .dui-ritim__son {
+    flex: none;
+  }
+}
+@media (max-width: 767px) {
+  /* telefon: araç satırı sarar; süzgeç kendi satırında tam genişlik, arama kalan genişliği alır */
+  .dui-ritim__bas {
+    flex: 1 0 100%;
+  }
+  .dui-pageframe__suzgec--satir {
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+  }
+  .dui-pageframe__suzgec--satir > .dui-input {
+    flex: 1 1 10rem;
+    width: auto;
+  }
+}
+/* süzgeç satırındaki araç grubu (ör. Raporlar: görünüm + arama) kalan genişliği alır, sığmayınca sarar — öğeler üst üste
+   binmez */
+.dui-pageframe__suzgec > .dui-rk-arac {
+  flex: 1 1 360px;
+  min-width: 0;
+}

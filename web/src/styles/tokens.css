@@ -1,0 +1,21 @@
+/*
+ * Eski iskelet değişken adları → Denk UI tokenları (src/ui/tokens.css). Renk/ölçü değeri BURADA YOK;
+ * yalnız henüz Denk UI'ye taşınmamış ekranlar (giriş, ham veri görünümleri) eski adları kullandığı için köprü.
+ */
+:root {
+  --font-body: var(--dui-font);
+  --font-num: var(--dui-font-num);
+  --c-bg: var(--dui-color-bg);
+  --c-surface: var(--dui-color-surface);
+  --c-text: var(--dui-color-text);
+  --c-muted: var(--dui-color-text-3);
+  --c-border: var(--dui-color-line);
+  --c-focus: var(--dui-color-accent);
+  --c-error: var(--dui-color-danger);
+  --space-1: var(--dui-space-1);
+  --space-2: var(--dui-space-2);
+  --space-3: var(--dui-space-3);
+  --space-4: var(--dui-space-4);
+  --space-6: var(--dui-space-6);
+  --radius: var(--dui-radius-l);
+}

@@ -1,0 +1,2318 @@
+{
+ "_not": "Mesaj 30 — TEK eşitlik fikstürü (G3 + G2 birleşik). UYDURMA veri. Her küme kendi satırları + sütunlarıyla; beklenen = sunucu (tablo_filtre) çıktısı. pytest tests/test_tablo_filtre_istemci_esitlik.py sunucuyu, vitest m30y3-istemci-kural istemciyi (ui/tabloKurali.ts) AYNI beklenene bağlar. anahtar_ornekleri: ekran satirAnahtari = sunucu export.satir_anahtari (pytest test_tf_istemci_esitlik + vitest m30-istemci-filtre).",
+ "kumeler": [
+  {
+   "ad": "G3",
+   "ref": "2024-06-15",
+   "sutunlar": [
+    {
+     "anahtar": "ad",
+     "tur": "metin"
+    },
+    {
+     "anahtar": "kod",
+     "tur": "metin"
+    },
+    {
+     "anahtar": "durum",
+     "tur": "durum"
+    },
+    {
+     "anahtar": "tutar",
+     "tur": "sayi"
+    },
+    {
+     "anahtar": "tl",
+     "tur": "para",
+     "kur_yok": "ky"
+    },
+    {
+     "anahtar": "tarih",
+     "tur": "tarih"
+    },
+    {
+     "anahtar": "aktif",
+     "tur": "evet_hayir"
+    }
+   ],
+   "satirlar": [
+    {
+     "id": 1,
+     "ad": "Çamkıya Uyd Ltd",
+     "kod": "PO-0012",
+     "durum": "acik",
+     "tutar": 1000,
+     "tl": 1500.5,
+     "ky": 0,
+     "tarih": "2024-06-03",
+     "aktif": "Evet"
+    },
+    {
+     "id": 2,
+     "ad": "  ÇAMKIYA uyd ltd ",
+     "kod": "po 0012",
+     "durum": "kapandi",
+     "tutar": "1.234,5",
+     "tl": null,
+     "ky": 1,
+     "tarih": "2024-05-20 10:30:00",
+     "aktif": "hayır"
+    },
+    {
+     "id": 3,
+     "ad": "Deniz Uyd AŞ",
+     "kod": "X/77",
+     "durum": "iptal",
+     "tutar": "1e3",
+     "tl": 500,
+     "ky": 0,
+     "tarih": "2023-12-31",
+     "aktif": "1"
+    },
+    {
+     "id": 4,
+     "ad": null,
+     "kod": "",
+     "durum": null,
+     "tutar": null,
+     "tl": null,
+     "ky": 0,
+     "tarih": "1975-01-01",
+     "aktif": null
+    },
+    {
+     "id": 5,
+     "ad": "",
+     "kod": " Z-1 ",
+     "durum": "acik",
+     "tutar": "inf",
+     "tl": "abc",
+     "ky": 0,
+     "tarih": "2024-02-30",
+     "aktif": "0"
+    },
+    {
+     "id": 6,
+     "ad": "İzmir Uyd",
+     "kod": "izmir",
+     "durum": "Açık",
+     "tutar": -50,
+     "tl": 0,
+     "ky": 0,
+     "tarih": "2024-04-01",
+     "aktif": "var"
+    },
+    {
+     "id": 7,
+     "ad": "Işık Uyd",
+     "kod": "ISIK",
+     "durum": "acik",
+     "tutar": 99.99,
+     "tl": 12000000,
+     "ky": 0,
+     "tarih": "2024-06-15",
+     "aktif": true
+    },
+    {
+     "id": 8,
+     "ad": "Deniz Uyd AŞ",
+     "kod": "x-77",
+     "durum": "kapandi",
+     "tutar": 5000,
+     "tl": 5000,
+     "ky": 0,
+     "tarih": "2024-06-16",
+     "aktif": 0
+    },
+    {
+     "id": 9,
+     "ad": "Ölçü Uyd",
+     "kod": "Öl.Çü",
+     "durum": "",
+     "tutar": "12,75",
+     "tl": 250000,
+     "ky": null,
+     "tarih": "2023-01-10",
+     "aktif": "hayir"
+    },
+    {
+     "id": 10,
+     "ad": "çamkıya",
+     "kod": "po-0012",
+     "durum": "acik",
+     "tutar": 0,
+     "tl": -10,
+     "ky": 0,
+     "tarih": "2024-03-31",
+     "aktif": "E"
+    }
+   ],
+   "vakalar": [
+    {
+     "tf": [
+      "ad:icerir:camkiya"
+     ],
+     "beklenen": [
+      1,
+      2,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "ad:icerir:ÇAMKI"
+     ],
+     "beklenen": [
+      1,
+      2,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "ad:baslar:deniz"
+     ],
+     "beklenen": [
+      3,
+      8
+     ]
+    },
+    {
+     "tf": [
+      "ad:esit:camkiya uyd ltd"
+     ],
+     "beklenen": [
+      1,
+      2
+     ]
+    },
+    {
+     "tf": [
+      "ad:esit_degil:camkiya uyd ltd"
+     ],
+     "beklenen": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "ad:in:Çamkıya Uyd Ltd|"
+     ],
+     "beklenen": [
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "tf": [
+      "ad:in:Çamkıya Uyd Ltd"
+     ],
+     "beklenen": [
+      1
+     ]
+    },
+    {
+     "tf": [
+      "ad:nin:Çamkıya Uyd Ltd"
+     ],
+     "beklenen": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "ad:bos:"
+     ],
+     "beklenen": [
+      4,
+      5
+     ]
+    },
+    {
+     "tf": [
+      "ad:dolu:"
+     ],
+     "beklenen": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "ad:icerir:isik"
+     ],
+     "beklenen": [
+      7
+     ]
+    },
+    {
+     "tf": [
+      "ad:icerir:izmir"
+     ],
+     "beklenen": [
+      6
+     ]
+    },
+    {
+     "tf": [
+      "kod:icerir:po 0012"
+     ],
+     "beklenen": [
+      1,
+      2,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "kod:esit:x 77"
+     ],
+     "beklenen": [
+      3,
+      8
+     ]
+    },
+    {
+     "tf": [
+      "kod:in:Z-1"
+     ],
+     "beklenen": [
+      5
+     ]
+    },
+    {
+     "tf": [
+      "kod:baslar:ol"
+     ],
+     "beklenen": [
+      9
+     ]
+    },
+    {
+     "tf": [
+      "durum:in:acik|kapandi"
+     ],
+     "beklenen": [
+      1,
+      2,
+      5,
+      7,
+      8,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "durum:in:|acik"
+     ],
+     "beklenen": [
+      1,
+      4,
+      5,
+      7,
+      9,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "durum:esit:acik"
+     ],
+     "beklenen": [
+      1,
+      5,
+      6,
+      7,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "durum:nin:acik"
+     ],
+     "beklenen": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      9
+     ]
+    },
+    {
+     "tf": [
+      "tutar:gt:1000"
+     ],
+     "beklenen": [
+      2,
+      8
+     ]
+    },
+    {
+     "tf": [
+      "tutar:ge:1000"
+     ],
+     "beklenen": [
+      1,
+      2,
+      3,
+      8
+     ]
+    },
+    {
+     "tf": [
+      "tutar:arasinda:100|2000"
+     ],
+     "beklenen": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "tf": [
+      "tutar:arasinda:2000|100"
+     ],
+     "beklenen": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "tf": [
+      "tutar:in:1234.5"
+     ],
+     "beklenen": [
+      2
+     ]
+    },
+    {
+     "tf": [
+      "tutar:in:1000|"
+     ],
+     "beklenen": [
+      1,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "tf": [
+      "tutar:esit:1000"
+     ],
+     "beklenen": [
+      1,
+      3
+     ]
+    },
+    {
+     "tf": [
+      "tutar:esit_degil:1000"
+     ],
+     "beklenen": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "tutar:le:0"
+     ],
+     "beklenen": [
+      6,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "tutar:lt:12,75"
+     ],
+     "beklenen": [
+      6,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "tutar:bos:"
+     ],
+     "beklenen": [
+      4,
+      5
+     ]
+    },
+    {
+     "tf": [
+      "tutar:dolu:"
+     ],
+     "beklenen": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "tl:gt:0"
+     ],
+     "beklenen": [
+      1,
+      3,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "tf": [
+      "tl:in:(kur yok)"
+     ],
+     "beklenen": [
+      2
+     ]
+    },
+    {
+     "tf": [
+      "tl:nin:(kur yok)"
+     ],
+     "beklenen": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "tl:in:(kur yok)|500"
+     ],
+     "beklenen": [
+      2,
+      3
+     ]
+    },
+    {
+     "tf": [
+      "tl:bos:"
+     ],
+     "beklenen": [
+      4,
+      5
+     ]
+    },
+    {
+     "tf": [
+      "tl:esit_degil:500"
+     ],
+     "beklenen": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "tl:ge:10000000"
+     ],
+     "beklenen": [
+      7
+     ]
+    },
+    {
+     "tf": [
+      "tarih:bu_ay:"
+     ],
+     "beklenen": [
+      1,
+      7,
+      8
+     ]
+    },
+    {
+     "tf": [
+      "tarih:son_30:"
+     ],
+     "beklenen": [
+      1,
+      2,
+      7
+     ]
+    },
+    {
+     "tf": [
+      "tarih:bu_ceyrek:"
+     ],
+     "beklenen": [
+      1,
+      2,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "tf": [
+      "tarih:bu_yil:"
+     ],
+     "beklenen": [
+      1,
+      2,
+      6,
+      7,
+      8,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "tarih:gecen_yil:"
+     ],
+     "beklenen": [
+      3,
+      9
+     ]
+    },
+    {
+     "tf": [
+      "tarih:arasinda:2024-01-01|2024-03-31"
+     ],
+     "beklenen": [
+      10
+     ]
+    },
+    {
+     "tf": [
+      "tarih:ge:2024-06-01"
+     ],
+     "beklenen": [
+      1,
+      7,
+      8
+     ]
+    },
+    {
+     "tf": [
+      "tarih:bos:"
+     ],
+     "beklenen": [
+      4,
+      5
+     ]
+    },
+    {
+     "tf": [
+      "tarih:in:2024-06-03|"
+     ],
+     "beklenen": [
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "tf": [
+      "tarih:esit:2024-05-20"
+     ],
+     "beklenen": [
+      2
+     ]
+    },
+    {
+     "tf": [
+      "aktif:esit:1"
+     ],
+     "beklenen": [
+      1,
+      3,
+      6,
+      7,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "aktif:esit:0"
+     ],
+     "beklenen": [
+      2,
+      5,
+      8,
+      9
+     ]
+    },
+    {
+     "tf": [
+      "aktif:in:0|"
+     ],
+     "beklenen": [
+      2,
+      4,
+      5,
+      8,
+      9
+     ]
+    },
+    {
+     "tf": [
+      "aktif:nin:1"
+     ],
+     "beklenen": [
+      2,
+      4,
+      5,
+      8,
+      9
+     ]
+    },
+    {
+     "tf": [
+      "aktif:bos:"
+     ],
+     "beklenen": [
+      4
+     ]
+    },
+    {
+     "tf": [
+      "ad:icerir:uyd",
+      "tutar:gt:100"
+     ],
+     "beklenen": [
+      1,
+      2,
+      3,
+      8
+     ]
+    },
+    {
+     "tf": [
+      "tutar:lt:100",
+      "tutar:gt:4000"
+     ],
+     "beklenen": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "durum:in:acik",
+      "tl:in:(kur yok)|1500.5",
+      "aktif:dolu:"
+     ],
+     "beklenen": [
+      1
+     ]
+    }
+   ],
+   "degerler": [
+    {
+     "sutun": "ad",
+     "tf": [],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "Deniz Uyd AŞ",
+        "sayi": 2
+       },
+       {
+        "deger": "Işık Uyd",
+        "sayi": 1
+       },
+       {
+        "deger": "ÇAMKIYA uyd ltd",
+        "sayi": 1
+       },
+       {
+        "deger": "Çamkıya Uyd Ltd",
+        "sayi": 1
+       },
+       {
+        "deger": "Ölçü Uyd",
+        "sayi": 1
+       },
+       {
+        "deger": "çamkıya",
+        "sayi": 1
+       },
+       {
+        "deger": "İzmir Uyd",
+        "sayi": 1
+       }
+      ],
+      "bos": 2,
+      "toplam_farkli": 7,
+      "kesik": false
+     }
+    },
+    {
+     "sutun": "ad",
+     "tf": [],
+     "ara": "çam",
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "ÇAMKIYA uyd ltd",
+        "sayi": 1
+       },
+       {
+        "deger": "Çamkıya Uyd Ltd",
+        "sayi": 1
+       },
+       {
+        "deger": "çamkıya",
+        "sayi": 1
+       }
+      ],
+      "bos": 2,
+      "toplam_farkli": 3,
+      "kesik": false
+     }
+    },
+    {
+     "sutun": "kod",
+     "tf": [
+      "durum:in:acik"
+     ],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "ISIK",
+        "sayi": 1
+       },
+       {
+        "deger": "PO-0012",
+        "sayi": 1
+       },
+       {
+        "deger": "Z-1",
+        "sayi": 1
+       },
+       {
+        "deger": "po-0012",
+        "sayi": 1
+       }
+      ],
+      "bos": 0,
+      "toplam_farkli": 4,
+      "kesik": false
+     }
+    },
+    {
+     "sutun": "durum",
+     "tf": [],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "acik",
+        "sayi": 4
+       },
+       {
+        "deger": "kapandi",
+        "sayi": 2
+       },
+       {
+        "deger": "Açık",
+        "sayi": 1
+       },
+       {
+        "deger": "iptal",
+        "sayi": 1
+       }
+      ],
+      "bos": 2,
+      "toplam_farkli": 4,
+      "kesik": false
+     }
+    },
+    {
+     "sutun": "tutar",
+     "tf": [],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "1000",
+        "sayi": 2
+       },
+       {
+        "deger": "-50",
+        "sayi": 1
+       },
+       {
+        "deger": "0",
+        "sayi": 1
+       },
+       {
+        "deger": "12.75",
+        "sayi": 1
+       },
+       {
+        "deger": "1234.5",
+        "sayi": 1
+       },
+       {
+        "deger": "5000",
+        "sayi": 1
+       },
+       {
+        "deger": "99.99",
+        "sayi": 1
+       }
+      ],
+      "bos": 2,
+      "toplam_farkli": 7,
+      "kesik": false,
+      "min": -50.0,
+      "max": 5000.0,
+      "ceyrekler": [
+       9.5625,
+       549.995,
+       1058.625
+      ],
+      "esikler": [
+       10000,
+       100000,
+       1000000,
+       10000000
+      ],
+      "esik_ustu": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "sutun": "tl",
+     "tf": [],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "-10",
+        "sayi": 1
+       },
+       {
+        "deger": "0",
+        "sayi": 1
+       },
+       {
+        "deger": "12000000",
+        "sayi": 1
+       },
+       {
+        "deger": "1500.5",
+        "sayi": 1
+       },
+       {
+        "deger": "250000",
+        "sayi": 1
+       },
+       {
+        "deger": "500",
+        "sayi": 1
+       },
+       {
+        "deger": "5000",
+        "sayi": 1
+       }
+      ],
+      "bos": 2,
+      "toplam_farkli": 7,
+      "kesik": false,
+      "min": -10.0,
+      "max": 12000000.0,
+      "ceyrekler": [
+       250.0,
+       1500.5,
+       127500.0
+      ],
+      "esikler": [
+       10000,
+       100000,
+       1000000,
+       10000000
+      ],
+      "esik_ustu": [
+       2,
+       2,
+       1,
+       1
+      ],
+      "kur_yok": 1
+     }
+    },
+    {
+     "sutun": "tl",
+     "tf": [
+      "aktif:esit:1"
+     ],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "-10",
+        "sayi": 1
+       },
+       {
+        "deger": "0",
+        "sayi": 1
+       },
+       {
+        "deger": "12000000",
+        "sayi": 1
+       },
+       {
+        "deger": "1500.5",
+        "sayi": 1
+       },
+       {
+        "deger": "500",
+        "sayi": 1
+       }
+      ],
+      "bos": 0,
+      "toplam_farkli": 5,
+      "kesik": false,
+      "min": -10.0,
+      "max": 12000000.0,
+      "ceyrekler": [
+       0.0,
+       500.0,
+       1500.5
+      ],
+      "esikler": [
+       10000,
+       100000,
+       1000000,
+       10000000
+      ],
+      "esik_ustu": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "kur_yok": 0
+     }
+    },
+    {
+     "sutun": "tarih",
+     "tf": [],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "2023-01-10",
+        "sayi": 1
+       },
+       {
+        "deger": "2023-12-31",
+        "sayi": 1
+       },
+       {
+        "deger": "2024-03-31",
+        "sayi": 1
+       },
+       {
+        "deger": "2024-04-01",
+        "sayi": 1
+       },
+       {
+        "deger": "2024-05-20",
+        "sayi": 1
+       },
+       {
+        "deger": "2024-06-03",
+        "sayi": 1
+       },
+       {
+        "deger": "2024-06-15",
+        "sayi": 1
+       },
+       {
+        "deger": "2024-06-16",
+        "sayi": 1
+       }
+      ],
+      "bos": 2,
+      "toplam_farkli": 8,
+      "kesik": false
+     }
+    },
+    {
+     "sutun": "aktif",
+     "tf": [],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "1",
+        "ad": "Evet",
+        "sayi": 5
+       },
+       {
+        "deger": "0",
+        "ad": "Hayır",
+        "sayi": 4
+       }
+      ],
+      "bos": 1,
+      "toplam_farkli": 2,
+      "kesik": false
+     }
+    },
+    {
+     "sutun": "aktif",
+     "tf": [],
+     "ara": "ev",
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "1",
+        "ad": "Evet",
+        "sayi": 5
+       }
+      ],
+      "bos": 1,
+      "toplam_farkli": 1,
+      "kesik": false
+     }
+    }
+   ]
+  },
+  {
+   "ad": "G2",
+   "ref": "2026-10-04",
+   "sutunlar": [
+    {
+     "anahtar": "ad",
+     "tur": "metin"
+    },
+    {
+     "anahtar": "durum",
+     "tur": "durum"
+    },
+    {
+     "anahtar": "adet",
+     "tur": "sayi"
+    },
+    {
+     "anahtar": "tutar",
+     "tur": "para",
+     "kur_yok": "kur_yok"
+    },
+    {
+     "anahtar": "tarih",
+     "tur": "tarih"
+    },
+    {
+     "anahtar": "aktif",
+     "tur": "evet_hayir"
+    }
+   ],
+   "satirlar": [
+    {
+     "id": "1",
+     "ad": "İstanbul Çamkıya A.Ş.",
+     "durum": "Açık",
+     "adet": 10,
+     "tutar": 1500.5,
+     "kur_yok": 0,
+     "tarih": "2026-10-01",
+     "aktif": 1
+    },
+    {
+     "id": "2",
+     "ad": "ISTANBUL camkiya",
+     "durum": "Kapandı",
+     "adet": 2.5,
+     "tutar": 250000,
+     "kur_yok": 0,
+     "tarih": "2026-09-10",
+     "aktif": 0
+    },
+    {
+     "id": "3",
+     "ad": "  Ankara  ",
+     "durum": "Açık",
+     "adet": "1.234,5",
+     "tutar": 99,
+     "kur_yok": 1,
+     "tarih": "2025-03-15",
+     "aktif": "evet"
+    },
+    {
+     "id": "4",
+     "ad": null,
+     "durum": "",
+     "adet": null,
+     "tutar": null,
+     "kur_yok": 0,
+     "tarih": "1975-01-01",
+     "aktif": null
+    },
+    {
+     "id": "5",
+     "ad": "PO-0012 İzmir",
+     "durum": "İptal",
+     "adet": 0,
+     "tutar": "12000000",
+     "kur_yok": 0,
+     "tarih": "2026-07-02T10:00:00",
+     "aktif": "hayır"
+    },
+    {
+     "id": "6",
+     "ad": "ıgdır",
+     "durum": "açık",
+     "adet": -3,
+     "tutar": 10000,
+     "kur_yok": 0,
+     "tarih": null,
+     "aktif": true
+    },
+    {
+     "id": "7",
+     "ad": " ",
+     "durum": "Açık",
+     "adet": 10.0,
+     "tutar": 0,
+     "kur_yok": 0,
+     "tarih": "2026-02-30",
+     "aktif": "0"
+    }
+   ],
+   "vakalar": [
+    {
+     "tf": [],
+     "beklenen": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "ad:icerir:istanbul"
+     ],
+     "beklenen": [
+      "1",
+      "2"
+     ]
+    },
+    {
+     "tf": [
+      "ad:icerir:CAMKIYA"
+     ],
+     "beklenen": [
+      "1",
+      "2"
+     ]
+    },
+    {
+     "tf": [
+      "ad:baslar:po 0012"
+     ],
+     "beklenen": [
+      "5"
+     ]
+    },
+    {
+     "tf": [
+      "ad:icerir:po-0012"
+     ],
+     "beklenen": [
+      "5"
+     ]
+    },
+    {
+     "tf": [
+      "ad:esit:ankara"
+     ],
+     "beklenen": [
+      "3"
+     ]
+    },
+    {
+     "tf": [
+      "ad:esit_degil:ankara"
+     ],
+     "beklenen": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "ad:icerir:igdir"
+     ],
+     "beklenen": [
+      "6"
+     ]
+    },
+    {
+     "tf": [
+      "ad:bos:"
+     ],
+     "beklenen": [
+      "4",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "ad:dolu:"
+     ],
+     "beklenen": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6"
+     ]
+    },
+    {
+     "tf": [
+      "ad:in:Ankara|"
+     ],
+     "beklenen": [
+      "3",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "ad:nin:Ankara|"
+     ],
+     "beklenen": [
+      "1",
+      "2",
+      "5",
+      "6"
+     ]
+    },
+    {
+     "tf": [
+      "durum:in:Açık"
+     ],
+     "beklenen": [
+      "1",
+      "3",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "durum:esit:acik"
+     ],
+     "beklenen": [
+      "1",
+      "3",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "durum:in:Açık",
+      "durum:in:İptal"
+     ],
+     "beklenen": [
+      "1",
+      "3",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "durum:esit:acik",
+      "adet:gt:5"
+     ],
+     "beklenen": [
+      "1",
+      "3",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "adet:in:10"
+     ],
+     "beklenen": [
+      "1",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "adet:in:2.5|"
+     ],
+     "beklenen": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "tf": [
+      "adet:ge:0"
+     ],
+     "beklenen": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "adet:lt:0"
+     ],
+     "beklenen": [
+      "6"
+     ]
+    },
+    {
+     "tf": [
+      "adet:arasinda:10|2"
+     ],
+     "beklenen": [
+      "1",
+      "2",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "adet:esit:1234.5"
+     ],
+     "beklenen": [
+      "3"
+     ]
+    },
+    {
+     "tf": [
+      "adet:esit_degil:10"
+     ],
+     "beklenen": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    {
+     "tf": [
+      "tutar:gt:1000"
+     ],
+     "beklenen": [
+      "1",
+      "2",
+      "5",
+      "6"
+     ]
+    },
+    {
+     "tf": [
+      "tutar:ge:10000"
+     ],
+     "beklenen": [
+      "2",
+      "5",
+      "6"
+     ]
+    },
+    {
+     "tf": [
+      "tutar:in:(kur yok)"
+     ],
+     "beklenen": [
+      "3"
+     ]
+    },
+    {
+     "tf": [
+      "tutar:nin:(kur yok)"
+     ],
+     "beklenen": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "tutar:in:(kur yok)|"
+     ],
+     "beklenen": [
+      "3",
+      "4"
+     ]
+    },
+    {
+     "tf": [
+      "tutar:bos:"
+     ],
+     "beklenen": [
+      "4"
+     ]
+    },
+    {
+     "tf": [
+      "tutar:in:12000000|0"
+     ],
+     "beklenen": [
+      "5",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "tarih:bu_ay:"
+     ],
+     "beklenen": [
+      "1"
+     ]
+    },
+    {
+     "tf": [
+      "tarih:son_30:"
+     ],
+     "beklenen": [
+      "1",
+      "2"
+     ]
+    },
+    {
+     "tf": [
+      "tarih:bu_yil:"
+     ],
+     "beklenen": [
+      "1",
+      "2",
+      "5"
+     ]
+    },
+    {
+     "tf": [
+      "tarih:gecen_yil:"
+     ],
+     "beklenen": [
+      "3"
+     ]
+    },
+    {
+     "tf": [
+      "tarih:bu_ceyrek:"
+     ],
+     "beklenen": [
+      "1"
+     ]
+    },
+    {
+     "tf": [
+      "tarih:bos:"
+     ],
+     "beklenen": [
+      "4",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "tarih:arasinda:2026-12-31|2026-07-01"
+     ],
+     "beklenen": [
+      "1",
+      "2",
+      "5"
+     ]
+    },
+    {
+     "tf": [
+      "tarih:in:2026-07-02"
+     ],
+     "beklenen": [
+      "5"
+     ]
+    },
+    {
+     "tf": [
+      "aktif:esit:1"
+     ],
+     "beklenen": [
+      "1",
+      "3",
+      "6"
+     ]
+    },
+    {
+     "tf": [
+      "aktif:in:0|"
+     ],
+     "beklenen": [
+      "2",
+      "4",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "aktif:dolu:"
+     ],
+     "beklenen": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "tf": [
+      "ad:icerir:a",
+      "tarih:bu_yil:",
+      "tutar:gt:0"
+     ],
+     "beklenen": [
+      "1",
+      "2"
+     ]
+    }
+   ],
+   "degerler": [
+    {
+     "sutun": "durum",
+     "tf": [],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "Açık",
+        "sayi": 3
+       },
+       {
+        "deger": "Kapandı",
+        "sayi": 1
+       },
+       {
+        "deger": "açık",
+        "sayi": 1
+       },
+       {
+        "deger": "İptal",
+        "sayi": 1
+       }
+      ],
+      "bos": 1,
+      "toplam_farkli": 4,
+      "kesik": false
+     }
+    },
+    {
+     "sutun": "tutar",
+     "tf": [
+      "adet:dolu:"
+     ],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "0",
+        "sayi": 1
+       },
+       {
+        "deger": "10000",
+        "sayi": 1
+       },
+       {
+        "deger": "12000000",
+        "sayi": 1
+       },
+       {
+        "deger": "1500.5",
+        "sayi": 1
+       },
+       {
+        "deger": "250000",
+        "sayi": 1
+       }
+      ],
+      "bos": 0,
+      "toplam_farkli": 5,
+      "kesik": false,
+      "min": 0.0,
+      "max": 12000000.0,
+      "ceyrekler": [
+       1500.5,
+       10000.0,
+       250000.0
+      ],
+      "esikler": [
+       10000,
+       100000,
+       1000000,
+       10000000
+      ],
+      "esik_ustu": [
+       3,
+       2,
+       1,
+       1
+      ],
+      "kur_yok": 1
+     }
+    },
+    {
+     "sutun": "ad",
+     "tf": [],
+     "ara": "istan",
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "ISTANBUL camkiya",
+        "sayi": 1
+       },
+       {
+        "deger": "İstanbul Çamkıya A.Ş.",
+        "sayi": 1
+       }
+      ],
+      "bos": 2,
+      "toplam_farkli": 2,
+      "kesik": false
+     }
+    },
+    {
+     "sutun": "aktif",
+     "tf": [],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "0",
+        "ad": "Hayır",
+        "sayi": 3
+       },
+       {
+        "deger": "1",
+        "ad": "Evet",
+        "sayi": 3
+       }
+      ],
+      "bos": 1,
+      "toplam_farkli": 2,
+      "kesik": false
+     }
+    }
+   ]
+  },
+  {
+   "ad": "Z3",
+   "ref": "2024-06-15",
+   "_not": "Z3 ayrışmaları: kesirli sayı kovası py repr (1e-05), 20240115 / ISO hafta tarihi (fromisoformat, ilk 10 karakter), in/nin ham parça sayısı (yinelenen dahil ≤200), metin sütununda büyük tamsayı str(int).",
+   "sutunlar": [
+    {
+     "anahtar": "ad",
+     "tur": "metin"
+    },
+    {
+     "anahtar": "tutar",
+     "tur": "sayi"
+    },
+    {
+     "anahtar": "tarih",
+     "tur": "tarih"
+    }
+   ],
+   "satirlar": [
+    {
+     "id": 1,
+     "ad": "a",
+     "tutar": 1e-05,
+     "tarih": "20240115"
+    },
+    {
+     "id": 2,
+     "ad": 1e+21,
+     "tutar": 1e-07,
+     "tarih": "2024-01-15"
+    },
+    {
+     "id": 3,
+     "ad": 1e+22,
+     "tutar": 0.5,
+     "tarih": "2024-W03-1"
+    },
+    {
+     "id": 4,
+     "ad": "1000000000000000000000",
+     "tutar": 1.5e-05,
+     "tarih": "2024W031"
+    },
+    {
+     "id": 5,
+     "ad": 1e-05,
+     "tutar": 0.0001,
+     "tarih": "2024-W03"
+    },
+    {
+     "id": 6,
+     "ad": 1.2345678901234568e+20,
+     "tutar": 1e-05,
+     "tarih": "20240115 10:30"
+    },
+    {
+     "id": 7,
+     "ad": "x",
+     "tutar": 2.5e-05,
+     "tarih": "1989W011"
+    },
+    {
+     "id": 8,
+     "ad": null,
+     "tutar": null,
+     "tarih": "2024-W53-1"
+    },
+    {
+     "id": 9,
+     "ad": "y",
+     "tutar": -3.25e-06,
+     "tarih": "2020-W53-7"
+    },
+    {
+     "id": 10,
+     "ad": 2.5e-07,
+     "tutar": 12.5,
+     "tarih": "2024011"
+    }
+   ],
+   "vakalar": [
+    {
+     "tf": [
+      "ad:esit:1000000000000000000000"
+     ],
+     "beklenen": [
+      2,
+      4
+     ]
+    },
+    {
+     "tf": [
+      "ad:baslar:1234567890123456839"
+     ],
+     "beklenen": [
+      6
+     ]
+    },
+    {
+     "tf": [
+      "ad:in:0.00001"
+     ],
+     "beklenen": []
+    },
+    {
+     "tf": [
+      "ad:in:1e-05"
+     ],
+     "beklenen": [
+      5
+     ]
+    },
+    {
+     "tf": [
+      "ad:icerir:e 07"
+     ],
+     "beklenen": [
+      10
+     ]
+    },
+    {
+     "tf": [
+      "tarih:in:2024-01-15"
+     ],
+     "beklenen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "tf": [
+      "tarih:bos:"
+     ],
+     "beklenen": [
+      7,
+      8,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "tarih:arasinda:2021-01-01|2021-01-31"
+     ],
+     "beklenen": [
+      9
+     ]
+    },
+    {
+     "tf": [
+      "tarih:gt:2023-12-31"
+     ],
+     "beklenen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "tf": [
+      "tutar:in:1e-05"
+     ],
+     "beklenen": [
+      1,
+      6
+     ]
+    },
+    {
+     "tf": [
+      "tutar:nin:0.00001|"
+     ],
+     "beklenen": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      9,
+      10
+     ]
+    },
+    {
+     "tf": [
+      "ad:in:a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a"
+     ],
+     "beklenen": [
+      1
+     ]
+    },
+    {
+     "tf": [
+      "ad:nin:x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|"
+     ],
+     "beklenen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+     ]
+    }
+   ],
+   "degerler": [
+    {
+     "sutun": "tutar",
+     "tf": [],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "1e-05",
+        "sayi": 2
+       },
+       {
+        "deger": "-3.25e-06",
+        "sayi": 1
+       },
+       {
+        "deger": "0.0001",
+        "sayi": 1
+       },
+       {
+        "deger": "0.5",
+        "sayi": 1
+       },
+       {
+        "deger": "1.5e-05",
+        "sayi": 1
+       },
+       {
+        "deger": "12.5",
+        "sayi": 1
+       },
+       {
+        "deger": "1e-07",
+        "sayi": 1
+       },
+       {
+        "deger": "2.5e-05",
+        "sayi": 1
+       }
+      ],
+      "bos": 1,
+      "toplam_farkli": 8,
+      "kesik": false,
+      "min": -3.25e-06,
+      "max": 12.5,
+      "ceyrekler": [
+       0.0,
+       0.0,
+       0.0001
+      ],
+      "esikler": [
+       10000,
+       100000,
+       1000000,
+       10000000
+      ],
+      "esik_ustu": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "sutun": "ad",
+     "tf": [],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "1000000000000000000000",
+        "sayi": 2
+       },
+       {
+        "deger": "10000000000000000000000",
+        "sayi": 1
+       },
+       {
+        "deger": "123456789012345683968",
+        "sayi": 1
+       },
+       {
+        "deger": "1e-05",
+        "sayi": 1
+       },
+       {
+        "deger": "2.5e-07",
+        "sayi": 1
+       },
+       {
+        "deger": "a",
+        "sayi": 1
+       },
+       {
+        "deger": "x",
+        "sayi": 1
+       },
+       {
+        "deger": "y",
+        "sayi": 1
+       }
+      ],
+      "bos": 1,
+      "toplam_farkli": 8,
+      "kesik": false
+     }
+    },
+    {
+     "sutun": "tarih",
+     "tf": [],
+     "ara": null,
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "2024-01-15",
+        "sayi": 6
+       },
+       {
+        "deger": "2021-01-03",
+        "sayi": 1
+       }
+      ],
+      "bos": 3,
+      "toplam_farkli": 2,
+      "kesik": false
+     }
+    },
+    {
+     "sutun": "ad",
+     "tf": [],
+     "ara": "e",
+     "beklenen": {
+      "degerler": [
+       {
+        "deger": "1e-05",
+        "sayi": 1
+       },
+       {
+        "deger": "2.5e-07",
+        "sayi": 1
+       }
+      ],
+      "bos": 1,
+      "toplam_farkli": 2,
+      "kesik": false
+     }
+    }
+   ],
+   "redler": [
+    [
+     "ad:in:a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a"
+    ],
+    [
+     "ad:nin:a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|a|"
+    ],
+    [
+     "tarih:in:2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15|2024-01-15"
+    ]
+   ]
+  },
+  {
+   "ad": "Z4",
+   "ref": "2024-06-15",
+   "_not": "Z4: tf sınırları — TF_EN_COK=30 (sınırda 30 geçer, 31 red) ve TF_UZUNLUK=8000 KOD NOKTASI (BMP dışı karakterle tam 8000 geçer; UTF-16 uzunluğu 8100), 8001 red.",
+   "sutunlar": [
+    {
+     "anahtar": "ad",
+     "tur": "metin"
+    },
+    {
+     "anahtar": "tutar",
+     "tur": "sayi"
+    }
+   ],
+   "satirlar": [
+    {
+     "id": 1,
+     "ad": "x1",
+     "tutar": 5
+    },
+    {
+     "id": 2,
+     "ad": "b",
+     "tutar": null
+    },
+    {
+     "id": 3,
+     "ad": null,
+     "tutar": 7
+    },
+    {
+     "id": 4,
+     "ad": "x3",
+     "tutar": 0
+    }
+   ],
+   "vakalar": [
+    {
+     "tf": [
+      "ad:esit_degil:x0",
+      "ad:esit_degil:x1",
+      "ad:esit_degil:x2",
+      "ad:esit_degil:x3",
+      "ad:esit_degil:x4",
+      "ad:esit_degil:x5",
+      "ad:esit_degil:x6",
+      "ad:esit_degil:x7",
+      "ad:esit_degil:x8",
+      "ad:esit_degil:x9",
+      "ad:esit_degil:x10",
+      "ad:esit_degil:x11",
+      "ad:esit_degil:x12",
+      "ad:esit_degil:x13",
+      "ad:esit_degil:x14",
+      "ad:esit_degil:x15",
+      "ad:esit_degil:x16",
+      "ad:esit_degil:x17",
+      "ad:esit_degil:x18",
+      "ad:esit_degil:x19",
+      "ad:esit_degil:x20",
+      "ad:esit_degil:x21",
+      "ad:esit_degil:x22",
+      "ad:esit_degil:x23",
+      "ad:esit_degil:x24",
+      "ad:esit_degil:x25",
+      "ad:esit_degil:x26",
+      "ad:esit_degil:x27",
+      "ad:esit_degil:x28",
+      "tutar:dolu:"
+     ],
+     "beklenen": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "tf": [
+      "ad:esit_degil:😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     ],
+     "beklenen": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "degerler": [],
+   "redler": [
+    [
+     "ad:esit_degil:x0",
+     "ad:esit_degil:x1",
+     "ad:esit_degil:x2",
+     "ad:esit_degil:x3",
+     "ad:esit_degil:x4",
+     "ad:esit_degil:x5",
+     "ad:esit_degil:x6",
+     "ad:esit_degil:x7",
+     "ad:esit_degil:x8",
+     "ad:esit_degil:x9",
+     "ad:esit_degil:x10",
+     "ad:esit_degil:x11",
+     "ad:esit_degil:x12",
+     "ad:esit_degil:x13",
+     "ad:esit_degil:x14",
+     "ad:esit_degil:x15",
+     "ad:esit_degil:x16",
+     "ad:esit_degil:x17",
+     "ad:esit_degil:x18",
+     "ad:esit_degil:x19",
+     "ad:esit_degil:x20",
+     "ad:esit_degil:x21",
+     "ad:esit_degil:x22",
+     "ad:esit_degil:x23",
+     "ad:esit_degil:x24",
+     "ad:esit_degil:x25",
+     "ad:esit_degil:x26",
+     "ad:esit_degil:x27",
+     "ad:esit_degil:x28",
+     "tutar:dolu:",
+     "ad:dolu:"
+    ],
+    [
+     "ad:esit_degil:😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ]
+   ]
+  }
+ ],
+ "anahtar_ornekleri": [
+  [
+   [
+    5
+   ],
+   "5"
+  ],
+  [
+   [
+    null
+   ],
+   ""
+  ],
+  [
+   [
+    12,
+    "Ambalaj"
+   ],
+   "12|Ambalaj"
+  ],
+  [
+   [
+    "deger",
+    "Çamkıya"
+   ],
+   "deger|Çamkıya"
+  ],
+  [
+   [
+    "Firma A",
+    null,
+    "onaylayan"
+   ],
+   "Firma A||onaylayan"
+  ]
+ ]
+}

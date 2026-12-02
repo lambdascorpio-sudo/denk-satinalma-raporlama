@@ -1,0 +1,209 @@
+/*
+ * Denk UI — belirteçler (tokens). TEK KAYNAK: docs/tasarim/donusler/mesaj3/ds-bilesenler.dc.html (kilitli).
+ * Adlar tasarımcının adlarıdır; renk değerleri mesaj1 _uretim/lib.js TH.L / TH.D ile aynı.
+ * Tema: <html data-tema="acik|koyu">. İş alanından bağımsızdır.
+ * Kırılımlar (CSS değişkeni medya sorgusunda kullanılamaz; sorgular bu değerlere göre yazılır):
+ *   --dui-bp-mobile 390 · --dui-bp-tablet 1024 · --dui-bp-desktop 1280/1440
+ *   → telefon ≤767 px · tablet 768–1279 px · masaüstü ≥1280 px
+ */
+:root,
+[data-tema='acik'] {
+  color-scheme: light;
+  --dui-color-bg: #f6f3ec; /* sayfa zemini */
+  --dui-color-surface: #fdfcf8; /* kart, tablo, çekmece */
+  --dui-color-sunken: #efebe2; /* başlık satırı, segment, iz */
+  --dui-color-line: #d5d0c6; /* ayırıcı, kenar */
+  --dui-color-text: #1a2029; /* metin, ana veri */
+  --dui-color-text-2: #474d58; /* ikincil metin */
+  --dui-color-text-3: #5f6772; /* etiket, ipucu (AA) */
+  --dui-color-accent: #007570; /* tek vurgu, bağlantı, odak */
+  --dui-color-positive: #21763c; /* nesnel iyi yön */
+  --dui-color-warning: #9d5300; /* uyarı, bekleyen */
+  --dui-color-danger: #be241f; /* tehlike, hata */
+  --dui-color-ribbon: #b4bfca; /* akış şeridi, çubuk */
+  --dui-color-ghost: #8a95a3; /* karşılaştırma gölgesi */
+  --dui-color-hatch: #d5d0c6; /* veri yok tarama */
+  --dui-color-on-accent: #fdfcf8; /* vurgu üstü metin */
+  /* tasarım kodundan (lib.js sh/outer) — tabloda adı yok, yardımcı */
+  --dui-color-shadow: #1a202933;
+  --dui-color-outer: #e9e5dc;
+  --dui-ribbon-opacity: 0.55;
+  /* ── Renk r2 (mesaj6 renk-sistemi-r2 + mesaj7 r2-r2, kilitli) — renk = anlam ──
+     kategorik: seri (sabit sıra; en çok 8, fazlası "Diğer" gri) · ıraksak: değişim (0 ortada, −3 iyi/ucuz … +3 kötü/pahalı)
+     sıralı: yoğunluk/kapsama (az → çok). Durum renkleri yukarıda, değişmedi. */
+  --dui-cat-1: #1f6fb2; /* mavi */
+  --dui-cat-2: #c77b00; /* turuncu */
+  --dui-cat-3: #16876b; /* yeşil */
+  --dui-cat-4: #b1558a; /* mor-pembe */
+  --dui-cat-5: #3f97cf; /* gök */
+  --dui-cat-6: #c2491d; /* kiremit */
+  --dui-cat-7: #6a5aa8; /* menekşe */
+  --dui-cat-8: #857339; /* zeytin */
+  --dui-div--3: #1d6b37;
+  --dui-div--2: #4f9a62;
+  --dui-div--1: #a9cfa9;
+  --dui-div-0: #efebe2;
+  --dui-div-1: #f0b3a6;
+  --dui-div-2: #d9695a;
+  --dui-div-3: #a8241c;
+  --dui-seq-1: #e3efed;
+  --dui-seq-2: #b5d7d3;
+  --dui-seq-3: #7fbcb6;
+  --dui-seq-4: #3f9a93;
+  --dui-seq-5: #007570;
+  --dui-seq-6: #00514d;
+}
+
+/* Koyu tema yalnız ekranda. Kâğıt her zaman açık: baskıda (tarayıcıdan PDF dahil) koyu belirteçler hiç devreye girmez,
+   kök `:root` açık değerleri geçerli kalır. Tur 89-P: koyu temada basılan PDF'te açık zemin üstünde açık gri yazı,
+   koyu zebra satırı, koyu "veri yok" taraması ve koyu grup bandı çıkıyordu (baskı kuralları belirteci kullanır). */
+@media not print {
+  [data-tema='koyu'] {
+    color-scheme: dark;
+    --dui-color-bg: #17130f;
+    --dui-color-surface: #1f1b16;
+    --dui-color-sunken: #28231e;
+    --dui-color-line: #3c3731;
+    --dui-color-text: #eeebe4;
+    --dui-color-text-2: #c1bdb5;
+    --dui-color-text-3: #9c988f;
+    --dui-color-accent: #60ccc5;
+    --dui-color-positive: #7cd591;
+    --dui-color-warning: #f5b75b;
+    --dui-color-danger: #f9786a;
+    --dui-color-ribbon: #454e58;
+    --dui-color-ghost: #7d8691;
+    --dui-color-hatch: #3c3731;
+    --dui-color-on-accent: #17130f;
+    --dui-color-shadow: #000000aa;
+    --dui-color-outer: #0d0b08;
+    --dui-ribbon-opacity: 0.8;
+    --dui-cat-1: #6aaee8;
+    --dui-cat-2: #f0ac45;
+    --dui-cat-3: #4cc39f;
+    --dui-cat-4: #e08bbd;
+    --dui-cat-5: #8fcdf2;
+    --dui-cat-6: #f08559;
+    --dui-cat-7: #a597e0;
+    --dui-cat-8: #c8b56f;
+    --dui-div--3: #7cd591;
+    --dui-div--2: #4f9a62;
+    --dui-div--1: #2f5a3b;
+    --dui-div-0: #28231e;
+    --dui-div-1: #6b2f28;
+    --dui-div-2: #c25548;
+    --dui-div-3: #f9786a;
+    --dui-seq-1: #1f2e2c;
+    --dui-seq-2: #23504c;
+    --dui-seq-3: #2f7a73;
+    --dui-seq-4: #3fa39b;
+    --dui-seq-5: #60ccc5;
+    --dui-seq-6: #a6ece6;
+  }
+}
+
+/* Anlam adları (r2 "Durum ve vurgu"): tema öğesinde çözülür — iç içe tema bölgesinde de doğru renk. */
+:root,
+[data-tema] {
+  --dui-status-iyi: var(--dui-color-positive); /* iyileşme · uyum · gerçek sıfır */
+  --dui-status-dikkat: var(--dui-color-warning); /* fırsat · açık tutar · kısmi */
+  --dui-status-tehlike: var(--dui-color-danger); /* fazla ödeme · ihlal · tek kaynak */
+  --dui-status-notr: var(--dui-color-text-2); /* bilgi · değişim yok */
+  --dui-select: var(--dui-color-accent); /* seçili satır · fare altı rota · bağlantı */
+  --dui-cat-diger: var(--dui-color-text-3); /* r2-r2: "Diğer" nötr gri (açık #5f6772 · koyu #9c988f) */
+  /* tarama da tema öğesinde çözülür: iç içe koyu bölgede açık tarama çizgisi metni boğmasın */
+  --dui-hatch-bg: repeating-linear-gradient(135deg, var(--dui-color-hatch) 0 1px, transparent 1px 6px);
+}
+
+/* Tur 88-P baskı (kâğıt her zaman açık zemin; tema değişmez): üçüncü sütun grubu bandı ve olumsuz değer zemini */
+:root {
+  --dui-print-band-kapsam-bg: #ece9f5;
+  --dui-print-neg-bg: #fbeae7;
+}
+
+:root {
+  /* Tipografi — IBM Plex Sans metin, JetBrains Mono sayı (tabular) */
+  --dui-font: 'IBM Plex Sans', system-ui, sans-serif;
+  --dui-font-num: 'JetBrains Mono', ui-monospace, monospace;
+  --dui-type-sentence: 29px; /* / 1,32 · 500 */
+  --dui-type-title: 24px; /* · 600 */
+  --dui-type-section: 17px; /* · 600 */
+  --dui-type-body: 14px; /* / 1,45 · 400 */
+  --dui-type-small: 13px; /* asla altı yok */
+  --dui-type-num: 13px; /* mono tabular */
+  --dui-type-kpi: 30px; /* · 600 · mono */
+  /* tasarım kodunda kullanılan ara boylar (tabloda adı yok) */
+  --dui-type-md: 15px;
+  --dui-type-mini: 19px;
+  --dui-type-body-lh: 1.45;
+
+  /* Boşluk */
+  --dui-space-1: 4px;
+  --dui-space-2: 8px;
+  --dui-space-3: 12px;
+  --dui-space-4: 16px;
+  --dui-space-5: 20px;
+  --dui-space-6: 24px;
+  --dui-space-7: 28px;
+
+  /* Köşe */
+  --dui-radius-s: 4px;
+  --dui-radius-m: 6px;
+  --dui-radius-l: 8px;
+  --dui-radius-xl: 12px;
+  --dui-radius-pill: 999px;
+
+  /* Ölçü */
+  /* Tur 6 K3 (mesaj8 kabuk-yogunluk ritmi 48 · 44 · 48 · 36): üst çubuk 56 → 48, süzgeç çubuğu 52 → 44 */
+  --dui-shell-h: 48px;
+  --dui-filter-h: 40px; /* Mesaj 10: "Etkin süzgeç" satırı 40 — yalnız süzgeç etkinken açılır */
+  --dui-kpistrip-h: 96px; /* Mesaj 10 N1: KPI şeridi 8 + 80 kart + 8 */
+  --dui-findrow-h: 36px; /* Mesaj 10 N2/N3: bulgu satırı ya da sekme satırı (sağında eylem yuvası) */
+  --dui-listfoot-h: 36px; /* Mesaj 10: liste alt çubuğu (klavye ipuçları · sayı · sonrakini yükle) */
+  --dui-main-pad-top: 8px;
+  --dui-main-gap: 16px; /* mesaj8 kabuk-yogunluk: bölümler arası 16, kart içi 12, satır 36 */
+  --dui-thumbbar-h: 56px; /* alt çubuk (telefon + tablet dikey) */
+  --dui-row-h: 36px;
+  --dui-pagerow-h: 48px; /* K3 sayfa satırı: üst 8 (main pad-top) + 32 denetim + alt 8 → tablo başlığı */
+  --dui-hit-min: 32px; /* masaüstü; dokunmatikte 44 */
+  --dui-hit-touch: 44px;
+  --dui-drawer-w: 600px; /* 440 / 500 / 600 — 600: çekmece tabloları yatay kaydırmasız sığar (karar 2026-09-26) */
+  --dui-drawer-strip: 26px; /* yığında alttaki seviyenin görünen şeridi */
+  --dui-page-pad: 12px; /* Tur 54: tablo kenara oturur — yan dolgu ≤12 */
+  /* Mesaj 10 N5 — pano ızgarası TEK aralık kuralı (Analizler). Kullanım: .dui-pano + .dui-pano__satir (ui.css) */
+  --dui-pano-gap: 12px; /* 12 sütun; satır ve sütun aralığı aynı */
+  --dui-pano-pad-y: 14px; /* kutu iç boşluğu 14/16 */
+  --dui-pano-pad-x: 16px;
+  --dui-pano-item-gap: 10px; /* kutu içi öğe aralığı */
+  --dui-pano-edge: 12px; /* Tur 54: sayfa kenarı liste ile aynı (≤12); telefonda 16 */
+  --dui-pano-top: 12px; /* alt sekme çizgisinden ilk kutuya */
+
+  /* Türetilmiş karışımlar (lib.js'teki alfa ekleri: 1a=%10, 14=%8, 22=%13) */
+  --dui-color-accent-tint: color-mix(in srgb, var(--dui-color-accent) 10%, transparent);
+  --dui-color-accent-soft: color-mix(in srgb, var(--dui-color-accent) 8%, transparent);
+  --dui-color-accent-ring: color-mix(in srgb, var(--dui-color-accent) 13%, transparent);
+  --dui-hatch-bg: repeating-linear-gradient(135deg, var(--dui-color-hatch) 0 1px, transparent 1px 6px);
+}
+
+/* tablet (1024) */
+@media (max-width: 1279px) {
+  :root {
+    --dui-page-pad: 12px;
+    --dui-pano-edge: 12px;
+    --dui-type-sentence: 25px;
+    --dui-hit-min: 44px;
+    --dui-drawer-w: 60vw;
+    --dui-drawer-strip: 20px;
+  }
+}
+/* telefon (390) */
+@media (max-width: 767px) {
+  :root {
+    --dui-page-pad: 16px;
+    --dui-pano-edge: 16px;
+    --dui-type-sentence: 20px;
+    --dui-type-kpi: 24px;
+    --dui-row-h: 56px;
+    --dui-drawer-w: 100vw;
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "dosya": "logo_talep.xlsx",
+ "veri_turu": "requisitions",
+ "satir": 600,
+ "esleme": {
+  "req_no": "Talep No",
+  "company_code": "Firma Kodu",
+  "request_date": "Talep Tarihi",
+  "requestor": "Talep Eden",
+  "dept": "Departman",
+  "req_type": "İstek Tipi",
+  "product_code": "Malzeme Kodu",
+  "product_name": "Malzeme Adı",
+  "quantity": "Miktar",
+  "unit": "Birim",
+  "notes": "Notlar"
+ }
+}

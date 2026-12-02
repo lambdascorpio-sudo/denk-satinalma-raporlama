@@ -1,0 +1,1466 @@
+{
+ "_aciklama": "TEK analiz kataloğu (Tur 5 E2b KAPI kararı 5): analiz → gereken sütunlar → ekran. Geniş analizler ve Veri yol haritası bu dosyadan beslenir; olgunluk paydası buradaki analiz sayısıdır. Sütun durumu tahmin edilmez: app/services/capabilities.py katalog() gerçek veriyle ölçer. ERP alan adları ÖRNEKTİR (sürüme göre değişir) — ekranda 'örnek, teyit edin' etiketiyle gösterilir. 'ornekler' bölümündeki sayılar UYDURMA gösterim verisidir, ekranda 'örnek' damgalıdır. 'kapsam' taşıyan analizler Veri kapsamı ekranında da (capabilities.ANALYSES) gösterilir — ikinci liste YOK. EŞİK analiz başına TEK alan ('esik', 0–1): her gereken alanın/sütunun dolu oranı bunun altındaysa analiz KISMİ, biri hiç dolu değilse KİLİTLİ; Veri kapsamı ve Geniş analizler aynı fonksiyonla (capabilities.analiz_durumu) aynı durumu verir. Genel eşik YOK. Kapsamı olmayan analizlerin eşiği 0,8 (Veri kapsamındaki en düşük eşik).",
+ "surum": 1,
+ "adimlar": [
+  {
+   "key": "temel",
+   "no": 1,
+   "baslik": "Temel",
+   "ozet": "sipariş, kalem, tedarikçi, teklif, kur"
+  },
+  {
+   "key": "fiyat_guveni",
+   "no": 2,
+   "baslik": "Fiyat güveni",
+   "ozet": "kalem ölçü birimi · kategori adları"
+  },
+  {
+   "key": "teslim_fatura",
+   "no": 3,
+   "baslik": "Teslim ve fatura",
+   "ozet": "söz verilen tarih · fatura tutarı + no"
+  },
+  {
+   "key": "uyum_butce",
+   "no": 4,
+   "baslik": "Uyum ve bütçe",
+   "ozet": "sözleşme no · masraf merkezi + bütçe · talep dökümü"
+  },
+  {
+   "key": "nakit",
+   "no": 5,
+   "baslik": "Nakit",
+   "ozet": "gerçek ödeme tarihi · bakiye dökümü · önceki yıllar"
+  }
+ ],
+ "sutunlar": [
+  {
+   "key": "siparis_temel",
+   "label": "Sipariş, kalem ve tutar",
+   "adim": "temel",
+   "olcum": {
+    "alanlar": [
+     "kalem.tutar",
+     "siparis.onay_tarihi"
+    ]
+   }
+  },
+  {
+   "key": "tedarikci",
+   "label": "Tedarikçi",
+   "adim": "temel",
+   "olcum": {
+    "alanlar": [
+     "siparis.tedarikci"
+    ]
+   }
+  },
+  {
+   "key": "urun",
+   "label": "Malzeme / hizmet",
+   "adim": "temel",
+   "olcum": {
+    "alanlar": [
+     "kalem.urun"
+    ]
+   }
+  },
+  {
+   "key": "birim_fiyat",
+   "label": "Birim fiyat",
+   "adim": "temel",
+   "olcum": {
+    "alanlar": [
+     "kalem.birim_fiyat"
+    ]
+   }
+  },
+  {
+   "key": "kategori",
+   "label": "Kategori (malzeme grubu)",
+   "adim": "temel",
+   "olcum": {
+    "alanlar": [
+     "kalem.kategori"
+    ]
+   }
+  },
+  {
+   "key": "teslim",
+   "label": "Teslim durumu + stok giriş tarihi",
+   "adim": "temel",
+   "olcum": {
+    "alanlar": [
+     "kalem.teslim_durumu",
+     "kalem.stok_giris_tarihi"
+    ]
+   }
+  },
+  {
+   "key": "fatura_durumu",
+   "label": "Fatura durumu + fatura tarihi",
+   "adim": "temel",
+   "olcum": {
+    "alanlar": [
+     "kalem.fatura_durumu",
+     "kalem.fatura_tarihi"
+    ]
+   }
+  },
+  {
+   "key": "odeme",
+   "label": "Ödeme şekli + vade",
+   "adim": "temel",
+   "olcum": {
+    "alanlar": [
+     "siparis.odeme_yontemi",
+     "siparis.odeme_kosulu"
+    ]
+   }
+  },
+  {
+   "key": "talep_tarihi",
+   "label": "Talep tarihi",
+   "adim": "temel",
+   "olcum": {
+    "alanlar": [
+     "siparis.talep_tarihi"
+    ]
+   }
+  },
+  {
+   "key": "onay_bilgisi",
+   "label": "Onay bilgisi (onaylayan / zaman)",
+   "adim": "temel",
+   "olcum": {
+    "alanlar": [
+     "siparis.onay_bilgisi"
+    ]
+   }
+  },
+  {
+   "key": "talep_eden",
+   "label": "Talep eden",
+   "adim": "temel",
+   "olcum": {
+    "alanlar": [
+     "siparis.talep_eden"
+    ]
+   }
+  },
+  {
+   "key": "teklif",
+   "label": "Teklif fiyatı + teklif veren",
+   "adim": "temel",
+   "olcum": {
+    "alanlar": [
+     "teklif.fiyat",
+     "teklif.tedarikci"
+    ]
+   }
+  },
+  {
+   "key": "kalem_olcu_birimi",
+   "label": "Kalem ölçü birimi",
+   "adim": "fiyat_guveni",
+   "zorluk": 1,
+   "olcum": {
+    "ozel": "kalem_birim"
+   },
+   "ozet": "güvenilir fiyat varyansı (PPV) · grup karşılaştırması · son alım oranı birim şüphesiz",
+   "erp": {
+    "logo": "UOMREF / UNIT",
+    "mikro": "sip_birim_pntr",
+    "canias": "UNIT"
+   }
+  },
+  {
+   "key": "grup_kategori_adlari",
+   "label": "Kategori ADLARI",
+   "adim": "fiyat_guveni",
+   "zorluk": 2,
+   "olcum": {
+    "yok": true,
+    "serbest": [
+     "grup_sirketi",
+     "kategori_adi"
+    ]
+   },
+   "ozet": "okunur kategori raporları",
+   "erp": {
+    "logo": null,
+    "mikro": null,
+    "canias": null
+   }
+  },
+  {
+   "key": "grup_vkn_eslesme",
+   "label": "Grup VKN listesi + tedarikçi VKN'si",
+   "adim": "fiyat_guveni",
+   "zorluk": 1,
+   "olcum": {
+    "ozel": "grup_vkn_eslesme"
+   },
+   "ozet": "grup içi alımlar",
+   "erp": {
+    "logo": null,
+    "mikro": null,
+    "canias": null
+   }
+  },
+  {
+   "key": "soz_teslim_tarihi",
+   "label": "Söz verilen / istenen teslim tarihi",
+   "adim": "teslim_fatura",
+   "zorluk": 1,
+   "olcum": {
+    "alanlar": [
+     "kalem.soz_teslim_tarihi"
+    ],
+    "serbest": [
+     "soz_teslim_tarihi",
+     "istenen_teslim_tarihi",
+     "termin_tarihi"
+    ]
+   },
+   "ozet": "gerçek OTIF · tedarikçi gecikme günü · gecikme cezası maruziyeti",
+   "erp": {
+    "logo": "DUEDATE",
+    "mikro": "sip_teslim_tarih",
+    "canias": "DELIVERYDATE"
+   }
+  },
+  {
+   "key": "fatura_tutari_no",
+   "label": "Fatura birim fiyatı + fatura no",
+   "adim": "teslim_fatura",
+   "zorluk": 1,
+   "olcum": {
+    "alanlar": [
+     "kalem.fatura_birim_fiyati",
+     "kalem.fatura_no"
+    ],
+    "serbest": [
+     "fatura_birim_fiyati",
+     "fatura_no"
+    ]
+   },
+   "ozet": "tutar düzeyinde 3'lü eşleşme · mükerrer fatura tespiti",
+   "erp": {
+    "logo": "FICHENO, NETTOTAL",
+    "mikro": "cha_evrakno_sira, cha_meblag",
+    "canias": "INVOICENO, AMOUNT"
+   }
+  },
+  {
+   "key": "siparis_durumu_kapanma",
+   "label": "Sipariş durumu + kapanma/iptal tarihi",
+   "adim": "teslim_fatura",
+   "zorluk": 1,
+   "olcum": {
+    "alanlar": [
+     "kalem.siparis_durumu",
+     "kalem.kapanma_tarihi"
+    ]
+   },
+   "ozet": "kalem kapanma süresi · iptal kalemin açık/gecikmiş/faturasız sayılmaması"
+  },
+  {
+   "key": "siparis_olusturma_tarihi",
+   "label": "Sipariş oluşturma tarihi",
+   "adim": "teslim_fatura",
+   "zorluk": 1,
+   "olcum": {
+    "alanlar": [
+     "siparis.siparis_tarihi"
+    ]
+   },
+   "ozet": "talep → sipariş ve sipariş → onay süreleri; Süreç çizelgesinde sipariş oluşturma adımı",
+   "erp": {
+    "logo": null,
+    "mikro": null,
+    "canias": null
+   }
+  },
+  {
+   "key": "sozlesme_no",
+   "label": "Sözleşme / çerçeve anlaşma no",
+   "adim": "uyum_butce",
+   "zorluk": 1,
+   "olcum": {
+    "yok": true,
+    "serbest": [
+     "sozlesme_no",
+     "cerceve_anlasma_no"
+    ]
+   },
+   "ozet": "sözleşme dışı harcama · sözleşme fiyatına uyum",
+   "erp": {
+    "logo": "CONTRACTREF",
+    "mikro": "sip_sozlesme_no",
+    "canias": "CONTRACTNO"
+   }
+  },
+  {
+   "key": "masraf_merkezi_butce",
+   "label": "Masraf merkezi + bütçe",
+   "adim": "uyum_butce",
+   "zorluk": 2,
+   "olcum": {
+    "yok": true,
+    "serbest": [
+     "masraf_merkezi",
+     "butce"
+    ]
+   },
+   "ozet": "bütçeye göre gerçekleşen · birim/departman harcaması",
+   "erp": {
+    "logo": "CENTERREF",
+    "mikro": "sip_masraf_merkezi",
+    "canias": "COSTCENTER"
+   }
+  },
+  {
+   "key": "talep_dokumu",
+   "label": "Talep dökümü (tablo hazır)",
+   "adim": "uyum_butce",
+   "zorluk": 2,
+   "olcum": {
+    "taban": "talep"
+   },
+   "ozet": "talep → sipariş dönüşümü · reddedilen/bekleyen talepler · miktar farkı",
+   "erp": {
+    "logo": null,
+    "mikro": null,
+    "canias": null
+   }
+  },
+  {
+   "key": "teklif_vkn_no",
+   "label": "Tekliflerde VKN + teklif no",
+   "adim": "uyum_butce",
+   "zorluk": 1,
+   "olcum": {
+    "ozel": "teklif_vkn_no",
+    "taban": "teklif",
+    "serbest": [
+     "teklif_vkn",
+     "teklif_no"
+    ]
+   },
+   "ozet": "tedarikçi kimliği kesin · kazanım oranı kesin",
+   "erp": {
+    "logo": null,
+    "mikro": null,
+    "canias": null
+   }
+  },
+  {
+   "key": "gercek_odeme_tarihi",
+   "label": "Gerçek ödeme tarihi",
+   "adim": "nakit",
+   "zorluk": 2,
+   "olcum": {
+    "yok": true,
+    "serbest": [
+     "odeme_tarihi"
+    ]
+   },
+   "ozet": "gerçek DPO · erken/geç ödeme · erken ödeme iskontosu",
+   "erp": {
+    "logo": "PAYTRANS.DATE_",
+    "mikro": "cha_tarihi (tahsilat)",
+    "canias": "PAYDATE"
+   }
+  },
+  {
+   "key": "tedarikci_bakiye",
+   "label": "Tedarikçi bakiye dökümü (tablo hazır)",
+   "adim": "nakit",
+   "zorluk": 2,
+   "olcum": {
+    "alanlar": [
+     "cari.satir"
+    ]
+   },
+   "ozet": "borç yaşlandırma · vade uyumu · bakiye riski",
+   "erp": {
+    "logo": null,
+    "mikro": null,
+    "canias": null
+   }
+  },
+  {
+   "key": "onceki_yillar",
+   "label": "Önceki yılların siparişleri",
+   "adim": "nakit",
+   "zorluk": 3,
+   "olcum": {
+    "ozel": "onceki_yil"
+   },
+   "ozet": "yıldan yıla · mevsimsellik · yıllık fiyat enflasyonu",
+   "erp": {
+    "logo": null,
+    "mikro": null,
+    "canias": null
+   }
+  }
+ ],
+ "analizler": [
+  {
+   "key": "ozet_kpi",
+   "baslik": "Özet KPI'ları",
+   "esik": 0.9,
+   "sutunlar": [
+    "siparis_temel",
+    "tedarikci"
+   ],
+   "ekranlar": [
+    "Özet"
+   ],
+   "kapsam": {
+    "sira": 1,
+    "alanlar": [
+     "kalem.tutar",
+     "siparis.tedarikci",
+     "siparis.onay_tarihi"
+    ]
+   }
+  },
+  {
+   "key": "aylik_trend",
+   "baslik": "Aylık harcama eğilimi",
+   "esik": 0.8,
+   "sutunlar": [
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Özet"
+   ]
+  },
+  {
+   "key": "pareto_abc",
+   "baslik": "Pareto / ABC",
+   "esik": 0.9,
+   "sutunlar": [
+    "siparis_temel",
+    "urun"
+   ],
+   "ekranlar": [
+    "Harcama"
+   ],
+   "kapsam": {
+    "sira": 3,
+    "alanlar": [
+     "kalem.tutar",
+     "kalem.urun"
+    ]
+   }
+  },
+  {
+   "key": "kraljic",
+   "baslik": "Kraljic matrisi",
+   "esik": 0.9,
+   "sutunlar": [
+    "siparis_temel",
+    "urun",
+    "tedarikci"
+   ],
+   "ekranlar": [
+    "Harcama"
+   ],
+   "kapsam": {
+    "sira": 4,
+    "alanlar": [
+     "kalem.tutar",
+     "kalem.urun",
+     "siparis.tedarikci"
+    ]
+   }
+  },
+  {
+   "key": "akis_haritasi",
+   "baslik": "Akış haritası (firma → kategori → tedarikçi)",
+   "esik": 0.9,
+   "sutunlar": [
+    "siparis_temel",
+    "kategori",
+    "tedarikci"
+   ],
+   "ekranlar": [
+    "Harcama",
+    "Özet"
+   ],
+   "kapsam": {
+    "sira": 2,
+    "alanlar": [
+     "kalem.tutar",
+     "kalem.kategori",
+     "siparis.tedarikci"
+    ]
+   }
+  },
+  {
+   "key": "tedarikci_segment",
+   "baslik": "Tedarikçi segmentleri",
+   "esik": 0.8,
+   "sutunlar": [
+    "siparis_temel",
+    "tedarikci"
+   ],
+   "ekranlar": [
+    "Tedarikçiler"
+   ]
+  },
+  {
+   "key": "tek_kaynak",
+   "baslik": "Tek kaynak riski",
+   "esik": 0.8,
+   "sutunlar": [
+    "siparis_temel",
+    "urun",
+    "tedarikci"
+   ],
+   "ekranlar": [
+    "Risk",
+    "Bulgular"
+   ]
+  },
+  {
+   "key": "teslim_suresi",
+   "baslik": "Teslim süresi",
+   "esik": 0.8,
+   "sutunlar": [
+    "teslim"
+   ],
+   "ekranlar": [
+    "Performans"
+   ],
+   "kapsam": {
+    "sira": 5,
+    "alanlar": [
+     "siparis.onay_tarihi",
+     "kalem.stok_giris_tarihi"
+    ]
+   }
+  },
+  {
+   "key": "otif",
+   "baslik": "OTIF (zamanında ve tam teslim)",
+   "esik": 0.9,
+   "sutunlar": [
+    "teslim"
+   ],
+   "ekranlar": [
+    "Performans"
+   ],
+   "kapsam": {
+    "sira": 6,
+    "alanlar": [
+     "kalem.teslim_durumu"
+    ]
+   }
+  },
+  {
+   "key": "firma_disiplini",
+   "baslik": "Firma disiplini (bekleyen kalem yaşı)",
+   "esik": 0.8,
+   "sutunlar": [
+    "teslim"
+   ],
+   "ekranlar": [
+    "Performans"
+   ]
+  },
+  {
+   "key": "acik_kalem",
+   "baslik": "Açık kalem yaşı",
+   "esik": 0.8,
+   "sutunlar": [
+    "teslim",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Risk",
+    "Sipariş çekmecesi"
+   ]
+  },
+  {
+   "key": "faturalama",
+   "baslik": "Faturalama",
+   "esik": 0.8,
+   "sutunlar": [
+    "teslim",
+    "fatura_durumu"
+   ],
+   "ekranlar": [
+    "Risk",
+    "Nakit ve vade"
+   ],
+   "kapsam": {
+    "sira": 7,
+    "alanlar": [
+     "kalem.fatura_durumu",
+     "kalem.fatura_tarihi"
+    ]
+   }
+  },
+  {
+   "key": "mali_isler_vade",
+   "baslik": "Mali işler / vade",
+   "esik": 0.8,
+   "sutunlar": [
+    "odeme",
+    "fatura_durumu"
+   ],
+   "ekranlar": [
+    "Nakit ve vade"
+   ],
+   "kapsam": {
+    "sira": 10,
+    "alanlar": [
+     "siparis.odeme_yontemi",
+     "siparis.odeme_kosulu",
+     "kalem.fatura_durumu"
+    ]
+   }
+  },
+  {
+   "key": "talep_onay_suresi",
+   "baslik": "Talep → onay süresi",
+   "esik": 0.8,
+   "sutunlar": [
+    "talep_tarihi",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Performans",
+    "Sipariş çekmecesi"
+   ],
+   "kapsam": {
+    "sira": 9,
+    "alanlar": [
+     "siparis.talep_tarihi",
+     "siparis.onay_tarihi"
+    ]
+   }
+  },
+  {
+   "key": "onay_hizi",
+   "baslik": "Onay hızı (onaylayana göre)",
+   "esik": 0.8,
+   "sutunlar": [
+    "onay_bilgisi"
+   ],
+   "ekranlar": [
+    "Süreç ve uyum"
+   ]
+  },
+  {
+   "key": "onay_kaydi_bos",
+   "baslik": "Eşik üstü onay kaydı boş siparişler",
+   "esik": 0.8,
+   "sutunlar": [
+    "onay_bilgisi",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Süreç ve uyum",
+    "Sipariş çekmecesi"
+   ]
+  },
+  {
+   "key": "bolunmus_siparis",
+   "baslik": "Bölünmüş sipariş şüphesi",
+   "esik": 0.8,
+   "sutunlar": [
+    "siparis_temel",
+    "tedarikci"
+   ],
+   "ekranlar": [
+    "Süreç ve uyum",
+    "Sipariş çekmecesi"
+   ]
+  },
+  {
+   "key": "talep_eden_etkinligi",
+   "baslik": "Talep eden etkinliği",
+   "esik": 0.8,
+   "sutunlar": [
+    "talep_eden",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Süreç ve uyum"
+   ]
+  },
+  {
+   "key": "teklif_karsilastirma",
+   "baslik": "Teklif karşılaştırma",
+   "esik": 0.9,
+   "sutunlar": [
+    "teklif"
+   ],
+   "ekranlar": [
+    "Teklifler"
+   ],
+   "kapsam": {
+    "sira": 8,
+    "alanlar": [
+     "teklif.fiyat",
+     "teklif.tedarikci",
+     "teklif.talep_no"
+    ]
+   }
+  },
+  {
+   "key": "tasarruf_bulucu",
+   "baslik": "En ucuz teklifle tasarruf",
+   "esik": 0.8,
+   "sutunlar": [
+    "teklif",
+    "birim_fiyat",
+    "urun"
+   ],
+   "ekranlar": [
+    "Ürünler",
+    "Teklifler"
+   ]
+  },
+  {
+   "key": "teklifsiz_bant",
+   "baslik": "Teklifsiz harcama bantları",
+   "esik": 0.8,
+   "sutunlar": [
+    "teklif",
+    "siparis_temel",
+    "urun"
+   ],
+   "ekranlar": [
+    "Süreç ve uyum",
+    "Sipariş çekmecesi"
+   ]
+  },
+  {
+   "key": "fiyat_sapmasi",
+   "baslik": "Ürün ortalamasına göre fiyat sapması",
+   "esik": 0.8,
+   "sutunlar": [
+    "birim_fiyat",
+    "urun"
+   ],
+   "ekranlar": [
+    "Ürünler"
+   ]
+  },
+  {
+   "key": "onceki_alim",
+   "baslik": "Önceki alıma göre fiyat",
+   "esik": 0.8,
+   "sutunlar": [
+    "birim_fiyat",
+    "urun"
+   ],
+   "ekranlar": [
+    "Kalem çekmecesi"
+   ]
+  },
+  {
+   "key": "grup_fiyat_farki",
+   "baslik": "Grup firmaları arası fiyat farkı",
+   "esik": 0.8,
+   "sutunlar": [
+    "birim_fiyat",
+    "urun"
+   ],
+   "ekranlar": [
+    "Firma çekmecesi",
+    "Kalem çekmecesi"
+   ]
+  },
+  {
+   "key": "tedarikci_karnesi",
+   "baslik": "Tedarikçi karnesi",
+   "esik": 0.8,
+   "sutunlar": [
+    "tedarikci",
+    "teslim",
+    "fatura_durumu",
+    "birim_fiyat"
+   ],
+   "ekranlar": [
+    "Tedarikçiler"
+   ],
+   "kapsam": {
+    "sira": 12,
+    "alanlar": [
+     "siparis.tedarikci",
+     "kalem.teslim_durumu",
+     "kalem.fatura_durumu",
+     "kalem.stok_giris_tarihi",
+     "kalem.birim_fiyat"
+    ]
+   }
+  },
+  {
+   "key": "serbest_kirilim",
+   "baslik": "Serbest kırılım",
+   "esik": 0.9,
+   "sutunlar": [
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Keşfet"
+   ],
+   "kapsam": {
+    "sira": 13,
+    "alanlar": [
+     "kalem.tutar"
+    ]
+   }
+  },
+  {
+   "key": "ppv",
+   "baslik": "Güvenilir fiyat varyansı (PPV)",
+   "esik": 0.8,
+   "sutunlar": [
+    "kalem_olcu_birimi",
+    "birim_fiyat"
+   ],
+   "ekranlar": [
+    "Fiyat",
+    "Bulgular"
+   ]
+  },
+  {
+   "key": "birim_suphesi",
+   "baslik": "Birim şüphesi listesinin kapanması",
+   "esik": 0.8,
+   "sutunlar": [
+    "kalem_olcu_birimi"
+   ],
+   "ekranlar": [
+    "Ürünler"
+   ]
+  },
+  {
+   "key": "son_alim_orani",
+   "baslik": "Son alım oranı (birim şüphesiz)",
+   "esik": 0.8,
+   "sutunlar": [
+    "kalem_olcu_birimi",
+    "birim_fiyat"
+   ],
+   "ekranlar": [
+    "Ürünler",
+    "Kalem çekmecesi"
+   ]
+  },
+  {
+   "key": "birim_grup_kiyas",
+   "baslik": "Birim bazında grup karşılaştırması",
+   "esik": 0.8,
+   "sutunlar": [
+    "kalem_olcu_birimi"
+   ],
+   "ekranlar": [
+    "Fiyat",
+    "Firma çekmecesi"
+   ]
+  },
+  {
+   "key": "birim_fiyat_endeksi",
+   "baslik": "Birim başına fiyat endeksi",
+   "esik": 0.8,
+   "sutunlar": [
+    "kalem_olcu_birimi",
+    "birim_fiyat"
+   ],
+   "ekranlar": [
+    "Fiyat"
+   ]
+  },
+  {
+   "key": "miktar_tutarliligi",
+   "baslik": "Teslim / sipariş miktar tutarlılığı",
+   "esik": 0.8,
+   "sutunlar": [
+    "kalem_olcu_birimi",
+    "teslim"
+   ],
+   "ekranlar": [
+    "Kalem çekmecesi"
+   ]
+  },
+  {
+   "key": "grup_ici_alim",
+   "baslik": "Grup içi alımlar",
+   "esik": 0.8,
+   "sutunlar": [
+    "grup_vkn_eslesme"
+   ],
+   "ekranlar": [
+    "Özet",
+    "Harcama"
+   ]
+  },
+  {
+   "key": "okunur_kategori",
+   "baslik": "Okunur kategori raporları",
+   "esik": 0.8,
+   "sutunlar": [
+    "grup_kategori_adlari"
+   ],
+   "ekranlar": [
+    "Raporlar",
+    "Harcama",
+    "Özet"
+   ]
+  },
+  {
+   "key": "kategori_firma_kiyas",
+   "baslik": "Kategori bazında firma karşılaştırması",
+   "esik": 0.8,
+   "sutunlar": [
+    "grup_kategori_adlari",
+    "kategori"
+   ],
+   "ekranlar": [
+    "Firma çekmecesi",
+    "Fiyat"
+   ]
+  },
+  {
+   "key": "gercek_otif",
+   "baslik": "Gerçek OTIF (söz verilen tarihe göre)",
+   "esik": 0.8,
+   "sutunlar": [
+    "soz_teslim_tarihi",
+    "teslim"
+   ],
+   "ekranlar": [
+    "Performans",
+    "Risk"
+   ]
+  },
+  {
+   "key": "gecikme_gunu",
+   "baslik": "Tedarikçi gecikme günü",
+   "esik": 0.8,
+   "sutunlar": [
+    "soz_teslim_tarihi",
+    "teslim"
+   ],
+   "ekranlar": [
+    "Performans",
+    "Tedarikçi çekmecesi"
+   ]
+  },
+  {
+   "key": "gecikme_cezasi",
+   "hesap_yok": true,
+   "baslik": "Gecikme cezası maruziyeti",
+   "esik": 0.8,
+   "sutunlar": [
+    "soz_teslim_tarihi",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Risk"
+   ]
+  },
+  {
+   "key": "kalem_gecikme",
+   "baslik": "Kalem gecikme günü",
+   "esik": 0.8,
+   "sutunlar": [
+    "soz_teslim_tarihi",
+    "teslim"
+   ],
+   "ekranlar": [
+    "Kalem çekmecesi"
+   ]
+  },
+  {
+   "key": "teslim_guvenilirligi",
+   "baslik": "Teslim güvenilirlik karnesi",
+   "esik": 0.8,
+   "sutunlar": [
+    "soz_teslim_tarihi",
+    "tedarikci",
+    "teslim"
+   ],
+   "ekranlar": [
+    "Tedarikçi çekmecesi",
+    "Performans"
+   ]
+  },
+  {
+   "key": "uclu_eslesme_tutar",
+   "baslik": "Tutar düzeyinde 3'lü eşleşme",
+   "esik": 0.8,
+   "sutunlar": [
+    "fatura_tutari_no",
+    "teslim"
+   ],
+   "ekranlar": [
+    "Nakit ve vade",
+    "Kalem çekmecesi"
+   ]
+  },
+  {
+   "key": "mukerrer_fatura",
+   "baslik": "Mükerrer fatura tespiti",
+   "esik": 0.8,
+   "sutunlar": [
+    "fatura_tutari_no"
+   ],
+   "ekranlar": [
+    "Bulgular"
+   ]
+  },
+  {
+   "key": "fatura_siparis_farki",
+   "baslik": "Fatura – sipariş tutar farkı",
+   "esik": 0.8,
+   "sutunlar": [
+    "fatura_tutari_no",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Nakit ve vade",
+    "Bulgular"
+   ]
+  },
+  {
+   "key": "faturalanmamis_tutar",
+   "baslik": "Faturalanmamış tutar",
+   "esik": 0.8,
+   "sutunlar": [
+    "fatura_tutari_no",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Nakit ve vade"
+   ]
+  },
+  {
+   "key": "kapanma_suresi",
+   "baslik": "Kalem kapanma süresi (onaydan kapanışa)",
+   "esik": 0.8,
+   "sutunlar": [
+    "siparis_durumu_kapanma",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Sipariş çekmecesi"
+   ]
+  },
+  {
+   "key": "onay_siparis_gecikmesi",
+   "baslik": "Sipariş → onay süresi (onay hızı)",
+   "esik": 0.8,
+   "sutunlar": [
+    "siparis_olusturma_tarihi",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Performans",
+    "Süreç ve uyum",
+    "Sipariş çekmecesi"
+   ]
+  },
+  {
+   "key": "siparis_sureleri",
+   "baslik": "Sipariş süreleri (talep → sipariş · sipariş → onay)",
+   "esik": 0.8,
+   "sutunlar": [
+    "siparis_olusturma_tarihi"
+   ],
+   "ekranlar": [
+    "Performans",
+    "Sipariş çekmecesi"
+   ],
+   "kapsam": {
+    "sira": 14,
+    "alanlar": [
+     "siparis.siparis_tarihi"
+    ]
+   }
+  },
+  {
+   "key": "sozlesme_disi",
+   "baslik": "Sözleşme dışı harcama",
+   "esik": 0.8,
+   "sutunlar": [
+    "sozlesme_no",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Süreç ve uyum"
+   ]
+  },
+  {
+   "key": "sozlesme_fiyati",
+   "baslik": "Sözleşme fiyatına uyum",
+   "esik": 0.8,
+   "sutunlar": [
+    "sozlesme_no",
+    "birim_fiyat"
+   ],
+   "ekranlar": [
+    "Fiyat",
+    "Sipariş çekmecesi"
+   ]
+  },
+  {
+   "key": "cerceve_kullanimi",
+   "baslik": "Çerçeve anlaşma kullanımı",
+   "esik": 0.8,
+   "sutunlar": [
+    "sozlesme_no"
+   ],
+   "ekranlar": [
+    "Süreç ve uyum"
+   ]
+  },
+  {
+   "key": "butce_gerceklesen",
+   "hesap_yok": true,
+   "baslik": "Bütçeye göre gerçekleşen",
+   "esik": 0.8,
+   "sutunlar": [
+    "masraf_merkezi_butce",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Özet",
+    "Raporlar"
+   ]
+  },
+  {
+   "key": "departman_harcama",
+   "hesap_yok": true,
+   "baslik": "Birim / departman harcaması",
+   "esik": 0.8,
+   "sutunlar": [
+    "masraf_merkezi_butce",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Firma çekmecesi",
+    "Raporlar"
+   ]
+  },
+  {
+   "key": "butce_asimi",
+   "hesap_yok": true,
+   "baslik": "Bütçe aşımı uyarısı",
+   "esik": 0.8,
+   "sutunlar": [
+    "masraf_merkezi_butce"
+   ],
+   "ekranlar": [
+    "Özet"
+   ]
+  },
+  {
+   "key": "talep_donusumu",
+   "baslik": "Talep → sipariş dönüşümü",
+   "esik": 0.8,
+   "sutunlar": [
+    "talep_dokumu",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Süreç ve uyum",
+    "Sipariş çekmecesi"
+   ]
+  },
+  {
+   "key": "bekleyen_talep",
+   "baslik": "Reddedilen / bekleyen talepler",
+   "esik": 0.8,
+   "sutunlar": [
+    "talep_dokumu"
+   ],
+   "ekranlar": [
+    "Süreç ve uyum",
+    "Risk"
+   ]
+  },
+  {
+   "key": "talep_miktar_farki",
+   "baslik": "Talep – sipariş miktar farkı",
+   "esik": 0.8,
+   "sutunlar": [
+    "talep_dokumu",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Sipariş çekmecesi"
+   ]
+  },
+  {
+   "key": "talep_yasi",
+   "baslik": "Talep yaşı",
+   "esik": 0.8,
+   "sutunlar": [
+    "talep_dokumu"
+   ],
+   "ekranlar": [
+    "Süreç ve uyum"
+   ]
+  },
+  {
+   "key": "teklif_kimligi",
+   "baslik": "Teklif veren tedarikçi kimliği (kesin)",
+   "esik": 0.8,
+   "sutunlar": [
+    "teklif_vkn_no",
+    "teklif"
+   ],
+   "ekranlar": [
+    "Teklifler",
+    "Tedarikçi çekmecesi"
+   ]
+  },
+  {
+   "key": "kazanim_orani",
+   "baslik": "Teklif kazanım oranı (kesin)",
+   "esik": 0.8,
+   "sutunlar": [
+    "teklif_vkn_no",
+    "teklif"
+   ],
+   "ekranlar": [
+    "Tedarikçi portföyü",
+    "Teklifler"
+   ]
+  },
+  {
+   "key": "gercek_dpo",
+   "baslik": "Gerçek DPO (ödeme gün sayısı)",
+   "esik": 0.8,
+   "sutunlar": [
+    "gercek_odeme_tarihi",
+    "fatura_durumu"
+   ],
+   "ekranlar": [
+    "Nakit ve vade"
+   ]
+  },
+  {
+   "key": "erken_gec_odeme",
+   "baslik": "Erken / geç ödeme",
+   "esik": 0.8,
+   "sutunlar": [
+    "gercek_odeme_tarihi",
+    "odeme"
+   ],
+   "ekranlar": [
+    "Nakit ve vade",
+    "Tedarikçi çekmecesi"
+   ]
+  },
+  {
+   "key": "erken_odeme_iskontosu",
+   "baslik": "Erken ödeme iskontosu fırsatı",
+   "esik": 0.8,
+   "sutunlar": [
+    "gercek_odeme_tarihi",
+    "odeme"
+   ],
+   "ekranlar": [
+    "Nakit ve vade"
+   ]
+  },
+  {
+   "key": "cari_bakiye",
+   "baslik": "Cari bakiye",
+   "esik": 1.0,
+   "sutunlar": [
+    "tedarikci_bakiye"
+   ],
+   "ekranlar": [
+    "Nakit ve vade"
+   ],
+   "kapsam": {
+    "sira": 11,
+    "alanlar": [
+     "cari.satir"
+    ]
+   }
+  },
+  {
+   "key": "borc_yaslandirma",
+   "baslik": "Borç yaşlandırma",
+   "esik": 0.8,
+   "sutunlar": [
+    "tedarikci_bakiye"
+   ],
+   "ekranlar": [
+    "Nakit ve vade"
+   ]
+  },
+  {
+   "key": "vade_uyumu",
+   "baslik": "Bakiye – vade uyumu",
+   "esik": 0.8,
+   "sutunlar": [
+    "tedarikci_bakiye",
+    "odeme"
+   ],
+   "ekranlar": [
+    "Nakit ve vade"
+   ]
+  },
+  {
+   "key": "bakiye_riski",
+   "baslik": "Bakiye riski",
+   "esik": 0.8,
+   "sutunlar": [
+    "tedarikci_bakiye"
+   ],
+   "ekranlar": [
+    "Risk"
+   ]
+  },
+  {
+   "key": "yildan_yila",
+   "baslik": "Yıldan yıla harcama",
+   "esik": 0.8,
+   "sutunlar": [
+    "onceki_yillar",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Özet",
+    "Harcama"
+   ]
+  },
+  {
+   "key": "mevsimsellik",
+   "baslik": "Mevsimsellik",
+   "esik": 0.8,
+   "sutunlar": [
+    "onceki_yillar",
+    "siparis_temel"
+   ],
+   "ekranlar": [
+    "Harcama"
+   ]
+  },
+  {
+   "key": "yillik_enflasyon",
+   "baslik": "Yıllık fiyat enflasyonu",
+   "esik": 0.8,
+   "sutunlar": [
+    "onceki_yillar",
+    "birim_fiyat"
+   ],
+   "ekranlar": [
+    "Fiyat"
+   ]
+  },
+  {
+   "key": "onceki_yil_karsilastirma",
+   "baslik": "Önceki yıl karşılaştırması (tüm ekranlar)",
+   "esik": 0.8,
+   "sutunlar": [
+    "onceki_yillar"
+   ],
+   "ekranlar": [
+    "Özet",
+    "Performans",
+    "Raporlar"
+   ]
+  },
+  {
+   "key": "tedarikci_sadakati",
+   "baslik": "Tedarikçi sürekliliği (yıllar arası)",
+   "esik": 0.8,
+   "sutunlar": [
+    "onceki_yillar",
+    "tedarikci"
+   ],
+   "ekranlar": [
+    "Tedarikçi portföyü"
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "key": "ppv",
+   "sutun": "kalem_olcu_birimi",
+   "baslik": "Örnek: birim gelince PPV",
+   "alt": "bu ekran bugün kilitli; sütun gelince böyle görünür",
+   "tur": "cubuk",
+   "birim": "Mn TRY",
+   "satirlar": [
+    {
+     "etiket": "Örnek ürün A · EUR/kg",
+     "yuzde": 49.2,
+     "tutar_mn": 0.7
+    },
+    {
+     "etiket": "Örnek ürün B · TRY/m³",
+     "yuzde": 21.9,
+     "tutar_mn": 0.48
+    },
+    {
+     "etiket": "Örnek ürün C · TRY/m³",
+     "yuzde": 7.5,
+     "tutar_mn": 0.41
+    },
+    {
+     "etiket": "Örnek ürün D · TRY/ton",
+     "yuzde": 2.9,
+     "tutar_mn": 0.3
+    }
+   ],
+   "not": "çubuk = fark tutarı (Mn TRY) · yüzde bilgi için · birimle birlikte başlık 'TRY/ton' der; farklı birimde alınan aynı kod ayrı satır olur, şüphe listesi boşalır"
+  },
+  {
+   "key": "gecikme",
+   "sutun": "soz_teslim_tarihi",
+   "baslik": "Örnek: söz verilen tarih gelince gecikme",
+   "alt": "bugün kilitli",
+   "tur": "histogram",
+   "birim": "kalem",
+   "kovalar": [
+    {
+     "etiket": "erken",
+     "deger": 18,
+     "ton": "iyi"
+    },
+    {
+     "etiket": "zamanında",
+     "deger": 52,
+     "ton": "bilgi"
+    },
+    {
+     "etiket": "1–7",
+     "deger": 19,
+     "ton": "dikkat"
+    },
+    {
+     "etiket": "8–30",
+     "deger": 10,
+     "ton": "dikkat"
+    },
+    {
+     "etiket": "31–90",
+     "deger": 5,
+     "ton": "kotu"
+    },
+    {
+     "etiket": "90+",
+     "deger": 2,
+     "ton": "kotu"
+    }
+   ],
+   "not": "Gerçek OTIF bugünkü '90 gün' varsayımının yerini alır; kalem çekmecesinde 'gecikme günü' satırı açılır"
+  }
+ ]
+}

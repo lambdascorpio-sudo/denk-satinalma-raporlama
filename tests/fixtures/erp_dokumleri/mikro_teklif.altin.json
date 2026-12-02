@@ -1,0 +1,18 @@
+{
+ "dosya": "mikro_teklif.csv",
+ "veri_turu": "quotes",
+ "satir": 700,
+ "esleme": {
+  "internal_req_no": "Dahili Sip. No",
+  "rfq_no": "RFQ No",
+  "company_code": "Firma Kodu",
+  "supplier_name": "Tedarikçi",
+  "product_name": "Malzeme",
+  "price": "Teklif Fiyatı",
+  "quantity": "Mkt",
+  "unit": "Br.",
+  "currency": "PB",
+  "quote_date": "Teklif Tarihi",
+  "notes": "Not"
+ }
+}

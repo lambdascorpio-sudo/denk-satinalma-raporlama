@@ -1,0 +1,18 @@
+{
+ "dosya": "logo_cari.xlsx",
+ "veri_turu": "ledger",
+ "satir": 400,
+ "esleme": {
+  "company_code": "Firma Kodu",
+  "cari_code": "Cari Kod",
+  "supplier_name": "Cari Adı",
+  "supplier_vkn": "VKN/TCKN",
+  "debt": "Borç",
+  "credit": "Alacak",
+  "balance": "Bakiye",
+  "currency": "Döviz",
+  "debt_tl": "Borç TL",
+  "credit_tl": "Alacak TL",
+  "balance_tl": "Bakiye TL"
+ }
+}

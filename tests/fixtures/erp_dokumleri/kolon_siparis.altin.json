@@ -1,0 +1,21 @@
+{
+ "dosya": "kolon_siparis.csv",
+ "veri_turu": "orders",
+ "satir": 400,
+ "esleme": {
+  "order_no": "Sipariş No",
+  "company_code": "Firma Kodu",
+  "supplier_name": "Tedarikçi Adı",
+  "supplier_vkn": "Kolon4",
+  "approval_date": "Kolon5",
+  "product_name": "Malzeme Adı",
+  "quantity": "Kolon7",
+  "unit": "Kolon8",
+  "unit_price": "Kolon9",
+  "currency": "Kolon10",
+  "exchange_rate": "Kolon11",
+  "amount_excl_tax": "Kolon12",
+  "amount_incl_tax": "Kolon13",
+  "delivery_status": "Kolon15"
+ }
+}

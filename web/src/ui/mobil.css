@@ -1,0 +1,1125 @@
+/*
+ * Denk UI 1.1 — telefon/tablet bileşenleri (tasarım: docs/tasarim/donusler/mesaj4, mobil-* ve tablet-*
+ * dosyaları). Yalnız belirteç (--dui-*) kullanır.
+ */
+
+/* ── Alt başparmak çubuğu (1.1; Tur 6 K4: telefon + tablet dikey, tüm gezinme altta) ───────── */
+.dui-thumbbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  background: var(--dui-color-surface);
+  border-top: 1px solid var(--dui-color-line);
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}
+.dui-thumbbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.dui-thumbbar a,
+.dui-thumbbar__more {
+  min-height: var(--dui-thumbbar-h);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+  text-decoration: none;
+}
+.dui-thumbbar a > span,
+.dui-thumbbar__more > span {
+  white-space: nowrap;
+}
+/* sekmedeki sayaç (ör. Risk bekleyen): simgenin sağ üstünde, etiketi itmez */
+.dui-thumbbar a {
+  position: relative;
+}
+.dui-thumbbar a > .dui-count {
+  position: absolute;
+  top: 4px;
+  left: calc(50% + 6px);
+}
+.dui-thumbbar__more {
+  width: 100%;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+.dui-thumbbar a.active,
+.dui-thumbbar a[aria-current='page'],
+.dui-thumbbar__more--on,
+.dui-thumbbar__more[aria-expanded='true'] {
+  color: var(--dui-color-accent);
+  font-weight: 600;
+  box-shadow: inset 0 2px 0 var(--dui-color-accent);
+}
+.dui-thumbbar a:focus-visible,
+.dui-thumbbar__more:focus-visible {
+  outline: 2px solid var(--dui-color-accent);
+  outline-offset: -4px;
+}
+/* çubuk varken içerik çubuğun altında kalmasın */
+@media (max-width: 1023px) {
+  body:has(.dui-thumbbar) .dui-main {
+    padding-bottom: calc(var(--dui-thumbbar-h) + 32px + env(safe-area-inset-bottom, 0px));
+  }
+  body:has(.dui-thumbbar) .dui-phonepage__actions {
+    bottom: calc(var(--dui-thumbbar-h) + 1px + env(safe-area-inset-bottom, 0px));
+  }
+  /* yapışık alt çubuk (dui-footbar--sticky) başparmak çubuğunun üstünde durur */
+  body:has(.dui-thumbbar) .dui-footbar--sticky {
+    bottom: calc(var(--dui-thumbbar-h) + 1px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* "Daha fazla" alttan açılan sayfa: grup başlıklarıyla kalan gezinme, tema, hesap */
+.dui-sheet__scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  background: var(--dui-color-shadow);
+}
+.dui-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  max-height: 86vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--dui-color-surface);
+  color: var(--dui-color-text);
+  border: 1px solid var(--dui-color-line);
+  border-bottom: 0;
+  border-radius: var(--dui-radius-xl) var(--dui-radius-xl) 0 0;
+  box-shadow: 0 -18px 40px -16px var(--dui-color-shadow);
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}
+.dui-sheet:focus {
+  outline: none;
+}
+.dui-sheet__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px var(--dui-page-pad);
+  border-bottom: 1px solid var(--dui-color-line);
+}
+.dui-sheet__title {
+  font-weight: 600;
+}
+.dui-sheet__body {
+  --dui-kap-ust: 4px;
+  overflow: auto;
+  padding: var(--dui-kap-ust) var(--dui-page-pad) 16px;
+  display: flex;
+  flex-direction: column;
+}
+.dui-sheet__group {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--dui-color-line);
+}
+.dui-sheet__group:last-child {
+  border-bottom: 0;
+}
+/* Tur 83 (telefon ölçümü: "Daha fazla" gövdesi kendi içinde 1.178 px kayıyordu): bölümler sütunlara akar (telefonda 2,
+   600 px üstünde 3) — öğe bölünmez, bölüm başlığı öğesinden ayrılmaz; satır bölümleri (Görünüm, Hesap) tam genişlik */
+.dui-sheet--more > .dui-sheet__body {
+  display: block;
+  columns: 2;
+  column-gap: 16px;
+}
+.dui-sheet--more .dui-sheet__group {
+  padding: 4px 0;
+}
+.dui-sheet--more .dui-sheet__group-title {
+  break-after: avoid;
+}
+.dui-sheet--more .dui-sheet__list > li {
+  break-inside: avoid;
+}
+.dui-sheet--more .dui-sheet__group:has(> .dui-sheet__row) {
+  column-span: all;
+}
+@media (min-width: 600px) {
+  .dui-sheet--more > .dui-sheet__body {
+    columns: 3;
+  }
+}
+.dui-sheet__group-title {
+  margin: 4px 0;
+  font-size: var(--dui-type-small);
+  font-weight: 600;
+  color: var(--dui-color-text-3);
+}
+.dui-sheet__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.dui-sheet__list a {
+  display: flex;
+  align-items: center;
+  min-height: var(--dui-hit-touch);
+  padding: 0 8px;
+  border-radius: var(--dui-radius-m);
+  color: var(--dui-color-text);
+  text-decoration: none;
+}
+.dui-sheet__list a.active,
+.dui-sheet__list a[aria-current='page'] {
+  font-weight: 600;
+  color: var(--dui-color-accent);
+  box-shadow: inset 3px 0 0 var(--dui-color-accent);
+}
+.dui-sheet__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  min-height: var(--dui-hit-touch);
+}
+.dui-sheet__who {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1 1 100%;
+  min-width: 0;
+}
+
+/* ── Bağlantı şeridi ───────────────────────────────────────────────── */
+.dui-connstrip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px var(--dui-page-pad);
+  font-size: var(--dui-type-small);
+  background: color-mix(in srgb, var(--dui-color-warning) 12%, var(--dui-color-surface));
+  color: var(--dui-color-text);
+  border-bottom: 1px solid color-mix(in srgb, var(--dui-color-warning) 40%, transparent);
+}
+.dui-connstrip > .dui-icon {
+  color: var(--dui-color-warning);
+  flex: none;
+}
+.dui-connstrip__text {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  min-width: 0;
+  flex: 1;
+}
+.dui-connstrip__detail {
+  color: var(--dui-color-text-2);
+}
+.dui-connstrip__action button {
+  min-height: var(--dui-hit-min);
+  padding: 0 12px;
+  border: 1px solid var(--dui-color-line);
+  border-radius: var(--dui-radius-l);
+  background: var(--dui-color-surface);
+  color: var(--dui-color-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ── Tam ekran sayfa + dokunmatik satır ────────────────────────────── */
+.dui-phonepage {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  /* ana alanın üst boşluğu kadar yukarı (masaüstü .dui-subnav ile aynı hesap): sabit -24, üst boşluk 8'e inince
+     sayfa 16 px üst çubuğun altına biniyordu (390'da ölçüldü: 15 px) */
+  margin: calc(-1 * var(--dui-main-pad-top)) calc(-1 * var(--dui-page-pad)) 0;
+}
+.dui-phonepage__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px var(--dui-page-pad);
+  border-bottom: 1px solid var(--dui-color-line);
+  background: var(--dui-color-surface);
+}
+.dui-phonepage__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--dui-hit-touch);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--dui-color-accent);
+  font: inherit;
+  font-size: var(--dui-type-md);
+  cursor: pointer;
+}
+.dui-phonepage__tools {
+  display: inline-flex;
+  gap: 4px;
+}
+.dui-phonepage__tools button {
+  min-width: var(--dui-hit-touch);
+  min-height: var(--dui-hit-touch);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: none;
+  color: var(--dui-color-text-2);
+  cursor: pointer;
+}
+.dui-phonepage__body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0 var(--dui-page-pad);
+}
+.dui-phonepage__actions {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px var(--dui-page-pad);
+  background: var(--dui-color-bg);
+  border-top: 1px solid var(--dui-color-line);
+}
+.dui-phonepage__actions .dui-btn,
+.dui-phonepage__actions > button {
+  min-height: 50px;
+  width: 100%;
+  justify-content: center;
+}
+.dui-phonepage__row2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px;
+}
+
+.dui-touchlist {
+  display: flex;
+  flex-direction: column;
+  margin: 0 calc(-1 * var(--dui-page-pad));
+  border-top: 1px solid var(--dui-color-line);
+}
+.dui-touchlist__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 var(--dui-page-pad);
+}
+.dui-touchlist__head h2 {
+  margin: 0;
+  font-size: var(--dui-type-section);
+  font-weight: 600;
+}
+.dui-touchlist__label {
+  padding: 12px var(--dui-page-pad) 4px;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-touchrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 64px;
+  padding: 10px var(--dui-page-pad);
+  border: 0;
+  border-bottom: 1px solid var(--dui-color-line);
+  background: var(--dui-color-surface);
+  color: var(--dui-color-text);
+  font: inherit;
+  text-align: left;
+}
+button.dui-touchrow {
+  cursor: pointer;
+}
+button.dui-touchrow:focus-visible {
+  outline: 2px solid var(--dui-color-accent);
+  outline-offset: -2px;
+}
+.dui-touchrow--new {
+  background: var(--dui-color-accent-soft);
+}
+.dui-touchrow__icon {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--dui-color-sunken);
+  color: var(--dui-color-text-2);
+}
+.dui-touchrow__icon--uyari {
+  color: var(--dui-color-warning);
+}
+.dui-touchrow__icon--tehlike {
+  background: var(--dui-color-danger);
+  color: var(--dui-color-on-accent);
+}
+.dui-touchrow__text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+.dui-touchrow__primary {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Tur 88-F: ana satır sarar, kesilmez */
+.dui-touchrow--sar .dui-touchrow__primary {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.dui-touchrow__secondary,
+.dui-touchrow__meta {
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-2);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dui-touchrow__meta {
+  color: var(--dui-color-text-3);
+}
+.dui-touchrow__value {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex: none;
+  font-size: var(--dui-type-md);
+  font-weight: 600;
+}
+.dui-touchrow__unit {
+  font-size: var(--dui-type-small);
+  font-weight: 400;
+  color: var(--dui-color-text-3);
+}
+.dui-touchrow__chev {
+  color: var(--dui-color-text-3);
+  flex: none;
+}
+
+/* ── KPI kaydırma (1.0.1: 390'da 1,4 kutu görünür) ──────────────────── */
+.dui-kpi-rail {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 72%;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  margin: 0 calc(-1 * var(--dui-page-pad));
+  padding: 2px var(--dui-page-pad) 6px;
+  scrollbar-width: none;
+}
+.dui-kpi-rail::-webkit-scrollbar {
+  display: none;
+}
+.dui-kpi-rail > * {
+  scroll-snap-align: start;
+  min-width: 0;
+}
+
+/* ── Özet: kısa cümle, tazelik ─────────────────────────────────────── */
+.dui-pocket {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.dui-pocket .dui-sentence {
+  font-size: var(--dui-type-sentence);
+}
+.dui-freshness {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  align-items: center;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-freshness .dui-icon {
+  vertical-align: -3px;
+}
+/* Tur 94-E Z: cep sayfasının son satırı — eylem düğmesi ile tazelik bilgisi tek satırda (sığmazsa alta iner) */
+.dui-pocket__alt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.dui-pocket__alt > .dui-btn {
+  flex: none;
+}
+.dui-pocket__alt > .dui-freshness {
+  flex: 1 1 auto;
+  justify-content: flex-end;
+  margin: 0;
+  text-align: right;
+}
+/* Tur 94-E Z: boş yeri satırla dolduran cep sayfası (`dui-pocket--dolu`) alt menünün üstünde ek 32 px pay bırakmaz */
+@media (max-width: 767px) {
+  body:has(.dui-thumbbar) .dui-main:has(> .dui-pocket--dolu) {
+    padding-bottom: calc(var(--dui-thumbbar-h) + 12px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* ── Sayı kutuları (tam ekran sayfa, kart) ─────────────────── */
+.dui-figs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+}
+.dui-fig {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 14px;
+  border-radius: var(--dui-radius-l);
+  background: var(--dui-color-sunken);
+}
+.dui-fig__label {
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-2);
+}
+.dui-fig__value {
+  font-family: var(--dui-font-num);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--dui-type-kpi);
+  font-weight: 600;
+  line-height: 1.2;
+}
+.dui-fig__sub {
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-pkv {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 6px 12px;
+  margin: 0;
+  font-size: var(--dui-type-small);
+}
+.dui-pkv dt {
+  color: var(--dui-color-text-2);
+}
+.dui-pkv dd {
+  margin: 0;
+  text-align: right;
+}
+
+/* ── Arama kutusu ──────────────────────────────────────────────────── */
+.dui-searchbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  min-height: 48px;
+  border-radius: var(--dui-radius-l);
+  background: var(--dui-color-sunken);
+  color: var(--dui-color-text-2);
+}
+.dui-searchbox input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 16px; /* iOS: 16 px altı odakta yakınlaştırır */
+  color: var(--dui-color-text);
+  outline: none;
+}
+
+/* ── Akış listesi (harita telefonda) ───────────────────────────────── */
+.dui-flowlist__row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.dui-flowlist__line {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.dui-flowlist__name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dui-flowlist__pct {
+  font-family: var(--dui-font-num);
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+  min-width: 44px;
+  text-align: right;
+}
+.dui-flowlist__bar {
+  height: 6px;
+  border-radius: var(--dui-radius-pill);
+  background: var(--dui-color-ribbon);
+}
+.dui-flowlist__bar--on {
+  background: var(--dui-color-accent);
+}
+.dui-flowlist__bar--hatch {
+  background: var(--dui-hatch-bg);
+  border: 1px dashed var(--dui-color-line);
+}
+
+/* ── Tablet toplantı modu ──────────────────────────────────────────── */
+.dui-meeting {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--dui-color-bg);
+  color: var(--dui-color-text);
+  font-family: var(--dui-font);
+}
+.dui-meeting__bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 28px;
+  border-bottom: 1px solid var(--dui-color-line);
+  background: var(--dui-color-surface);
+}
+.dui-meeting__tabs {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+  overflow-x: auto;
+}
+.dui-meeting__tabs button {
+  min-height: var(--dui-hit-touch);
+  padding: 0 14px;
+  border: 0;
+  border-radius: var(--dui-radius-pill);
+  background: none;
+  color: var(--dui-color-text-2);
+  font: inherit;
+  font-size: var(--dui-type-md);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.dui-meeting__tabs button[aria-selected='true'] {
+  background: var(--dui-color-text);
+  color: var(--dui-color-bg);
+  font-weight: 600;
+}
+.dui-meeting__count {
+  font-family: var(--dui-font-num);
+  color: var(--dui-color-text-2);
+}
+.dui-meeting__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px 32px;
+  touch-action: pan-y;
+}
+.dui-meeting__body .dui-sentence {
+  font-size: 40px;
+  line-height: 1.25;
+}
+.dui-meeting__body .dui-kpi__value {
+  font-size: 44px;
+}
+.dui-meeting__foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 32px 20px;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-meeting__foot button {
+  border: 0;
+  background: none;
+  color: var(--dui-color-accent);
+  font: inherit;
+  min-height: var(--dui-hit-touch);
+  cursor: pointer;
+}
+@media (max-width: 1100px) {
+  .dui-meeting__body .dui-sentence {
+    font-size: 30px;
+  }
+  .dui-meeting__body .dui-kpi__value {
+    font-size: 34px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .dui-meeting__body {
+    animation: dui-meeting-in 180ms ease-out;
+  }
+}
+@keyframes dui-meeting-in {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.dui-phonepage__title {
+  margin: 0;
+  font-size: var(--dui-type-title);
+  font-weight: 600;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.dui-phonepage__h2 {
+  margin: 0 0 4px;
+  font-size: var(--dui-type-section);
+  font-weight: 600;
+}
+.dui-phonepage__p {
+  margin: 0;
+}
+.dui-phonepage__sub {
+  margin: 0;
+  color: var(--dui-color-text-2);
+}
+
+/* genel <button> kuralı (styles/app.css) dokunmatik satırı kart gibi yuvarlatmasın */
+.dui-touchrow {
+  border-radius: 0;
+  margin: 0;
+}
+.dui-flowlist__row {
+  flex: 1;
+  min-width: 0;
+}
+.dui-flowlist__bar {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.dui-kpi-rail {
+  scroll-padding-inline: var(--dui-page-pad);
+}
+
+/* mesaj12 R5: telefonda seçim — uzun bas, sonra dokun; alt çubuk üç eylem */
+.dui-touchrow--selected {
+  background: var(--dui-color-accent-soft);
+}
+.dui-touchrow__check {
+  color: var(--dui-color-accent);
+  flex: none;
+}
+.dui-selbar--compact {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+}
+@media (max-width: 1023px) {
+  /* Tur 85: + 1 px = alt menünün üst çizgisi (gerçek boy `--dui-thumbbar-h` + 1); çubuk alt menüye binmez */
+  body:has(.dui-thumbbar) .dui-selbar--compact {
+    bottom: calc(var(--dui-thumbbar-h) + 1px + env(safe-area-inset-bottom, 0px));
+  }
+  /* Tur 85: liste alt şeridiyle (`.dui-listfoot`, z 3) aynı konuma yapışır; seçim varken çubuk üstte, alt menünün (z 30) altında */
+  .dui-selbar--compact {
+    z-index: 4;
+  }
+}
+
+/* ── Üst şerit (mesaj22: önizleme · yetki güncellendi) ─────────────── */
+.dui-topstrip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 4px var(--dui-page-pad);
+  font-size: var(--dui-type-small);
+  flex-wrap: wrap;
+}
+.dui-topstrip > .dui-icon {
+  flex: none;
+}
+.dui-topstrip--ters {
+  background: var(--dui-color-text);
+  color: var(--dui-color-bg);
+}
+.dui-topstrip--notr {
+  background: var(--dui-color-sunken);
+  color: var(--dui-color-text);
+  border-bottom: 1px solid var(--dui-color-line);
+}
+.dui-topstrip__title {
+  font-weight: 600;
+}
+.dui-topstrip--notr .dui-topstrip__title {
+  font-weight: 500;
+}
+.dui-topstrip__detail {
+  opacity: 0.8;
+  min-width: 0;
+}
+.dui-topstrip__action {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+/* Tur 94-C: dikkat tonu — ortalı tek satır, uyarı rengi; telefonda solda başlık, sağda bitişik düğmeler */
+.dui-topstrip--dikkat {
+  justify-content: center;
+  flex-wrap: nowrap;
+  min-height: 36px;
+  padding-block: 0;
+  gap: 12px;
+  background: color-mix(in srgb, var(--dui-color-warning) 10%, var(--dui-color-surface));
+  border-bottom: 1px solid color-mix(in srgb, var(--dui-color-warning) 25%, var(--dui-color-surface));
+  color: var(--dui-color-text);
+}
+.dui-topstrip--dikkat > .dui-icon {
+  color: var(--dui-color-warning);
+}
+.dui-topstrip--dikkat .dui-topstrip__action {
+  margin-left: 4px;
+}
+.dui-topstrip--dikkat .dui-btn {
+  min-height: 28px;
+  height: 28px;
+  padding-inline: 10px;
+}
+.dui-topstrip__kisa {
+  display: none;
+}
+@media screen and (max-width: 767px) {
+  .dui-topstrip--dikkat {
+    justify-content: flex-start;
+    min-height: 44px;
+    padding: 0 0 0 12px;
+    gap: 8px;
+  }
+  .dui-topstrip--dikkat .dui-topstrip__action {
+    margin-left: auto;
+    align-self: stretch;
+    gap: 0;
+  }
+  .dui-topstrip--dikkat .dui-btn {
+    height: 100%;
+    min-height: 44px;
+    border: 0;
+    border-left: 1px solid color-mix(in srgb, var(--dui-color-warning) 25%, var(--dui-color-surface));
+    border-radius: 0;
+    background: transparent;
+    color: var(--dui-color-text);
+    padding-inline: 14px;
+  }
+  .dui-topstrip--dikkat .dui-btn--primary {
+    color: var(--dui-color-accent);
+  }
+  .dui-topstrip--dikkat .dui-btn > .dui-icon,
+  .dui-topstrip__uzun {
+    display: none;
+  }
+  .dui-topstrip__kisa {
+    display: inline;
+  }
+}
+/* ── Tur 86: telefon liste ekranı (onaylı tasarım); 768 ve üstünde hiçbir kural çalışmaz ── */
+@media screen and (max-width: 767px) {
+  .dui-listpage { --dui-listfoot-h: 30px; }
+  .dui-tel-serit { display: flex; align-items: center; gap: 8px; height: 52px; box-sizing: border-box; padding: 0 12px 7px; background: var(--dui-color-surface); border-bottom: 1px solid var(--dui-color-line); }
+  .dui-tel-serit__ara { flex: 1; min-width: 0; }
+  .dui-tel-serit__ara .dui-tarama__kutu { margin: 0; padding: 0; position: static; }
+  .dui-tel-serit__filtre, .dui-tel-serit__daha { flex: none; height: 44px; box-sizing: border-box; border: 1px solid var(--dui-color-line); border-radius: var(--dui-radius-m, 6px); background: var(--dui-color-surface); font: inherit; font-size: 14px; cursor: pointer; }
+  .dui-tel-serit__filtre { padding: 0 12px; border-color: var(--dui-color-accent); color: var(--dui-color-accent); font-weight: 500; white-space: nowrap; }
+  .dui-tel-serit__daha { width: 44px; display: flex; align-items: center; justify-content: center; color: var(--dui-color-text); }
+  .dui-tel-etiketler { display: flex; align-items: center; gap: 8px; height: 44px; box-sizing: border-box; padding: 0 12px; overflow-x: auto; }
+  .dui-tel-etiketler:not(:has(.dui-tel-etiket, .dui-tf-cip, .dui-tel-kapsam)) { display: none; }
+  .dui-tel-kapsam { flex: none; height: 28px; box-sizing: border-box; display: flex; align-items: center; padding: 0 10px; border: 1px solid var(--dui-color-line); border-radius: 14px; background: var(--dui-color-sunken); color: var(--dui-color-text); font-size: 13px; font-weight: 500; white-space: nowrap; }
+  .dui-tel-kapsam--uyari { border-color: var(--dui-color-warning); background: var(--dui-color-surface); color: var(--dui-color-warning); }
+  .dui-tel-etiket__ic { height: 28px; box-sizing: border-box; display: flex; align-items: center; gap: 6px; padding: 0 8px 0 10px; border: 1px solid var(--dui-color-line); border-radius: 14px; background: var(--dui-color-sunken); }
+  .dui-tel-etiketler__tablo { display: contents; }
+  .dui-tel-etiket { flex: none; height: 44px; display: flex; align-items: center; padding: 0; border: 0; background: transparent; color: var(--dui-color-text); font: inherit; font-size: 13px; font-weight: 500; cursor: pointer; }
+  .dui-tel-sayfa-kok[hidden] { display: none; }
+  .dui-tel-perde { position: fixed; inset: 0; z-index: 50; background: color-mix(in srgb, var(--dui-color-text) 52%, transparent); }
+  .dui-tel-sayfa { position: fixed; left: 0; right: 0; bottom: 0; z-index: 51; max-height: 80vh; display: flex; flex-direction: column; border-radius: 12px 12px 0 0; background: var(--dui-color-surface); }
+  .dui-tel-sayfa__bas { flex: none; height: 52px; display: flex; align-items: center; padding: 0 4px 0 16px; border-bottom: 1px solid var(--dui-color-line); }
+  .dui-tel-sayfa__bas h2 { flex: 1; margin: 0; font-size: 17px; font-weight: 600; }
+  .dui-tel-sayfa__kapat, .dui-tel-secim-bas__cik { flex: none; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border: 0; background: transparent; color: var(--dui-color-text); cursor: pointer; }
+  .dui-tel-sheet__body { overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding: 12px 16px 16px; }
+  .dui-tel-sheet__body > * { flex: none; }
+  .dui-tel-sheet__body .dui-ritim__kpi, .dui-tel-sheet__body .dui-ritim__satir { height: auto; min-height: 0; }
+  .dui-tel-sheet__body .dui-cati__sag { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+  .dui-tel-sheet__body .dui-tf-arac__ad { display: inline; }
+  .dui-tel-temizle { flex: none; height: 44px; padding: 0 8px; border: 0; background: transparent; color: var(--dui-color-accent); font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; }
+  .dui-tel-segment { padding: 0 16px 16px; }
+  .dui-tel-segment__ad { margin-bottom: 6px; font-size: 13px; font-weight: 500; line-height: 18px; color: var(--dui-color-text-2); }
+  .dui-tel-segment__izgara { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .dui-tel-secenek { height: 44px; box-sizing: border-box; border: 1px solid var(--dui-color-line); border-radius: var(--dui-radius-m, 6px); background: var(--dui-color-surface); color: var(--dui-color-text); font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; }
+  .dui-tel-secenek[aria-pressed='true'] { border-color: var(--dui-color-accent); background: var(--dui-color-accent); color: var(--dui-color-surface); font-weight: 600; }
+  .dui-tel-secenek:disabled { color: var(--dui-color-text-2); cursor: not-allowed; }
+  .dui-tel-goster { width: 100%; height: 48px; font-size: 15px; font-weight: 600; }
+  .dui-listpage .dui-listfoot { min-height: 30px; height: 30px; padding: 0 12px; gap: 12px; font-size: 13px; background: var(--dui-color-sunken); color: var(--dui-color-text-2); }
+  .dui-listfoot__ozet { flex: 1; min-width: 0; display: flex; }
+  .dui-listfoot__ozet:empty { display: none; }
+  /* Tur 94-E Z: sonuç satırı tek parça metin ("201 / 201 satır · toplam …"); esnek dağıtım sayıları satıra yayıyordu */
+  .dui-listfoot__ozet .dui-tf-sonuc { flex: 1; min-width: 0; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dui-listfoot__ozet:not(:empty) ~ .dui-keyhints__end { display: none; }
+  .dui-listfoot .dui-listfoot__more { min-height: 28px; height: 28px; padding: 0 8px; font-size: 13px; }
+  .dui-table--tel2 .dui-table__row:not(.dui-table__row--head) { grid-template-columns: minmax(8ch, 1fr) auto auto; grid-template-rows: 20px 18px; align-content: center; column-gap: 12px; row-gap: 2px; height: 66px; box-sizing: border-box; padding: 0 12px; border: 0; border-bottom: 1px solid var(--dui-color-line); border-radius: 0; box-shadow: none; background: var(--dui-color-surface); }
+  .dui-table--tel2 .dui-table__row:not(.dui-table__row--head) > .dui-table__cell { padding: 0; min-width: 0; line-height: 20px; }
+  .dui-table--tel2 .dui-table__row > .dui-table__cell--ph-title { grid-area: 1 / 1 / 2 / 3; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dui-table--tel2 .dui-table__row > .dui-table__cell.dui-table__cell--ph-value { grid-area: 1 / 3 / 2 / 4; text-align: right; font-family: var(--dui-font-num); font-size: 14px; font-weight: 600; white-space: nowrap; }
+  .dui-table--tel2 .dui-table__row > .dui-table__cell--ph-alt { grid-area: 2 / 1 / 3 / 2; font-size: 13px; line-height: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dui-table--tel2 .dui-table__cell--ph-alt .dui-truncate { overflow: hidden; white-space: nowrap; }
+  .dui-table--tel2 .dui-table__row > .dui-table__cell--ph-meta { grid-area: 2 / 2 / 3 / 3; font-size: 13px; line-height: 18px; white-space: nowrap; }
+  .dui-table--tel2 .dui-table__row:not(:has(.dui-table__cell--ph-alt)) > .dui-table__cell.dui-table__cell--ph-meta { grid-area: 2 / 1 / 3 / 3; text-align: left; overflow: hidden; text-overflow: ellipsis; }
+  .dui-table--tel2 .dui-table__row > .dui-table__cell--ph-badge { grid-area: 2 / 3 / 3 / 4; font-size: 13px; line-height: 18px; white-space: nowrap; }
+  /* Tur 94-E: tabloda ikinci satıra düşen yuva (alt/meta/rozet) yoksa kart tek satır, 44 px (DataTable `dui-table--tel1`; sanal liste aynı yükseklikle hesaplar) */
+  .dui-table--tel1 .dui-table__row:not(.dui-table__row--head) { grid-template-rows: 20px; height: 44px; }
+  .dui-table--tel1.dui-table--selecting .dui-table__row:not(.dui-table__row--head) > .dui-table__cell--check { grid-area: 1 / 1 / 2 / 2; }
+  /* Tur 94-E Z: ikinci satırda yalnız rozet olan tabloda rozet ilk satırda, ad ile değer arasında (`dui-table--tel1r`); boş rozet yer tutmaz */
+  .dui-table--tel1r .dui-table__row:not(.dui-table__row--head) { column-gap: 0; }
+  .dui-table--tel1r .dui-table__row > .dui-table__cell--ph-title { grid-area: 1 / 1 / 2 / 2; }
+  .dui-table--tel1r .dui-table__row > .dui-table__cell--ph-badge { grid-area: 1 / 2 / 2 / 3; line-height: 20px; }
+  .dui-table--tel1r .dui-table__row:not(.dui-table__row--head) > .dui-table__cell--ph-badge:not(:empty) { padding-left: 12px; }
+  .dui-table--tel1r .dui-table__row > .dui-table__cell.dui-table__cell--ph-value { padding-left: 12px; }
+  .dui-table--tel1r.dui-table--selecting .dui-table__row:not(.dui-table__row--head) > .dui-table__cell--ph-title { grid-area: 1 / 2 / 2 / 3; }
+  .dui-table--tel1r.dui-table--selecting .dui-table__row:not(.dui-table__row--head) > .dui-table__cell--ph-badge { grid-area: 1 / 3 / 2 / 4; }
+  .dui-table--tel1r.dui-table--selecting .dui-table__row:not(.dui-table__row--head) > .dui-table__cell.dui-table__cell--ph-value { grid-area: 1 / 4 / 2 / 5; }
+  .dui-table--tel2.dui-table--selecting .dui-table__row:not(.dui-table__row--head) { grid-template-columns: 44px minmax(8ch, 1fr) auto auto; padding-left: 0; }
+  .dui-table--tel2.dui-table--selecting .dui-table__row > .dui-table__cell--check { position: static; grid-area: 1 / 1 / 3 / 2; width: 44px; display: flex; align-items: center; justify-content: center; }
+  .dui-table--tel2.dui-table--selecting .dui-table__row > .dui-table__cell--ph-title { grid-area: 1 / 2 / 2 / 4; }
+  .dui-table--tel2.dui-table--selecting .dui-table__row > .dui-table__cell.dui-table__cell--ph-value { grid-area: 1 / 4 / 2 / 5; }
+  .dui-table--tel2.dui-table--selecting .dui-table__row > .dui-table__cell--ph-alt { grid-area: 2 / 2 / 3 / 3; }
+  .dui-table--tel2.dui-table--selecting .dui-table__row > .dui-table__cell--ph-meta { grid-area: 2 / 3 / 3 / 4; }
+  .dui-table--tel2.dui-table--selecting .dui-table__row:not(:has(.dui-table__cell--ph-alt)) > .dui-table__cell.dui-table__cell--ph-meta { grid-area: 2 / 2 / 3 / 4; }
+  .dui-table--tel2.dui-table--selecting .dui-table__row > .dui-table__cell--ph-badge { grid-area: 2 / 4 / 3 / 5; }
+  body.dui-secim-kipi .dui-thumbbar, body.dui-secim-kipi .dui-tel-serit, body.dui-secim-kipi .dui-tel-etiketler, body.dui-secim-kipi .dui-listfoot { display: none; }
+  body.dui-secim-kipi:has(.dui-thumbbar) .dui-listpage:has(.dui-listfoot) { --dui-tablo-alt: 64px; }
+  body.dui-secim-kipi:has(.dui-thumbbar) .dui-main { padding-bottom: 80px; }
+  .dui-tel-secim-bas { position: fixed; top: 0; left: 0; right: 0; z-index: 45; height: 52px; box-sizing: border-box; display: flex; align-items: center; gap: 4px; padding: 0 4px; background: var(--dui-color-surface); border-bottom: 1px solid var(--dui-color-line); }
+  .dui-tel-secim-bas__ad { flex: 1; min-width: 0; font-size: 17px; font-weight: 600; }
+  .dui-tel-secim-cubuk { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; height: 64px; box-sizing: border-box; display: flex; align-items: center; gap: 8px; padding: 0 12px; background: var(--dui-color-surface); border-top: 1px solid var(--dui-color-line); }
+  .dui-tel-secim-cubuk .dui-btn { height: 44px; min-height: 44px; white-space: nowrap; }
+  .dui-tel-secim-cubuk__ana { flex: 1; min-width: 0; justify-content: center; }
+  .dui-tel-secim-cubuk__not { flex: 1; min-width: 0; font-size: 13px; color: var(--dui-color-text-2); }
+  .dui-tel-pop__panel { position: absolute; right: 12px; bottom: 70px; width: 224px; max-height: 60vh; overflow-y: auto; display: flex; flex-direction: column; border: 1px solid var(--dui-color-line); border-radius: 8px; background: var(--dui-color-surface); box-shadow: 0 4px 12px color-mix(in srgb, var(--dui-color-text) 16%, transparent); }
+  .dui-tel-secim-menu__not { padding: 10px 14px; font-size: 13px; line-height: 18px; color: var(--dui-color-text-2); border-bottom: 1px solid var(--dui-color-line); }
+  .dui-tel-secim-menu__oge { min-height: 44px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 2px; padding: 8px 14px; border: 0; border-bottom: 1px solid var(--dui-color-line); background: transparent; color: var(--dui-color-text); font: inherit; font-size: 14px; font-weight: 500; text-align: left; cursor: pointer; }
+  .dui-tel-secim-menu__oge:disabled { color: var(--dui-color-text-2); cursor: not-allowed; }
+  .dui-tel-secim-menu__neden { font-size: 13px; font-weight: 400; line-height: 18px; color: var(--dui-color-text-2); }
+  .dui-listpage .dui-btn:disabled, .dui-tel-sayfa .dui-btn:disabled, .dui-tel-secim-cubuk .dui-tel-secim-menu__oge:disabled, .dui-tel-segment .dui-tel-secenek:disabled, .dui-tf-telefon-liste .dui-tf-alanbtn:disabled { opacity: 1; color: var(--dui-color-text-2); }
+  .dui-listpage .dui-sayfalama { position: static; }
+  .dui-table--tel2 .dui-table__row.dui-table__row--tam { display: block; height: 66px; box-sizing: border-box; padding: 0 12px; background: var(--dui-color-sunken); }
+  .dui-table--tel2 .dui-table__row--tam > .dui-table__cell--tam { display: flex; align-items: center; height: 100%; padding: 0; font-size: 13px; }
+  .dui-table--tel2 .dui-table__tam-ic { position: static; max-width: 100%; min-width: 0; flex: 1; }
+  .dui-table--tel2 .dui-table__tam-ic > .dui-overflow { display: flex; flex-wrap: wrap; align-items: center; column-gap: 8px; width: 100%; }
+  .dui-table--tel2 .dui-table__tam-ic > .dui-overflow > .dui-overflow { flex: 1 1 0; min-width: 0; }
+  .dui-table--tel2 .dui-table__tam-ic > .dui-overflow > .dui-card__sub { flex: 0 0 100%; min-width: 0; line-height: 18px; }
+  .dui-table--tel2 .dui-grup-kod { display: none; }
+}
+@media print { .dui-tel-secim-bas, .dui-tel-secim-cubuk, .dui-tel-sayfa-kok { display: none; } }
+/* ── Tur 86: telefon analiz, ayar ve özet ekranları; 768 ve üstünde yalnız gizleme kuralları çalışır ── */
+.dui-btn-neden, .dui-grup-indir > svg, .dui-bilgi--toplandi { display: none; }
+@media screen and (max-width: 767px) {
+  .dui-tel-serit[hidden] { display: none; }
+  .dui-tel-secici-nav { position: static; display: flex; align-items: center; gap: 8px; height: 52px; box-sizing: border-box; margin: 0; padding: 0 0 7px; border: 0; border-bottom: 1px solid var(--dui-color-line); background: var(--dui-color-surface); }
+  .dui-tel-secici { flex: 1; min-width: 0; height: 44px; min-height: 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 12px; border: 1px solid var(--dui-color-line); border-radius: var(--dui-radius-m, 6px); background: var(--dui-color-sunken); color: var(--dui-color-text); font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; }
+  .dui-tel-secici__metin { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dui-tel-secici__liste { display: flex; flex-direction: column; }
+  .dui-tel-secici__oge { min-height: 44px; padding: 8px 4px; border: 0; border-bottom: 1px solid var(--dui-color-line); background: transparent; color: var(--dui-color-text); font: inherit; font-size: 14px; font-weight: 500; text-align: left; cursor: pointer; }
+  .dui-tel-secici__oge[aria-current='page'] { color: var(--dui-color-accent); font-weight: 600; }
+  .dui-tel-sheet__body .dui-ayar-menu__ana { min-height: 44px; display: flex; align-items: center; gap: 8px; }
+  .dui-decision { gap: 4px; }
+  .dui-decision .dui-sentence { font-size: 17px; line-height: 24px; }
+  .dui-pageframe:has(.dui-decision) .dui-kpistrip { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-columns: auto; gap: 0; padding: 0; overflow: visible; }
+  .dui-pageframe:has(.dui-decision) .dui-kpistrip > * { min-width: 0; min-height: 0; padding: 8px 12px; }
+  .dui-pageframe:has(.dui-decision) .dui-kpi__value { font-size: 17px; line-height: 24px; }
+  .dui-pageframe:has(.dui-decision) .dui-mstrip { --dui-mstrip-cols: 2; }
+  .dui-sayfa-bilgi { gap: 16px; }
+  .dui-bilgi-oge h3 { margin: 0 0 4px; font-size: 14px; font-weight: 600; line-height: 20px; }
+  .dui-bilgi-oge__ad { margin: 0 0 4px; font-size: 13px; line-height: 18px; color: var(--dui-color-text-2); }
+  .dui-finding__sentence, .dui-locked__title, .dui-kpicard--kilitli .dui-locked__title { display: block; white-space: normal; overflow: visible; text-overflow: clip; -webkit-line-clamp: unset; }
+  .dui-ara-ipucu__ek { display: none; }
+  .dui-tf-pencere__bas:has(.dui-tel-temizle) { min-height: 52px; gap: 0; padding: 0 4px 0 16px; }
+  .dui-tf-pencere__bas:has(.dui-tel-temizle) .dui-tf-pencere__ad { flex: 1; min-width: 0; font-size: 17px; line-height: 24px; }
+  .dui-tf-pencere__bas:has(.dui-tel-temizle) .dui-pop__close { position: static; flex: none; width: 44px; height: 44px; margin: 0; }
+  .dui-tel-secenek { padding: 0 4px; white-space: nowrap; }
+  .dui-btn.dui-tel-goster { justify-content: center; text-align: center; }
+  .dui-grup-indir { flex: none; width: 44px; height: 44px; min-height: 44px; padding: 0; justify-content: center; }
+  .dui-grup-indir > svg { display: block; }
+  .dui-grup-indir__ad { display: none; }
+  .dui-pageframe .dui-btn:disabled { opacity: 1; color: var(--dui-color-text-2); }
+  .dui-tf-ok:disabled { visibility: hidden; }
+  .dui-btn-neden { display: inline-block; align-self: center; margin: 0 8px; font-size: 13px; line-height: 18px; color: var(--dui-color-text-2); }
+  /* Tur 86-e: seçici + iki satır karar = içerik 170 px içinde */
+  .dui-subnav.dui-tel-secici-nav + .dui-pageframe { margin-top: -12px; }
+  .dui-subnav.dui-tel-secici-nav + .dui-pageframe > .dui-decision { margin-bottom: -4px; }
+  .dui-tel-secici-nav:has(+ .dui-pageframe > .dui-seg-secim) .dui-tel-secici { flex: 0 1 calc(100% - 148px); }
+  .dui-subnav.dui-tel-secici-nav + .dui-pageframe > .dui-seg-secim { order: -1; align-self: flex-end; width: 140px; margin: -56px 0 0; }
+  .dui-pageframe > .dui-pageframe__bas--std + .dui-seg-secim { align-self: flex-start; width: 170px; margin-top: -64px; }
+  .dui-pageframe:has(> .dui-decision > .dui-tel-veri-eski) > .dui-decision { margin-bottom: -13px; }
+  .dui-tel-veri-eski { display: flex; align-items: center; gap: 2px; margin-top: -2px; min-height: 18px; font-size: 13px; line-height: 18px; font-weight: 500; color: var(--dui-color-warn-text, var(--dui-color-text)); }
+  .dui-bilgi__btn--yazili { width: auto; min-width: 44px; padding: 0 4px; font: inherit; font-size: 13px; line-height: 18px; color: var(--dui-color-accent); white-space: nowrap; }
+  .dui-ekip-cip:has(.dui-bilgi__btn--yazili) > .dui-chip { display: none; }
+  /* Ayar alt sayfası: ad seçicide yazılı, başlık satırı yalnız ekran okuyucuda kalır */
+  .dui-ayar-duzen:has(> .dui-tel-secici-nav) { gap: 0; }
+  .dui-ayar-duzen:has(> .dui-tel-secici-nav) .dui-ayar-sayfa { gap: 8px; }
+  .dui-ayar-duzen:has(> .dui-tel-secici-nav) .dui-ayar-sayfa > .dui-pageframe__bas--std:not(:has(.dui-pageframe__eylemler)) { position: absolute; width: 1px; height: 1px; min-height: 0; padding: 0; overflow: hidden; clip-path: inset(50%); }
+  /* Ekip: rol seçici şeridin altına bitişik */
+  .dui-pageframe__sekmeler:has(> .dui-tel-secici-nav) { margin-top: -16px; }
+  .dui-pageframe:has(> .dui-pageframe__sekmeler > .dui-tel-secici-nav) { gap: 8px; }
+  .dui-bilgi-yazili { display: inline-flex; align-items: center; gap: 2px; min-height: 28px; font-size: 13px; line-height: 18px; white-space: nowrap; }
+  /* Tur 86-g: liste üstü açıklama telefonda satırların altında, satırlar başlığın hemen ardından */
+  .dui-touchlist:has(> .dui-touchlist__label.dui-tek-satir) { display: flex; flex-direction: column; }
+  .dui-touchlist > .dui-touchlist__label.dui-tek-satir { order: 9; }
+}
+
+.dui-topstrip--ters .dui-topstrip__action button {
+  min-height: 28px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: var(--dui-radius-m, 6px);
+  background: color-mix(in srgb, var(--dui-color-bg) 15%, transparent);
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ── Tur 86-h: telefon ortak parçaları: kart tablo, şerit solu, alt gezinme, filtre seçeneği. 768 ve üstü değişmez ── */
+@media screen and (max-width: 767px) {
+  .dui-table.dui-table--kart .dui-table__row.dui-table__row--head { display: none; }
+  .dui-table--tel2 .dui-table__row:not(.dui-table__row--head):has(> .dui-table__cell--ph-eylem) { grid-template-columns: minmax(8ch, 1fr) auto auto auto; }
+  .dui-table--tel2 .dui-table__row > .dui-table__cell.dui-table__cell--ph-eylem { grid-area: 1 / 4 / 3 / 5; display: flex; align-items: center; gap: 4px; overflow: visible; white-space: nowrap; }
+  .dui-table--tel2.dui-table--selecting .dui-table__row > .dui-table__cell.dui-table__cell--ph-eylem { display: none; }
+  .dui-table--kart .dui-table__cell--ph-eylem .dui-btn { min-height: 44px; padding: 0 8px; font-size: 13px; }
+  .dui-table--kart:not(.dui-table--tel2) .dui-table__row > .dui-table__cell--ph-eylem { order: 6; grid-column: 1 / -1; display: flex; justify-content: flex-end; overflow: visible; }
+
+  .dui-minitable-wrap:has(> .dui-minitable--kart) { overflow-x: visible; }
+  .dui-minitable.dui-minitable--kart, .dui-minitable--kart tbody { display: block; width: 100%; }
+  .dui-minitable--kart thead { display: none; }
+  .dui-minitable--kart tr { display: flex; flex-direction: column; gap: 2px; padding: 10px 0; border-bottom: 1px solid var(--dui-color-line); }
+  .dui-minitable.dui-minitable--kart td { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; min-height: 20px; padding: 0; border: 0; font-size: 14px; line-height: 20px; text-align: right; white-space: normal; overflow: visible; overflow-wrap: anywhere; }
+  .dui-minitable.dui-minitable--kart td::before { content: attr(data-sutun); flex: 0 1 auto; max-width: 55%; font-family: var(--dui-font); font-size: 13px; font-weight: 400; color: var(--dui-color-text-2); text-align: left; }
+  .dui-minitable.dui-minitable--kart td:first-child { justify-content: flex-start; font-weight: 600; text-align: left; }
+  .dui-minitable.dui-minitable--kart td:first-child::before, .dui-minitable.dui-minitable--kart td[data-sutun='']::before { content: none; }
+  .dui-minitable.dui-minitable--kart td[data-sutun=''] { justify-content: flex-end; }
+  .dui-minitable.dui-minitable--kart td:empty { display: none; }
+
+  .dui-tel-serit__filtre[hidden], .dui-tel-serit__daha[hidden] { display: none; }
+  .dui-tel-serit__ara:empty { display: none; }
+  .dui-tel-serit__sol { flex: 1; min-width: 0; display: flex; align-items: center; }
+  .dui-tel-serit__sol .dui-tel-secici-nav { flex: 1; min-width: 0; height: auto; padding: 0; border: 0; background: none; }
+  .dui-tel-serit__sol .dui-tel-secici { font-size: 13px; }
+  .dui-tel-serit__sol .dui-tel-secici__metin { overflow: visible; line-height: 17px; text-align: left; text-overflow: clip; white-space: normal; }
+  .dui-tel-serit__ozet { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; min-width: 0; }
+  .dui-tel-serit__ozet h2 { margin: 0; font-size: 14px; font-weight: 600; line-height: 18px; }
+  .dui-tel-serit__ozet .dui-num { font-size: 13px; line-height: 18px; color: var(--dui-color-text-2); }
+  .dui-tel-serit:not(:has(> .dui-tel-serit__sol)):has(> .dui-tel-serit__ara:empty) > .dui-tel-serit__filtre { flex: 1; }
+  .dui-ayar-duzen:has(.dui-tel-secici-nav) { gap: 0; }
+  .dui-ayar-duzen:has(.dui-tel-secici-nav) .dui-ayar-sayfa { gap: 8px; }
+  .dui-ayar-duzen:has(.dui-tel-secici-nav) .dui-ayar-sayfa > .dui-pageframe__bas--std:not(:has(.dui-pageframe__eylemler)) { position: absolute; width: 1px; height: 1px; min-height: 0; padding: 0; overflow: hidden; clip-path: inset(50%); }
+
+  .dui-table.dui-table--kart .dui-table__row:not(.dui-table__row--head) > .dui-tur-kod, .dui-table--kart .dui-table__alt { font-size: 13px; }
+  .dui-ayar-sayfa .dui-tek-satir, .dui-ayar-sayfa .dui-tek-satir__metin { overflow: visible; text-overflow: clip; white-space: normal; }
+
+  .dui-thumbbar ul { display: flex; }
+  .dui-thumbbar ul > li { flex: 1 1 0; min-width: 0; }
+  /* Tur 88-D: uzun sayfa adlı sekme yalnız sığmadığı kadar genişler (eşit pay + içerik tabanı); eskiden içerik + eşit pay
+     alıyordu, diğer dört sekme 54 px'e sıkışıyordu (360, uzun sayfa adı) */
+  .dui-thumbbar ul > li.dui-thumbbar__oge { flex: 1 1 0; min-width: min-content; }
+  /* Tur 88-D: sayaç rozeti kendi sekmesinin sağ üst köşesinde (komşu sekmeye taşmaz; simgenin köşesine biner) */
+  .dui-thumbbar a > .dui-count { top: 2px; right: 2px; left: auto; min-width: 16px; padding: 0 4px; font-size: 11px; line-height: 16px; }
+  .dui-thumbbar__more { padding-inline: 0; }
+  .dui-thumbbar .dui-thumbbar__etiket { overflow: visible; line-height: 14px; text-align: center; text-overflow: clip; white-space: nowrap; }
+
+  .dui-tel-secenek { height: auto; min-height: 44px; padding: 0 8px; line-height: 18px; white-space: nowrap; }
+  .dui-topbar__status-text { display: none; }
+}
+
+/* ── Tur 88-A: ayar şeridinde sayfa adı (seçici başlık yazısıyla), Filtre penceresinde sığmayan küme tek satır seçici,
+   seçenek ve alt gezinme etiketi tek satır. 768 ve üstü değişmez ── */
+@media screen and (max-width: 767px) {
+  .dui-tel-serit__sol .dui-tel-secici.dui-tel-secici--baslik { flex: 0 1 auto; max-width: 100%; height: 44px; justify-content: flex-start; gap: 4px; padding: 0; border: 0; background: none; font-size: 16px; font-weight: 600; }
+  .dui-tel-serit__sol .dui-tel-secici-nav:has(> .dui-tel-secici--baslik) { flex-direction: row; justify-content: flex-start; }
+  .dui-tel-serit__sol .dui-tel-secici--baslik .dui-tel-secici__metin { line-height: 20px; }
+  .dui-tel-segment__izgara { display: flex; gap: 8px; }
+  .dui-tel-segment__izgara > .dui-tel-secenek { flex: 1 1 auto; min-width: 0; }
+  .dui-tel-segment > .dui-tel-secici { width: 100%; }
+  .dui-tel-segment > .dui-tel-secici__liste { margin-top: 4px; }
+  .dui-tel-secici__oge[aria-pressed='true'] { color: var(--dui-color-accent); font-weight: 600; }
+  .dui-tel-secici__oge:disabled { color: var(--dui-color-text-2); cursor: not-allowed; }
+  .dui-tel-secici__neden { display: block; font-size: 13px; font-weight: 400; line-height: 18px; color: var(--dui-color-text-2); }
+}
+
+/* ── Tur 86 kol B: telefonda tekil ekranlar (toplantı çubuğu, tüm kurallar, ekran okuyucu metni); 768 ve üstünde çalışmaz ── */
+@media screen and (max-width: 767px) {
+  .dui-meeting__bar { flex-wrap: nowrap; gap: 8px; min-height: 52px; padding: 4px 12px; }
+  .dui-meeting__bar .dui-meeting__tabs { min-width: 0; }
+  .dui-meeting__body { gap: 8px; padding: 8px 12px 16px; }
+  .dui-freshness.dui-meeting__tazelik { display: block; margin: 0; overflow: hidden; font-size: 13px; line-height: 18px; white-space: nowrap; text-overflow: ellipsis; }
+  .dui-ayar-duzen .dui-ayar-kurallar { gap: 8px; }
+  /* ekran okuyucu metni tek satırda ekran dışına uzamaz (cümlenin devamı, gizli başlık) */
+  .dui-sr { white-space: normal; word-break: break-all; }
+  /* Kart listesinde süzgeç yokken sonuç satırı açılmaz (sayı Filtre'deki görünüm etiketinde); süzgeç varken görünür kalır */
+  .dui-listpage:has(.dui-touchlist):has(.dui-tel-etiketler__tablo:empty):not(:has(.dui-tel-etiket, .dui-tel-kapsam)) .dui-tf-sonuc { display: none; }
+}
+
+/* ── Tur 86-h kol C: Zamanla, Paylaş, rapor parametreleri, sihirbaz; yalnız telefon (≤767) ── */
+@media (max-width: 767px) {
+  /* Zamanla / Paylaş penceresi: alt satır tek sıra, kapalı düğme okunur, neden yanında */
+  .dui-dialog--alt .dui-dialog__actions:has(.dui-pz-alt-yuva) { width: 100%; flex-wrap: nowrap; }
+  .dui-pz-alt-yuva { display: flex; flex: 1 1 0; min-width: 0; align-items: center; justify-content: flex-end; gap: 8px; }
+  .dui-pz-alt-yuva .dui-btn-neden { flex: 1 1 0; min-width: 0; margin: 0; text-align: right; }
+  .dui-pz-alt-yuva .dui-btn { flex: none; }
+  .dui-pz-alt-yuva .dui-btn:disabled { opacity: 1; background: var(--dui-color-surface); color: var(--dui-color-text-2); border-color: var(--dui-color-text-2); }
+  .dui-pz-telefon { gap: 12px; }
+  .dui-pz-telefon .dui-field__label { font-size: 13px; }
+  .dui-pz-telefon [data-testid='zamanla-sonraki'] { display: none; }
+  .dui-pz-telefon__cift { display: flex; gap: 12px; }
+  .dui-pz-telefon__cift > * { flex: 1 1 0; min-width: 0; }
+  .dui-pz-telefon button,
+  .dui-pz-telefon select,
+  .dui-pz-telefon input:not([type='checkbox']) { min-height: 44px; font-size: 14px; }
+  .dui-pz-telefon__bolum { border-top: 1px solid var(--dui-color-border); }
+  .dui-pz-telefon__bolum > summary { display: flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 600; cursor: pointer; }
+  .dui-pz-telefon__bolum[open] { display: flex; flex-direction: column; gap: 12px; padding-bottom: 8px; }
+  .dui-pz-telefon__mevcut { display: flex; justify-content: space-between; gap: 12px; min-height: 28px; font-size: 13px; }
+
+  /* Rapor parametreleri: tek satır özet, dokununca alt pencere */
+  .dui-rapor-parametre-ozet { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 44px; padding: 0 12px; border: 1px solid var(--dui-color-border); border-radius: var(--dui-radius-m, 6px); background: var(--dui-color-surface); color: var(--dui-color-text); font: inherit; font-size: 14px; cursor: pointer; }
+  .dui-rapor-parametre-ozet__metin { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dui-rapor-parametre-ozet > svg { flex: none; }
+
+  /* Sihirbaz: adımlar tek sütun, üstte tek kontrol satırı (ilerleme), açıklama tek satır */
+  .dui-wiz__grid, .dui-wiz__grid--sayi { grid-template-columns: minmax(0, 1fr); }
+  .dui-wiz__soru-no, .dui-wiz__not-uzun, .dui-wiz__main > .dui-wiz-sentence { display: none; }
+}
+
+/* Tur 88-F: telefonda üst çubuğun sayfa eylem yuvası (PageFrame `telefonUstEylem`): "⋯" yalnız simge, 44 px dokunma alanı;
+   erişilebilir ad düğmenin yazısından ("Eylemler") kalır. Boş yuva yer kaplamaz. */
+.dui-topbar__sayfa-uc { display: inline-flex; align-items: center; }
+.dui-topbar__sayfa-uc:empty { display: none; }
+.dui-topbar__sayfa-uc .dui-pageframe__eylemler,
+.dui-topbar__sayfa-uc .dui-actionbar { display: inline-flex; margin: 0; padding: 0; }
+.dui-topbar__sayfa-uc .dui-btn { width: 44px; min-width: 44px; height: 44px; padding: 0; gap: 0; font-size: 0; justify-content: center; }

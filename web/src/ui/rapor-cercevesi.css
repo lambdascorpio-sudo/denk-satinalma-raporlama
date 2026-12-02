@@ -1,0 +1,255 @@
+/* ── Rapor çerçevesi (Mesaj 39 · Tur 50-A) ───────────────────────────────
+   Sıra: eylem çubuğu → parametreler → cevap + KPI → tablo → toplam + sayfalama → Dayanak. Tur 49-T: iç dikey kaydırma
+   YOK — sayfa kayar; çubuk üst çubuğun altına, tablo başlığı çubuğun altına yapışır (`--dui-tablo-ust`), sayfalama
+   tablonun altında ve uzun tabloda pencerenin alt kenarına yapışık. Kilitli eylem kesik çizgili, gizlenmez. */
+.dui-rapor-cerceve {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dui-main-gap, var(--dui-space-4));
+  min-width: 0;
+  --dui-tablo-ust: calc(var(--dui-sticky-top, 0px) + var(--dui-rapor-cubuk-h, 0px));
+}
+@media screen {
+  .dui-rapor-cerceve__cubuk {
+    position: sticky;
+    top: var(--dui-sticky-top, 0px);
+    z-index: 4;
+    background: var(--dui-color-bg);
+  }
+}
+.dui-eylem-cubugu {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--dui-color-line);
+}
+.dui-eylem-cubugu__ust {
+  display: flex;
+  align-items: center;
+  gap: var(--dui-space-3);
+  flex-wrap: wrap;
+  min-width: 0;
+}
+.dui-eylem-cubugu__baslik {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+.dui-eylem-cubugu__ek {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--dui-space-2);
+  flex-wrap: wrap;
+}
+.dui-eylem-cubugu__eylemler {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex-wrap: wrap;
+}
+.dui-eylem-cubugu__yuva {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+.dui-eylem-cubugu__ayrac {
+  width: 1px;
+  height: 20px;
+  margin: 0 6px;
+  background: var(--dui-color-line);
+}
+.dui-eylem-cubugu__alt {
+  display: flex;
+  align-items: baseline;
+  gap: var(--dui-space-3);
+  flex-wrap: wrap;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-2);
+}
+.dui-eylem-cubugu__soru {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.dui-eylem-cubugu__kilitler {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-left: auto;
+  color: var(--dui-color-text-3);
+}
+.dui-eylem--kilitli {
+  border: 1px dashed var(--dui-color-line);
+  color: var(--dui-color-text-3);
+  cursor: not-allowed;
+}
+.dui-eylem--kilitli:hover {
+  background: transparent;
+}
+.dui-eylem-sayfasi__satir {
+  padding: 4px 0;
+}
+.dui-eylem-sayfasi__satir--ayrac {
+  border-bottom: 1px solid var(--dui-color-line);
+  padding-bottom: 8px;
+  margin-bottom: 4px;
+}
+.dui-eylem-sayfasi .dui-eylem {
+  width: 100%;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  min-height: 44px;
+}
+.dui-eylem__neden {
+  flex-basis: 100%;
+  text-align: left;
+  font-size: var(--dui-type-small);
+}
+.dui-sayfalama {
+  display: flex;
+  align-items: center;
+  gap: var(--dui-space-3);
+  flex-wrap: wrap;
+  padding: 6px 0;
+  font-size: var(--dui-type-small);
+}
+@media screen {
+  .dui-sayfalama {
+    position: sticky;
+    bottom: 0;
+    z-index: 3;
+    background: var(--dui-color-surface);
+  }
+  /* Tur 85: sihirbazda alt konum Geri/Bitir çubuğunun (`.dui-wiz-bar`); sayfalama onu örtmez, tablo sonunda akışta durur */
+  body:has(.dui-wiz-bar) .dui-sayfalama {
+    position: static;
+  }
+}
+@media screen and (max-width: 1023px) {
+  body:has(.dui-thumbbar) .dui-sayfalama {
+    bottom: calc(var(--dui-thumbbar-h) + 1px + env(safe-area-inset-bottom, 0px));
+  }
+}
+.dui-sayfalama__boyut,
+.dui-sayfalama__git {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.dui-sayfalama__git {
+  margin-left: auto;
+}
+.dui-sayfalama__no {
+  width: 4.5em;
+  text-align: center;
+}
+/* Tur 83 (telefon ölçümü, raporlar/yeni: başlık yolu tam satır, "Rapor eylemleri" tek başına alt satırda): telefonda başlık
+   yolu esnek tabandan (280 px) kalkar, kısalır ("…", tamamı title'da); eylem düğmesi aynı satırda kalır */
+@media (max-width: 767px) {
+  .dui-eylem-cubugu__baslik {
+    flex: 1 1 0;
+    overflow: hidden;
+  }
+  .dui-eylem-cubugu__ust > .dui-actionbar {
+    flex: none;
+  }
+  /* Tur 85: gelen rapor okuma kipi — ad üç harfe düşmez: kendi satırında en çok iki satır; rozet ve düğmeler alt satırda */
+  .dui-eylem-cubugu--ad-satir .dui-eylem-cubugu__baslik {
+    display: contents;
+  }
+  .dui-eylem-cubugu--ad-satir .dui-pagerow__name {
+    flex: 1 1 100%;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .dui-eylem-cubugu--ad-satir .dui-eylem-cubugu__ust > .dui-actionbar {
+    margin-left: auto;
+  }
+}
+/* Tur 86-he / 88-C: tablo içindeki ad + süzgeç satırı ekranda (her genişlik) çizilmez — süzgeç raporun cümle satırında;
+   baskıda thead ile her sayfada tekrarlanır */
+@media screen {
+  .dui-rapor-ana-tablo .dui-gtable__caption { display: none; }
+  /* Tur 88-C: dar yan paneldeki tarih aralığı düğmesi (Karşılaştır) tarihi kesmez — sığmazsa tarih ikinci satıra iner */
+  .dui-rapor-cerceve .dui-sidenav-layout__side .dui-daterange__tetik { height: auto; min-height: var(--dui-hit, 32px); white-space: normal; text-align: left; }
+  .dui-rapor-cerceve .dui-sidenav-layout__side .dui-daterange__tetik > span { overflow: visible; text-overflow: clip; white-space: normal; }
+  /* Tur 88-C2: rapor tablosunda uzun ad en çok iki satır sarar (tek satırda yarım kalmaz); daha uzunu "…", tam ad ipucunda */
+  .dui-rapor-cerceve .dui-gtable__ad { --dui-d-name-lines: 2; }
+  /* Tur 88-C3: ad bir bağlantının içindeyse (kayıt sütunu) bağlantı satır kaydırmayı engellemez: hücrenin `nowrap`'ı
+     devralınmaz, bağlantı sütun genişliğinde blok olur; satır sayısını içteki ad kabı sınırlar */
+  .dui-rapor-cerceve .dui-gtable .dui-gtable__ad-baglanti { display: block; width: 100%; white-space: normal; text-align: left; }
+  /* Tur 88-C3 (KAPI: hazır rapor 1366'da içerik üstü 222 → ≤192): eylem çubuğu · parametreler · cevap · sayılar arasındaki
+     yinelenen 16 px boşluk 8'e iner (telefondaki ritim), çubuk iç boşluğu 2 px; düzen aynı. Baskı eski ritimde kalır. */
+  .dui-rapor-cerceve.dui-pageframe--belge,
+  .dui-rapor-cerceve .dui-rapor-sutun { gap: 8px; }
+  .dui-rapor-cerceve .dui-eylem-cubugu { padding: 2px 0; }
+  .dui-rapor-cerceve .dui-cevap { gap: 0; }
+}
+/* ── Tur 86 kol C: onaylı telefon düzeni (rapor görünümü, önizleme, hazır rapor, sihirbaz). Yalnız ekran, ≤767. ── */
+@media screen and (max-width: 767px) {
+  .dui-rapor-cerceve.dui-pageframe--belge,
+  .dui-rapor-cerceve .dui-wiz__main { gap: 8px; }
+  /* üst satır: rapor adı Eylemler'e kadar tüm genişlik; kırıntı ve durum çipi çizilmez */
+  .dui-eylem-cubugu:not(.dui-eylem-cubugu--ad-satir) .dui-eylem-cubugu__baslik > a:not([data-testid='yol-hazir-rapora-don']),
+  .dui-eylem-cubugu:not(.dui-eylem-cubugu--ad-satir) .dui-eylem-cubugu__baslik > span.dui-noprint { display: none; }
+  .dui-eylem-cubugu:not(.dui-eylem-cubugu--ad-satir) .dui-pagerow__name {
+    flex: 1 1 0; min-width: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2;
+    overflow: hidden; white-space: normal; overflow-wrap: break-word; font-size: 15px; line-height: 19px;
+  }
+  .dui-eylem-cubugu:not(.dui-eylem-cubugu--ad-satir) .dui-pagerow__name * { white-space: normal; }
+  .dui-eylem-cubugu:not(.dui-eylem-cubugu--ad-satir) .dui-pagerow__name button { min-height: var(--dui-hit-touch); text-align: left; }
+  /* Tur 88-C (karar: ad 3 satır olmasın): rapor adı en çok 2 satır, kelime bölünmez; daha uzun adın tamamı başlığın
+     ipucunda (title) ve ad düzenlemesinde */
+  .dui-eylem-cubugu:not(.dui-eylem-cubugu--ad-satir) .dui-pagerow__name .dui-inlineedit {
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; max-width: 100%; overflow: hidden;
+    white-space: normal; overflow-wrap: break-word; text-align: left;
+  }
+  .dui-eylem-cubugu:not(.dui-eylem-cubugu--ad-satir) .dui-pagerow__name .dui-inlineedit * { white-space: normal; }
+  /* Tur 88-C (kural B12): hazır rapor kart satırındaki kayıt bağlantısı ve tablo çatısı notları ≥44 px dokunma alanı */
+  .dui-rapor-cerceve :not(td) > .dui-entity,
+  .dui-rapor-cerceve .dui-cati__not { display: inline-flex; align-items: center; min-height: var(--dui-hit-touch); }
+  /* sihirbaz son adımı = rapor görünümü: soru başlığı ve adım yazısı içeriğe yer açar, cümle tek satır */
+  .dui-rapor-cerceve .dui-wiz__main[data-adim='6'] > .dui-wiz__soru,
+  .dui-rapor-cerceve .dui-wiz__main[data-adim='6'] > .dui-wiz-progress > .dui-wiz-progress__count { display: none; }
+  .dui-rapor-cerceve .dui-wiz__main[data-adim='6'] > .dui-wiz__bolum-baslik {
+    margin: 0; font-size: 14px; line-height: 20px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; line-clamp: 1;
+    overflow: hidden; overflow-wrap: anywhere;
+  }
+  /* uzun örnek etiketi kart içinde kalır */
+  .dui-rapor-cerceve .dui-wiz-card__row { min-width: 0; }
+  .dui-rapor-cerceve .dui-wiz-card__row-label {
+    flex: 1 1 0; min-width: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; line-clamp: 1;
+    overflow: hidden; white-space: normal; overflow-wrap: anywhere;
+  }
+  /* dokunma: `.dui-field .dui-select select` (0,2,1; forms.css mobil.css'ten sonra yüklenir) 40 px'te tutuyordu */
+  .dui-rapor-cerceve .dui-field .dui-select select,
+  .dui-rapor-cerceve .dui-field .dui-ssel__trigger,
+  .dui-rapor-cerceve .dui-select select,
+  .dui-rapor-cerceve .dui-ssel__trigger,
+  .dui-rapor-cerceve .dui-textinput,
+  .dui-dialog--alt .dui-field .dui-select select,
+  .dui-dialog--alt .dui-field .dui-ssel__trigger,
+  .dui-dialog--alt .dui-textinput { min-height: var(--dui-hit-touch); }
+  .dui-rapor-cerceve .dui-wiz__kutu > summary { display: flex; align-items: center; gap: 4px; min-height: var(--dui-hit-touch); }
+  /* tablo çatısı tek satır: sayı + Filtre + ⋯; arama ve araçlar ⋯ panelinde */
+  .dui-cati--siki { flex-wrap: wrap; align-items: center; gap: 8px; }
+  .dui-cati--siki .dui-cati__sol > .dui-tf-sonuc {
+    flex: 1 1 0; min-width: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; line-clamp: 1;
+    overflow: hidden; overflow-wrap: anywhere;
+  }
+  .dui-cati--siki > .dui-cati__daha-dugme { order: 1; flex: none; width: var(--dui-hit-touch); min-height: var(--dui-hit-touch); padding: 0; }
+  .dui-cati__daha { order: 3; flex: 1 0 100%; min-width: 0; }
+  .dui-cati__daha:not([hidden]) { display: flex; flex-direction: column; gap: 8px; }
+  .dui-cati__daha .dui-cati__sag { display: flex; flex-wrap: wrap; gap: 4px; }
+  .dui-cati__daha .dui-cati__ara { display: block; width: 100%; }
+  .dui-cati__daha .dui-tarama__kutu { position: static; margin: 0; padding: 0; background: none; }
+  .dui-cati__daha .dui-input { display: flex; width: 100%; max-width: none; min-height: var(--dui-hit-touch); }
+  .dui-cati__daha .dui-input input { flex: 1 1 auto; min-height: calc(var(--dui-hit-touch) - 2px); }
+  .dui-cati__daha .dui-btn { min-height: var(--dui-hit-touch); }
+  /* sihirbaz alt çubuğu yüksekliği değişti: yatay kaydırma payı buna göre */
+  body:has(.dui-wiz-bar) { --dui-kayma-alt: 86px; }
+}

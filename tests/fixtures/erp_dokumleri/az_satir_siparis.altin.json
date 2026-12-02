@@ -1,0 +1,18 @@
+{
+ "dosya": "az_satir_siparis.csv",
+ "veri_turu": "orders",
+ "satir": 10,
+ "esleme": {
+  "order_no": "Sipariş No",
+  "company_code": "Firma Kodu",
+  "supplier_name": "Tedarikçi Adı",
+  "supplier_vkn": "VKN",
+  "order_date": "Sipariş Tarihi",
+  "product_name": "Malzeme Adı",
+  "quantity": "Miktar",
+  "unit": "Birim",
+  "unit_price": "Birim Fiyat",
+  "currency": "Para Birimi",
+  "amount_excl_tax": "Tutar KDV Hariç"
+ }
+}

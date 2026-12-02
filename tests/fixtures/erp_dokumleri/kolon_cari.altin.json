@@ -1,0 +1,15 @@
+{
+ "dosya": "kolon_cari.csv",
+ "veri_turu": "ledger",
+ "satir": 50,
+ "esleme": {
+  "company_code": "Firma Kodu",
+  "cari_code": "Kolon2",
+  "supplier_name": "Kolon3",
+  "supplier_vkn": "Kolon4",
+  "debt": "Kolon5",
+  "credit": "Kolon6",
+  "balance": "Kolon7",
+  "currency": "Kolon8"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "dosya": "mikro_siparis.csv",
+ "veri_turu": "orders",
+ "satir": 1200,
+ "esleme": {
+  "order_no": "Sip.No",
+  "order_date": "Sip.Tar.",
+  "request_date": "Tlp.Tar.",
+  "company_code": "Firma Kd.",
+  "supplier_code": "Tdk.Kd.",
+  "supplier_name": "Tdk.Adı",
+  "supplier_vkn": "VKN",
+  "product_code": "Mlz.Kd.",
+  "product_name": "Mlz.Adı",
+  "quantity": "Mkt",
+  "unit": "Br.",
+  "unit_price": "Br.Fyt",
+  "currency": "PB",
+  "exchange_rate": "Kur",
+  "amount_excl_tax": "Tut.KDV Hr.",
+  "amount_incl_tax": "Tut.KDV Dh.",
+  "received_qty": "Gelen Mkt",
+  "invoice_date": "Ft.Tar.",
+  "termin_tarihi": "Termin",
+  "malzeme_grubu": "Mal Grubu"
+ }
+}

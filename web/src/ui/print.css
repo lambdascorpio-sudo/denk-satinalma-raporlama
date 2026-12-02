@@ -1,0 +1,774 @@
+/* Denk UI 1.4 önerisi — gruplu tablo + A4 baskı (mesaj7 rapor-pdf-a4-r2). Renk yalnız anlam için; siyah-beyaz
+   basımda da okunur. İş alanı kelimesi yok: hangi bölümün basılacağını çağıran `.dui-noprint` ile söyler. */
+.dui-gtable__wrap {
+  overflow-x: auto;
+}
+.dui-gtable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--dui-type-small);
+}
+.dui-gtable th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--dui-color-text-3);
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--dui-color-line);
+  vertical-align: bottom;
+  min-width: 72px;
+}
+.dui-gtable td {
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--dui-color-line);
+  white-space: nowrap;
+}
+.dui-gtable .dui-gtable__end {
+  text-align: right;
+}
+.dui-gtable .dui-gtable__orta {
+  text-align: center;
+}
+.dui-gtable__caption th {
+  color: var(--dui-color-text);
+  font-weight: 400;
+  border-bottom: 0;
+  padding: 2px 8px;
+  white-space: normal;
+}
+.dui-gtable__group td {
+  background: var(--dui-color-sunken);
+  font-weight: 600;
+}
+.dui-gtable__group--1 td {
+  background: transparent;
+  font-weight: 500;
+}
+.dui-gtable__group--1 td:first-child {
+  padding-left: 20px;
+}
+.dui-gtable__total td {
+  font-weight: 600;
+  border-top: 2px solid var(--dui-color-text);
+}
+/* İlk sütunu sabit gruplu tablo (geniş tablolar, telefonda yatay kaydırma): satır adı görünür kalır. Yalnız ekranda —
+   baskıda tablo zaten sayfa genişliğine kırılır. */
+@media screen {
+  .dui-gtable--ilk-sabit .dui-gtable th:first-child,
+  .dui-gtable--ilk-sabit .dui-gtable td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: var(--dui-color-surface);
+  }
+}
+.dui-gtable__repeat {
+  display: none; /* parça başında tekrarlanan grup başlığı yalnız baskıda */
+}
+.dui-printonly {
+  display: none; /* yalnız baskıda */
+}
+.dui-gtable__note td {
+  color: var(--dui-color-text-3);
+  white-space: normal;
+  border-bottom: 0;
+}
+
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+  /* Tur 88-P: grafikli ya da dar rapor (sayfa `dui-baski-dikey` işaretler) A4 DİKEY — adlandırılmış sayfa; kenar ve altbilgi
+     adsız @page kuralından gelir. Ad body’ye verilir: `.dui-main` önündeki (basılmayan) kabuk başlığı ilk sayfayı adsız bırakıyordu. */
+  @page dikey {
+    size: A4 portrait;
+  }
+  body:has(.dui-baski-dikey) {
+    page: dikey;
+  }
+  /* tablonun çatısı (sayaç, süzgeç çipi, araçlar) kâğıtta boş şerit bırakıyordu: içeriğinin tamamı zaten basılmıyor */
+  .dui-cati {
+    display: none !important;
+  }
+  .dui-noprint,
+  .dui-topbar,
+  .dui-filterbar,
+  .dui-skip,
+  .dui-thumbbar,
+  /* etkileşim öğesi kâğıtta anlamsız: tablo araçları, çip kapatma, bilgi simgesi, satır seçim kutusu, satır menüsü */
+  .dui-cati__sag,
+  .dui-cati__temizle,
+  .dui-tf-cip__x,
+  .dui-tip__btn,
+  .dui-bilgi__btn,
+  .dui-wiz-sentence,
+  .dui-wiz__soru,
+  .dui-wiz-progress,
+  .dui-wiz-strip,
+  .dui-wiz-rail,
+  .dui-gtable input[type='checkbox'],
+  .dui-gtable .dui-vmenu__trigger {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #fff !important;
+  }
+  /* ekranın ölçülü kipi (piksel genişlik, sarılı sütun, yapışık başlık) kâğıda geçmez: tablo sayfa genişliğine oturur */
+  .dui-rapor-sutun {
+    max-width: none !important;
+    gap: 3mm; /* Tur 88-P: ekranın 16 px aralıkları kâğıtta başlık ile cevap arasında boşluk bırakıyordu */
+  }
+  .dui-pageframe.dui-rapor-cerceve {
+    gap: 2mm !important;
+  }
+  /* satır başlığı (ilk sütun: kayıt adı) en az 9 em: dar kalınca ad 4-5 satıra kırılıyor, satır uzuyordu.
+     Hücrenin min-width'i tablo düzeninde yok sayılıyor; en az genişlik içteki öğeyle verilir */
+  .dui-gtable tbody td:first-child > :is(button, a, span) {
+    display: inline-block;
+    min-width: 9em;
+  }
+  .dui-gtable.dui-gtable--en-sik tbody td:first-child > :is(button, a, span) {
+    min-width: 7em;
+  }
+  /* uzun Not cümlesi ikincil bilgi: alt sınır boyunda (7,5 pt) basılır, satırı ad sütununa göre uzatmaz */
+  .dui-gtable td span.dui-gtable__not {
+    font-size: 7.5pt !important;
+    color: var(--dui-color-text-2);
+  }
+  .dui-gtable {
+    width: 100% !important;
+    table-layout: auto !important;
+  }
+  .dui-gtable col {
+    width: auto !important;
+  }
+  .dui-gtable thead,
+  .dui-gtable th {
+    position: static !important;
+  }
+  .dui-cati-kart,
+  .dui-cati-olcu,
+  .dui-cati-tavan {
+    overflow: visible !important;
+  }
+  /* dayanak tek satır: kaç kayıttan · kapsam · kaç veri yok (tablonun altında; ekrandaki blok basılmaz) */
+  p.dui-printonly {
+    display: block;
+  }
+  .dui-baski-dayanak {
+    break-before: avoid;
+    page-break-before: avoid;
+    /* tablodan ayrılıp sayfada tek başına kalmaz: yer `tfoot::after` satırında ayrılmıştır, satır oraya çekilir (kabın 8 px aralığı dahil) */
+    margin: -24px 0 0;
+    font-size: 8pt;
+    color: var(--dui-color-text-2);
+  }
+  .dui-shell,
+  .dui-main {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .dui-sidenav-layout {
+    display: block !important;
+  }
+  .dui-sidenav-layout__side,
+  .dui-sidenav-layout__bar {
+    display: none !important;
+  }
+  .dui-card {
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    background: #fff !important;
+  }
+  .dui-gtable__wrap {
+    overflow: visible;
+  }
+  /* Yazı sıklığı sütun sayısıyla kademeli (veri kesilmez, sütun düşmez). `.dui-yogunluk` ekran kuralları (13 px gövde, 32 px
+     satır, 8 px kenar, tek satır başlık) özgüllükle baskı kuralını yeniyordu: sayılar ekran boyunda kalıp metin sütununu
+     birkaç harfe sıkıştırıyor, satır uzayıp sayfa taşıyordu. Tur 88-P: ölçek (zoom) yok — boyutlar GERÇEK pt; gövde 9 pt,
+     alt sınır 7,5 pt (altına inilmez; en sık kademe sayıları da satır kırdırır). */
+  .dui-gtable,
+  .dui-yogunluk .dui-gtable {
+    font-size: 9pt;
+    color: var(--dui-color-text);
+  }
+  .dui-gtable.dui-gtable--sik,
+  .dui-yogunluk .dui-gtable.dui-gtable--sik {
+    font-size: 8.5pt;
+  }
+  .dui-gtable.dui-gtable--cok-sik,
+  .dui-yogunluk .dui-gtable.dui-gtable--cok-sik {
+    font-size: 8pt;
+  }
+  .dui-gtable.dui-gtable--en-sik,
+  .dui-yogunluk .dui-gtable.dui-gtable--en-sik {
+    font-size: 7.5pt;
+  }
+  .dui-gtable th,
+  .dui-gtable td {
+    color: var(--dui-color-text);
+    border-color: var(--dui-color-line);
+    height: auto !important;
+    padding: 2px 4px !important; /* A4 yoğunluğu: satır yüksekliği yarıya yakın iner, sayfa sayısı düşer */
+    /* uzun metin satır kaydırır (ekrandaki nowrap baskıda sağ sütunları sayfa dışına iterdi) */
+    white-space: normal !important;
+    min-width: 0 !important;
+    max-width: none !important;
+  }
+  .dui-gtable th,
+  .dui-gtable td,
+  .dui-gtable th *,
+  .dui-gtable td * {
+    font-size: inherit !important;
+  }
+  .dui-gtable th {
+    overflow-wrap: break-word; /* başlık sözcüğü harf harf bölünmez */
+  }
+  /* başlığın sıralama düğmesi kâğıtta düz metin: Chromium tekrar eden `thead`te düğme içeriğini çizmiyordu (başlık 2. sayfada boş) */
+  .dui-gtable th .dui-table__sort {
+    display: contents !important;
+  }
+  .dui-gtable th * {
+    white-space: inherit !important;
+  }
+  /* sayı ve kısa sütun başlıkta da en dar genişliğine iner; kalan yer metin sütunlarına kalır, metin harf harf kırılmaz */
+  .dui-gtable th.dui-gtable__end,
+  .dui-gtable th.dui-gtable__keep {
+    width: 1%;
+  }
+  /* Tur 90-G: `anywhere` en dar genişliği sıfırlıyordu; kısa etiket sütunu bir sözcükten de dar kalıyor, sözcük harf
+     ortasından bölünüyordu. `break-word`: sütun en uzun sözcük kadar daralır, yalnız satıra sığmayan dev sözcük kırılır;
+     sayfayı aşacak kalabalık tabloda son çare `--en-sik` kademesindeki `anywhere`. */
+  .dui-gtable td {
+    overflow-wrap: break-word;
+    overflow: visible !important;
+    text-overflow: clip !important;
+  }
+  /* Tur 84: ortadan kesme ekrana özel; kâğıtta kod bütün basılır */
+  .dui-orta-kes, .dui-orta-kes__bas, .dui-orta-kes__son {
+    display: inline !important;
+    max-width: none !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    white-space: inherit !important;
+  }
+  /* ekranın tek satır/üç nokta ve 220/320 px tavanı kâğıda geçmez: sütun 590 px iken uzun metin 320 pxte kırılıyor, ad iki satırda kesiliyordu;
+     az satırlı rapor bu yüzden ikinci sayfaya taşıyordu */
+  .dui-gtable .dui-gtable__ad,
+  .dui-gtable .dui-gtable__not {
+    display: block !important;
+    max-width: none !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    white-space: normal !important;
+    -webkit-line-clamp: none !important;
+    line-clamp: none !important;
+    color: inherit;
+  }
+  /* serbest metin sütunu (ad, not) tablonun sayfa genişliği supabı: içindeki yapışık dev parça ("DANIŞMANLIKİLETİŞ.VE")
+     sütunu sayfa dışına itmesin diye kırılabilir, ama sütun en az 6 em kalır: kısa sözcük (gün, ay, birim, ad sözcüğü)
+     harf ortasından bölünmez. Kısa etiket/durum/kod sütunu `break-word`ta kalır (Tur 90-G). */
+  .dui-gtable:not(.dui-gtable--en-sik) td.dui-tur-metin,
+  .dui-gtable:not(.dui-gtable--en-sik) td.dui-tur-not {
+    overflow-wrap: anywhere;
+    min-width: 6em !important;
+  }
+  .dui-gtable td.dui-gtable__end,
+  .dui-gtable .dui-gtable__keep {
+    white-space: nowrap !important; /* sayı ve çağıranın bölünmez dediği kısa sütun (tarih, kod) bölünmez; genişlik metin sütunlarından alınır */
+    overflow-wrap: normal;
+  }
+  /* en sık kademe son çare: sayı da satır kırar ki sütun sayfa dışına çıkmasın */
+  .dui-gtable--en-sik th,
+  .dui-gtable--en-sik td,
+  .dui-gtable--en-sik td.dui-gtable__end,
+  .dui-gtable--en-sik .dui-gtable__keep {
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+  /* Tur 90-C: sayfa doluluğu. Kalabalık tabloda (12+ sütun) bölünmez sayılar sayfa genişliğini tüketiyor, uzun Not sütunu
+     ~70 px'e eziliyor, satır 500 px'i aşıyordu; satır bölünmediği (`tr` break-inside: avoid) için sığmayan satır yeni sayfaya
+     atlıyor, sayfanın yarısı boş kalıyordu. Çare: sayı yine bölünmez ama birim/ek ("TL", "· olası 1") boşlukta alt satıra
+     iner; sarılan Not en az 12 em; kalabalık kademede yan boşluk 3 px. Tablo kabına bölünmezlik (break-inside: avoid) VERİLMEZ. */
+  .dui-gtable.dui-gtable--sik td.dui-gtable__end,
+  .dui-gtable.dui-gtable--cok-sik td.dui-gtable__end {
+    white-space: normal !important;
+    overflow-wrap: normal !important;
+  }
+  /* sayının eki kendi satırında bütün kalır ("6" / "· olası 1"; "6 ·" / "olası" / "1" diye üçe bölünmez) */
+  .dui-gtable.dui-gtable--sik td.dui-gtable__end .dui-gtable__ek,
+  .dui-gtable.dui-gtable--cok-sik td.dui-gtable__end .dui-gtable__ek {
+    display: block;
+    white-space: nowrap !important;
+  }
+  .dui-gtable.dui-gtable--cok-sik th,
+  .dui-gtable.dui-gtable--cok-sik td,
+  .dui-gtable.dui-gtable--en-sik th,
+  .dui-gtable.dui-gtable--en-sik td {
+    padding: 2px 3px !important;
+  }
+  .dui-gtable:not(.dui-gtable--en-sik) td span.dui-gtable__not--sar {
+    min-width: 12em;
+  }
+  .dui-gtable thead {
+    display: table-header-group; /* başlık + süzgeç her sayfada */
+  }
+  .dui-gtable tfoot {
+    display: table-row-group; /* Tur 88-P tasarımı: toplam yalnız son sayfada (devam sayfasında tekrar etmez) */
+  }
+  .dui-gtable tfoot::after {
+    content: '';
+    display: table-row;
+    height: 20px; /* tablonun altındaki tek satır dayanağın yeri: tablo sayfayı doldursa da dayanak o sayfada kalır */
+  }
+  .dui-gtable__block {
+    break-inside: avoid; /* grup ara toplamı bölünmez; uzun grup printChunk parçalarına bölünür */
+    page-break-inside: avoid;
+  }
+  .dui-gtable__block--flow {
+    break-inside: auto; /* tablonun ilk parçası ve grupsuz parçalar akar: ilk sayfa boş kalmaz */
+    page-break-inside: auto;
+  }
+  .dui-gtable__repeat {
+    display: table-row; /* bölünen grubun başlığı her parçada */
+  }
+  .dui-screenonly {
+    display: none !important; /* çağıranın yalnız ekran dediği satır (ör. çıkarılanlar ayracı) */
+  }
+  tr.dui-printonly {
+    display: table-row;
+  }
+  span.dui-printonly {
+    display: inline;
+  }
+  .dui-gtable__group td {
+    background: var(--dui-color-sunken) !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .dui-printblock {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .dui-printbreak {
+    break-before: page;
+    page-break-before: always;
+  }
+  /* grafik baskıya girer: renk (seri/ısı/tarama) basılır, sayfada bölünmez, yüksekliği sayfaya sığar */
+  .dui-printchart,
+  .dui-printchart * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .dui-printchart {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin-bottom: 6mm;
+  }
+  .dui-printchart .dui-plot {
+    max-height: 55mm; /* az satırlı rapor grafik + tablo tek sayfada */
+  }
+  /* Çağıranın üst/alt bilgisi (`dui-print-ust` / `dui-print-alt`) metin kaynağıdır, sayfanın altındaki kenar kutusuna
+     `baskiBilgisiniBagla` (useMedia.ts) yazar. Öğenin kendisi basılmaz. */
+  div.dui-printonly {
+    display: block;
+  }
+  div.dui-print-ust,
+  div.dui-print-alt {
+    display: none !important;
+  }
+
+  /* ── Tur 88-P: renkli ve okunaklı baskı (tasarım pdf87: Main · Devam · Grafik · Yonetici) ──────────────────────────
+     Renk yalnız mevcut belirteçlerden (+ iki baskı belirteci, tokens.css); renk tek başına anlam taşımaz: eksi işareti,
+     "veri yok" sözü ve başlık adı metinde kalır. Gri yazı en açık --dui-color-text-3 (#5f6772, beyazda 5,9:1). */
+  html,
+  body,
+  .dui-main * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  body {
+    font-family: var(--dui-font);
+  }
+  .dui-num,
+  .dui-gtable td.dui-num {
+    font-family: var(--dui-font-num);
+  }
+  /* başlık: rapor adı, altında vurgu çizgisi */
+  .dui-eylem-cubugu {
+    border-bottom: 2px solid var(--dui-color-accent);
+    padding: 0 0 2mm;
+  }
+  .dui-eylem-cubugu .dui-pagerow__name {
+    font-size: 14pt;
+    font-weight: 600;
+    color: var(--dui-color-text);
+    white-space: normal;
+  }
+  .dui-eylem-cubugu__alt {
+    font-size: 9pt;
+    color: var(--dui-color-text-2);
+  }
+  .dui-eylem-cubugu__kilitler {
+    display: none !important;
+  }
+  /* cevap cümlesi kutuda öne çıkar; açıklama tek satır altında */
+  .dui-cevap {
+    gap: 1.5mm;
+    margin-top: 2mm;
+  }
+  .dui-cevap__metin {
+    font-size: 12pt;
+    line-height: 1.3;
+    max-width: none;
+    padding: 2.5mm 4mm;
+    border-radius: 3px;
+    background: color-mix(in srgb, var(--dui-color-accent) 11%, #fff);
+    color: var(--dui-color-text);
+  }
+  .dui-cevap__aciklama {
+    font-size: 8.5pt;
+    color: var(--dui-color-text-2);
+  }
+  /* sayı kutuları: ayrı kart, üst kenar renk vurgulu (sıraya göre; ilk kutu raporun ana sayısı) */
+  .dui-mstrip {
+    gap: 3mm;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    overflow: visible;
+    margin: 1mm 0 2mm;
+  }
+  .dui-mstrip__cell {
+    border: 1px solid var(--dui-color-line);
+    border-top: 3px solid var(--dui-color-text-2);
+    border-radius: 3px;
+    padding: 2mm 3mm;
+    background: #fff;
+    min-height: 0;
+    justify-content: flex-start;
+  }
+  .dui-mstrip__cell:first-child {
+    border-top-color: var(--dui-color-accent);
+  }
+  .dui-mstrip__cell:first-child .dui-mstrip__value {
+    color: var(--dui-color-accent);
+  }
+  .dui-mstrip__cell:last-child:not(:first-child) {
+    border-top-color: var(--dui-color-warning);
+  }
+  .dui-mstrip__cell--bos {
+    display: none;
+  }
+  .dui-mstrip__cell:has(.dui-nodata) {
+    background: var(--dui-hatch-bg), #fff;
+  }
+  .dui-mstrip__label {
+    font-size: 8pt;
+    font-weight: 600;
+    color: var(--dui-color-text-2);
+    white-space: normal;
+  }
+  .dui-mstrip__value {
+    font-size: 14pt;
+    color: var(--dui-color-text);
+    white-space: normal; /* değer + birim kutuya sığmazsa boşlukta sarar, kenardan taşmaz */
+  }
+  /* 6+ kutulu şeritte kutu dar: uzun sayı + birim ("13.863 kayıt") 14 pt'de kutu kenarını aşıyordu */
+  .dui-mstrip:has(> .dui-mstrip__cell:nth-child(6)) .dui-mstrip__value,
+  body:has(.dui-baski-dikey) .dui-mstrip:has(> .dui-mstrip__cell:nth-child(5)) .dui-mstrip__value {
+    font-size: 12pt;
+  }
+  /* dikey sayfada 6 kutu tek sırada ~25 mm kalıyor, değer iki satıra kırılıyordu: 3 + 3 dengeli iki sıra */
+  body:has(.dui-baski-dikey) .dui-mstrip:has(> .dui-mstrip__cell:nth-child(6)):not(:has(> .dui-mstrip__cell:nth-child(7))) {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+  .dui-mstrip__unit,
+  .dui-mstrip__sub {
+    font-size: 7.5pt;
+    color: var(--dui-color-text-3);
+    white-space: normal;
+  }
+  .dui-mstrip__cell .dui-nodata {
+    font-size: 12pt;
+    font-style: italic;
+  }
+  /* "veri yok" hapı kâğıtta düz metin (kesikli çerçeve ekran işareti) */
+  .dui-nodata {
+    border: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+    border-radius: 0;
+    font-style: italic;
+    color: var(--dui-color-text-3);
+  }
+  /* sayaçlar ("İlk N / M satır", "N / N satır") ve süzgeç çipleri basılmaz: bilgi tablonun altındaki dayanak satırında */
+  .dui-tf-sonuc,
+  .dui-cati__not,
+  .dui-cati .dui-bilgi,
+  .dui-mstrip .dui-bilgi,
+  .dui-tf-cipler,
+  .dui-tf-cip,
+  .dui-tf-huni,
+  .dui-gtable__dikkat svg,
+  .dui-gtable th [aria-hidden='true'] {
+    display: none !important;
+  }
+  /* başlıkta sıralama oku ve ipucu alt çizgisi yok; bağlantı düz metin */
+  .dui-gtable th,
+  .dui-gtable th *,
+  .dui-main a {
+    text-decoration: none !important;
+    border-bottom-style: none;
+    color: inherit;
+  }
+  .dui-gtable th .dui-gtable__headtext {
+    border-bottom: 0 !important;
+  }
+  .dui-entitylink,
+  .dui-gtable td button {
+    text-decoration: none !important;
+    color: inherit !important;
+  }
+  /* sütun başlığı: kalın, koyu, altında koyu çizgi */
+  .dui-gtable thead th {
+    color: var(--dui-color-text) !important;
+    font-weight: 600;
+  }
+  .dui-gtable__headrow th {
+    border-bottom: 1.5px solid var(--dui-color-text) !important;
+  }
+  /* sütun grubu bantları: grubun sırası (1–3, döner) rengi seçer — adına bakılmaz */
+  .dui-gtable__groups th {
+    border-bottom: 0;
+  }
+  .dui-gtable__groups th.dui-gtable__grouphead {
+    font-weight: 600;
+    padding-top: 1.5mm !important;
+    padding-bottom: 1.5mm !important;
+    border-top: 3px solid var(--dui-color-text-2);
+    background: var(--dui-color-sunken);
+    color: var(--dui-color-text) !important;
+  }
+  .dui-gtable__groups th.dui-gtable__grouphead--2 {
+    border-top-color: var(--dui-color-accent);
+    background: var(--dui-seq-1);
+    color: var(--dui-seq-6) !important;
+  }
+  .dui-gtable__groups th.dui-gtable__grouphead--3 {
+    border-top-color: var(--dui-cat-7);
+    background: var(--dui-print-band-kapsam-bg);
+    color: var(--dui-color-text) !important;
+  }
+  .dui-gtable .dui-gtable__grupbas {
+    border-left: 1px solid var(--dui-color-line);
+  }
+  /* zebra satır (ara toplam ve toplam satırı kendi zemininde) */
+  .dui-gtable tbody tr:not(.dui-gtable__group):not(.dui-gtable__repeat):nth-child(even) td {
+    background: var(--dui-color-bg);
+  }
+  .dui-gtable tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  /* toplam satırı vurgulu */
+  .dui-gtable__total td {
+    background: var(--dui-color-sunken);
+    font-weight: 700;
+    border-top: 1.5px solid var(--dui-color-text) !important;
+    border-bottom: 1.5px solid var(--dui-color-text) !important;
+  }
+  /* olumsuz değer: kırmızı + kalın + eksi işareti metinde + açık kırmızı zemin; olumlu (artısı iyi sütun) yeşil */
+  .dui-isaret-eksi,
+  .dui-gtable__dikkat,
+  .dui-gtable__dikkat * {
+    color: var(--dui-color-danger) !important;
+    font-weight: 700;
+  }
+  .dui-gtable td:has(.dui-isaret-eksi),
+  .dui-gtable td:has(.dui-gtable__dikkat) {
+    background: var(--dui-print-neg-bg) !important;
+  }
+  .dui-isaret-arti {
+    color: var(--dui-color-positive) !important;
+    font-weight: 600;
+  }
+  /* grafik: renk basılır, çubuk ve çizgi belirgin; her çubuğun adı ve değeri metinde (siyah-beyazda da okunur) */
+  .dui-hbar {
+    font-size: 8.5pt;
+    /* ekranın 150 px ad sütunu kâğıtta uzun kayıt adını 3 satıra kırıyordu */
+    grid-template-columns: minmax(0, 32%) minmax(0, 1fr) auto;
+    row-gap: 3px;
+  }
+  .dui-hbar__track {
+    height: 9px;
+    border-radius: 0;
+  }
+  .dui-hbar__fill {
+    border-radius: 0;
+    background: var(--dui-cat-1);
+  }
+  .dui-hbar__label {
+    white-space: normal;
+    overflow: visible;
+  }
+
+  /* ── Yönetici özeti sayfası (Yonetici.dc.html): baskının ilk sayfası; çağıran `.dui-ozet-sayfa` verir ── */
+  .dui-ozet-sayfa {
+    break-after: page;
+    page-break-after: always;
+    font-size: 9pt;
+    color: var(--dui-color-text);
+  }
+  .dui-ozet-sayfa__bas {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--dui-color-accent);
+    padding-bottom: 2mm;
+    margin-bottom: 4mm;
+  }
+  .dui-ozet-sayfa__baslik {
+    margin: 0;
+    font-size: 16pt;
+    font-weight: 600;
+  }
+  .dui-ozet-sayfa__marka {
+    font-size: 8pt;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--dui-color-accent);
+  }
+  .dui-ozet-sayfa__cevap {
+    margin: 0 0 4mm;
+    padding: 4mm 5mm;
+    border-radius: 3px;
+    background: color-mix(in srgb, var(--dui-color-accent) 11%, #fff);
+    font-size: 15pt;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+  .dui-ozet-sayfa__kutular {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4mm;
+    margin-bottom: 5mm;
+  }
+  .dui-ozet-sayfa__kutu {
+    display: flex;
+    flex-direction: column;
+    gap: 1mm;
+    padding: 3mm 4mm;
+    border: 1px solid var(--dui-color-line);
+    border-top: 3px solid var(--dui-color-text-2);
+    border-radius: 3px;
+  }
+  .dui-ozet-sayfa__kutu:first-child {
+    border-top-color: var(--dui-color-accent);
+  }
+  .dui-ozet-sayfa__kutu:first-child .dui-ozet-sayfa__deger {
+    color: var(--dui-color-accent);
+  }
+  .dui-ozet-sayfa__kutu:last-child {
+    border-top-color: var(--dui-color-warning);
+  }
+  .dui-ozet-sayfa__kutu:has(.dui-nodata) {
+    background: var(--dui-hatch-bg), #fff;
+  }
+  .dui-ozet-sayfa__etiket {
+    font-size: 9pt;
+    font-weight: 600;
+    color: var(--dui-color-text-2);
+  }
+  .dui-ozet-sayfa__deger {
+    font-size: 22pt;
+    font-weight: 600;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+  .dui-ozet-sayfa__birim {
+    font-size: 12pt;
+  }
+  .dui-ozet-sayfa__kutu .dui-nodata {
+    font-size: 16pt;
+  }
+  .dui-ozet-sayfa__alt {
+    font-size: 8pt;
+    color: var(--dui-color-text-3);
+  }
+  .dui-ozet-sayfa__iki {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8mm;
+    margin-bottom: 5mm;
+  }
+  .dui-ozet-sayfa__liste ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .dui-ozet-sayfa__liste-baslik {
+    display: flex;
+    align-items: center;
+    gap: 2mm;
+    margin: 0 0 1mm;
+    padding-bottom: 1.5mm;
+    font-size: 11pt;
+    font-weight: 600;
+    border-bottom: 1.5px solid currentColor;
+  }
+  .dui-ozet-sayfa__liste--iyi .dui-ozet-sayfa__liste-baslik {
+    color: var(--dui-color-positive);
+  }
+  .dui-ozet-sayfa__liste--dikkat .dui-ozet-sayfa__liste-baslik {
+    color: var(--dui-color-warning);
+  }
+  .dui-ozet-sayfa__satir {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 4mm;
+    padding: 1.5mm 0;
+    border-bottom: 1px solid var(--dui-color-line);
+    break-inside: avoid;
+  }
+  .dui-ozet-sayfa__ad {
+    font-size: 10pt;
+    font-weight: 600;
+  }
+  .dui-ozet-sayfa__tutar {
+    font-size: 11pt;
+    text-align: right;
+  }
+  .dui-ozet-sayfa__satir .dui-ozet-sayfa__alt {
+    grid-column: 1 / -1;
+  }
+  .dui-ozet-sayfa__serit {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    margin: 0;
+    border: 1px solid var(--dui-color-line);
+    border-radius: 3px;
+    background: var(--dui-color-bg);
+  }
+  .dui-ozet-sayfa__serit > div {
+    padding: 2mm 3mm;
+    border-left: 1px solid var(--dui-color-line);
+  }
+  .dui-ozet-sayfa__serit > div:first-child {
+    border-left: 0;
+  }
+  .dui-ozet-sayfa__serit dt {
+    font-size: 7.5pt;
+    color: var(--dui-color-text-3);
+  }
+  .dui-ozet-sayfa__serit dd {
+    margin: 0;
+    font-size: 11pt;
+  }
+}

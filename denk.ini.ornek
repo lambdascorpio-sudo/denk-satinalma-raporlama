@@ -1,0 +1,31 @@
+# Denk Dashboard — yayın ayarı ÖRNEĞİ
+# Kullanmak için bu dosyayı aynı klasöre "denk.ini" adıyla kopyalayın ve değerleri düzenleyin.
+# denk.ini depoya girmez (.gitignore). Ayarlar ekranından (yönetici) da değiştirilebilir;
+# her değişiklik programı YENİDEN BAŞLATINCA geçerli olur. Ayrıntı: docs/YAYIN.md
+#
+# Öncelik: DENK_PROFIL ortam değişkeni > bu dosya > varsayılan (yerel)
+
+[yayin]
+# yerel    : yalnız bu bilgisayar (önerilen, varsayılan)
+# ozel-ag  : şirket ağı / VPN (Tailscale, WireGuard) üzerinden telefon-tablet — internete açık değil
+# internet : ters vekil (Caddy) arkasında HTTPS ile internete açık — aşağıdaki üç satır ZORUNLU
+profil = yerel
+
+# ── Yalnız "internet" profilinde gerekir ──
+# Programa hangi adresle ulaşılacak (virgülle birden fazla). '*' kabul edilmez.
+izinli_alanlar = denk.sirketiniz.com
+# HTTPS'i karşılayan vekilin (Caddy) IP'si; aynı bilgisayardaysa 127.0.0.1
+guvenilen_vekil = 127.0.0.1
+# Oturum çerezi yalnız HTTPS üzerinden gönderilsin (internet'te "evet" olmak ZORUNDA)
+guvenli_cerez = evet
+# Program hangi adresi dinlesin? Boş bırakın: 127.0.0.1 (Caddy AYNI bilgisayarda — önerilen).
+# Caddy BAŞKA bir bilgisayardaysa: bagla = 0.0.0.0  (program ağa açılır; başlangıçta uyarı yazar,
+# güvenlik duvarında 9000'i yalnız Caddy'nin IP'sine açın)
+# bagla = 0.0.0.0
+
+[program]
+# Veri klasörü: veritabanı, yedekler, yüklemeler, gelen raporlar, günlük (logs). Boş/yoksa: program klasöründe data
+# Öncelik: DENK_VERI ortam değişkeni > bu satır > program klasöründe data. %ProgramData% gibi değişkenler açılır.
+# veri_klasoru = %ProgramData%\Denk Satınalma Raporlama
+# Programın dinlediği kapı (varsayılan 9000)
+# port = 9000

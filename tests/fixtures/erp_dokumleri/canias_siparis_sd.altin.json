@@ -1,0 +1,23 @@
+{
+ "dosya": "canias_siparis_sd.xlsx",
+ "veri_turu": "orders",
+ "satir": 300,
+ "esleme": {
+  "delivery_status": "DURUM",
+  "exchange_rate": "KUR",
+  "supplier_code": "CARİ KOD",
+  "quantity": "MİKTAR",
+  "order_no": "SİPARİŞ NO",
+  "unit_price": "FİYAT",
+  "supplier_vkn": "VERGİ KİMLİK NO",
+  "unit": "BİRİM",
+  "company_code": "FİRMA KODU",
+  "amount_excl_tax": "NET TUTAR",
+  "order_date": "BELGE TARİHİ",
+  "supplier_name": "CARİ ADI",
+  "currency": "DÖVİZ CİNSİ",
+  "product_code": "STOK KODU",
+  "product_name": "STOK ADI",
+  "order_type": "SİPARİŞ TİPİ"
+ }
+}

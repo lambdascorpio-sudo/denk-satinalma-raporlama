@@ -1,0 +1,394 @@
+/* Tablo filtresi (Mesaj 30) + tablo çatısı (Mesaj 37): huni, çatı (tablonun 40 px başlık satırı; köşeli çip — Süzgeç'in
+   yuvarlak çipinden ayrı), açılır pencere, sütun seçici, telefon sayfası. Yalnız tasarım değişkenleri; ekrana özel renk yok. */
+.dui-tf { display: flex; flex-direction: column; gap: var(--dui-space-2); min-height: 0; min-width: 0; align-self: stretch; flex: 1; } /* min-width 0: geniş tablo (çok sütun) sayfayı genişletmez, kendi içinde yatay kayar */
+/* Mesaj 37 çatı: ayrı kart DEĞİL — tablonun kendi başlık satırı (40 px). Sol sayım + notlar + çipler, sağ sabit sıra.
+   Filtre yokken tek satır; çipler sığmazsa yalnız o zaman sarar. */
+.dui-cati { display: flex; flex-wrap: wrap; align-items: center; gap: 4px var(--dui-space-2); min-height: 40px; padding: 4px 0; border-bottom: 1px solid var(--dui-color-line); }
+.dui-cati__sol { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; flex: 1 1 auto; min-width: 0; }
+.dui-cati__sag { margin-left: auto; display: inline-flex; flex-wrap: nowrap; gap: 4px; align-items: center; }
+.dui-cati .dui-tf-sonuc { white-space: nowrap; }
+/* not çipi ("2 sütun gizli · göster", "toplam: veri yok"): filtre çipinden soluk, kenarlıksız */
+.dui-cati__not { display: inline-flex; align-items: center; gap: 4px; height: 28px; padding: 0 8px; border: 1px dashed var(--dui-color-line); border-radius: var(--dui-radius-s); background: none; color: var(--dui-color-text-2); font: inherit; font-size: var(--dui-type-small); cursor: pointer; }
+.dui-cati__not:hover, .dui-cati__not:focus-visible { background: var(--dui-color-sunken); }
+/* Tur 54 (karar: "tablolar sağa sola tam oturmuyor"): 2.200 px tavan kalktı — tablo kabı içerik alanının TAM genişliği,
+   sol kenarı KPI şeridiyle hizalı (geniş ekranda ortalanmış iç boşluk yok) */
+.dui-cati-tavan { width: 100%; }
+/* Tur 63-G: kartta iki tablo (ör. Harcama › Pareto: ABC sınıfları + Ürünler) boşluğu 0 tabanla EŞİT paylaşıyordu — kısa
+   tablonun altında boşluk, uzun tablo karttan taşıp alttaki kartın üstüne biniyordu (detektör j @1366+). Kart içinde taban
+   içeriğin kendisi; kart uzarsa yine büyür, sabit yükseklikli kartta yine küçülür (min-height 0) */
+.dui-card > .dui-tf { flex-basis: auto; }
+.dui-tf-cipler { display: contents; list-style: none; margin: 0; padding: 0; }
+.dui-tf-cip { position: relative; display: inline-flex; align-items: center; gap: 4px; height: 28px; padding: 0 4px 0 8px; border: 1px solid var(--dui-color-accent); border-radius: var(--dui-radius-s); background: var(--dui-color-accent-tint); font-size: var(--dui-type-small); }
+.dui-tf-cip--bozuk { border-style: dashed; border-color: var(--dui-color-line); background: none; }
+.dui-tf-cip__ad, .dui-tf-cip__x { border: 0; background: none; padding: 0; color: inherit; font: inherit; cursor: pointer; display: inline-flex; align-items: center; }
+.dui-tf-cip__x { color: var(--dui-color-text-3); padding: 4px; }
+.dui-tf-cip__not { font-size: var(--dui-type-small); color: var(--dui-color-text-3); }
+.dui-tf-menu { position: absolute; top: calc(100% + 4px); left: 0; z-index: 30; min-width: 240px; display: flex; flex-direction: column; padding: 4px; border: 1px solid var(--dui-color-line); border-radius: var(--dui-radius-m); background: var(--dui-color-surface); box-shadow: 0 8px 24px -8px var(--dui-color-shadow); }
+.dui-tf-menu--end { left: auto; right: 0; }
+.dui-tf-menu > button { text-align: left; border: 0; background: none; padding: 6px 8px; border-radius: var(--dui-radius-s); font: inherit; color: inherit; cursor: pointer; }
+.dui-tf-menu > button:hover, .dui-tf-menu > button:focus-visible { background: var(--dui-color-sunken); }
+.dui-tf-indir { position: relative; }
+.dui-tf-sonuc { margin: 0; font-size: var(--dui-type-small); color: var(--dui-color-text-2); display: flex; align-items: center; gap: 2px; }
+.dui-tf-sonuc--bekliyor { opacity: 0.5; }
+.dui-tf-not, .dui-tf-sifir { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px; border-radius: var(--dui-radius-m); background: var(--dui-color-sunken); font-size: var(--dui-type-small); }
+.dui-tf-sifir { flex-direction: column; align-items: flex-start; }
+.dui-tf-sifir ul { margin: 0; padding-left: 16px; }
+.dui-tf-sifir__cip { border: 0; background: none; padding: 0; font: inherit; color: var(--dui-color-accent); cursor: pointer; }
+.dui-tf-sifir__en { color: var(--dui-color-text-3); }
+
+/* başlık hunisi (Mesaj 37 karar 3): HER süzülebilir başlıkta görünür — 10 px, soluk; üzerine gelince / odakta belirgin;
+   etkin filtrede dolu (vurgu rengi) ve başlık kalın + sütun başlığı hafif vurgulu */
+.dui-tf-huni { border: 0; background: none; padding: 2px; margin: 0 2px; display: inline-flex; color: var(--dui-color-text-3); cursor: pointer; opacity: 0.55; border-radius: var(--dui-radius-s); }
+.dui-table__cell--ekli { display: flex; align-items: center; gap: 2px; position: relative; }
+.dui-table__row--head .dui-table__cell:hover .dui-tf-huni,
+.dui-tf-huni:hover,
+.dui-tf-huni:focus-visible,
+.dui-tf-huni--on { opacity: 1; }
+.dui-tf-huni--on { color: var(--dui-color-accent); }
+.dui-tf-huni--on svg { fill: currentColor; }
+.dui-tf-huni:disabled { cursor: not-allowed; opacity: 0.3; }
+.dui-table__row--head .dui-table__cell:hover .dui-tf-huni:disabled { opacity: 0.35; }
+.dui-table__cell--filtreli { font-weight: 600; color: var(--dui-color-text); background: var(--dui-color-accent-tint); }
+
+/* geniş tablo: sabit ilk sütun, genişlik tutamacı */
+/* Sabit sol şerit = satır kenarı + seçim kutusu + ilk sütun, ARALARINDAKİ boşluklarla birlikte örtülü (yatay kaydırmada
+   kayan hücre kenarda / boşlukta görünmez); zemin satırın hâlini (üzerinde, seçili) izler — seçim rengi şeritte kesilmez. */
+.dui-table__cell--pin { position: sticky; z-index: 1; background: inherit; }
+.dui-table__row:not(.dui-table__row--head) .dui-table__cell--pin { background: var(--dui-color-surface); }
+.dui-table__row--sel:not(.dui-table__row--head) > .dui-table__cell--pin { background: linear-gradient(var(--dui-color-accent-tint), var(--dui-color-accent-tint)), var(--dui-color-surface); }
+.dui-table__row:not(.dui-table__row--head):hover > .dui-table__cell--pin { background: var(--dui-color-sunken); }
+.dui-table:focus-visible .dui-table__row--active > .dui-table__cell--pin:first-child,
+.dui-table__row--active.dui-table__row--sel > .dui-table__cell--pin:first-child { box-shadow: inset 3px 0 0 var(--dui-color-accent); }
+@media (min-width: 768px) {
+  .dui-table__cell--pin { margin-right: -12px; padding-right: 12px; }
+  .dui-table__row > .dui-table__cell--pin:first-child { margin-left: -16px; padding-left: 16px; }
+  .dui-table__cell--pin > .dui-table__resize { right: 6px; }
+}
+/* Tur 54 (karar: "sütun genişliği çizgileri görünmüyor"): başlık hücreleri arasında HER ZAMAN görünür 2 px çizgi,
+   tutma alanı 10 px; üzerine gelince / odakta vurgu rengi, 3 px, hücre boyu */
+/* Tur 63-A: tutamak hücrenin İÇİNDE (hücre taşanı keser — dışa taşan yarı tıklanmıyordu, gerçek tutma alanı ~5 px idi);
+   çizgi hücrenin sağ kenarında */
+.dui-table__resize { position: absolute; right: 0; top: 0; bottom: 0; width: 10px; cursor: col-resize; z-index: 1; }
+.dui-table__resize::after { content: ''; position: absolute; right: 0; top: 22%; bottom: 22%; width: 2px; border-radius: 1px; background: var(--dui-color-text-3); }
+.dui-table__resize:hover::after, .dui-table__resize:focus-visible::after { right: 0; top: 0; bottom: 0; width: 3px; background: var(--dui-color-accent); }
+/* son sütunun tutamacı tablonun dışına taşmasın (KAPI 1990 ölçümü: 7 px yatay kaydırma) */
+.dui-table__cell:last-child > .dui-table__resize { right: 0; }
+/* tutamacın konumu kendi başlık hücresine bağlı olsun (static hücrede satıra göre konumlanıp tablodan taşıyordu);
+   :where = özgüllük 0 → sabit (pin) hücrenin sticky konumu ezilmez */
+:where(.dui-table__row--head > .dui-table__cell) { position: relative; }
+/* Tur 88-D (ekran kuralı A3): çizgi hücrenin İÇİNDE sağa hizalı başlığın son harfine biniyordu ("Miktar" → "Miktaı") —
+   tutamak sütun aralığına (12 px) taşınır, çizgi aralığın ortasında; hücre aralık kadar taşanı gösterir (kırpma payı) */
+.dui-table__row--head > .dui-table__cell:not(:last-child):not(.dui-table__cell--pin):has(> .dui-table__resize) { overflow: clip; overflow-clip-margin: 12px; }
+.dui-table__row--head > .dui-table__cell:not(:last-child):not(.dui-table__cell--pin) > .dui-table__resize { right: -11px; }
+.dui-table__row--head > .dui-table__cell:not(:last-child):not(.dui-table__cell--pin) > .dui-table__resize::after { right: 4px; }
+.dui-table__resize:hover, .dui-table__resize:focus-visible { background: var(--dui-color-accent-soft); outline: none; }
+
+/* açılır pencere / katman */
+.dui-tf-katman { position: fixed; z-index: 40; max-height: min(560px, calc(100vh - 32px)); overflow: auto; border: 1px solid var(--dui-color-line); border-radius: var(--dui-radius-m); background: var(--dui-color-surface); box-shadow: 0 12px 32px -12px var(--dui-color-shadow); }
+.dui-tf-katman--sayfa { inset: 0; max-height: none; border-radius: 0; }
+.dui-tf-secici.dui-tf-katman--sayfa { inset: 24px 24px 24px auto; width: min(420px, calc(100vw - 48px)); border-radius: var(--dui-radius-m); }
+.dui-tf-katman:focus { outline: none; }
+.dui-tf-pencere { display: flex; flex-direction: column; gap: 8px; padding: 12px; font-size: var(--dui-type-small); }
+.dui-tf-pencere__bas { display: flex; align-items: center; gap: 8px; }
+.dui-tf-pencere__ad { font-weight: 600; }
+.dui-tf-pencere__tur { color: var(--dui-color-text-3); font-size: var(--dui-type-small); margin-right: auto; }
+.dui-tf-pencere__arac { display: flex; align-items: center; gap: 4px; }
+.dui-tf-pencere__arac .dui-tf-pencere__not { margin-left: auto; }
+.dui-tf-pencere__not { margin: 0; color: var(--dui-color-text-3); font-size: var(--dui-type-small); }
+.dui-tf-pencere__girdi { display: flex; align-items: center; gap: 6px; }
+.dui-tf-pencere__alt { display: flex; align-items: center; justify-content: flex-end; gap: 6px; padding-top: 6px; border-top: 1px solid var(--dui-color-line); }
+.dui-tf-pencere__alt > .dui-tf-pencere__not { margin-right: auto; }
+.dui-tf-input, .dui-tf-select { height: 32px; min-width: 0; flex: 1; padding: 0 8px; border: 1px solid var(--dui-color-line); border-radius: var(--dui-radius-s); background: var(--dui-color-bg); color: var(--dui-color-text); font: inherit; }
+.dui-tf-alan { display: flex; }
+.dui-tf-link { border: 0; background: none; padding: 0; font: inherit; color: var(--dui-color-accent); cursor: pointer; }
+.dui-tf-degerler { list-style: none; margin: 0; padding: 0; max-height: 240px; overflow: auto; }
+.dui-tf-deger { display: flex; align-items: center; gap: 8px; min-height: 28px; cursor: pointer; }
+.dui-tf-deger__ad { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dui-tf-deger__ad mark { background: var(--dui-color-accent-soft); color: inherit; }
+.dui-tf-deger__bos { flex: 1; color: var(--dui-color-text-3); }
+.dui-tf-deger__sayi { color: var(--dui-color-text-3); }
+.dui-tf-hazir { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.dui-tf-hazir__btn { height: 28px; padding: 0 8px; border: 1px solid var(--dui-color-line); border-radius: var(--dui-radius-s); background: none; color: inherit; font: inherit; cursor: pointer; }
+.dui-tf-hazir__btn[aria-pressed="true"] { border-color: var(--dui-color-accent); background: var(--dui-color-accent-tint); }
+
+/* gruplu alan listesi + sütun seçici */
+.dui-tf-gruplar { display: flex; flex-direction: column; gap: 8px; }
+.dui-tf-grup { display: flex; flex-direction: column; gap: 2px; }
+.dui-tf-grup__ad { margin: 0; display: flex; justify-content: space-between; font-size: var(--dui-type-small); font-weight: 600; color: var(--dui-color-text-2); }
+.dui-tf-alanbtn { display: flex; align-items: center; gap: 8px; min-height: 32px; width: 100%; text-align: left; border: 0; background: none; padding: 0 6px; border-radius: var(--dui-radius-s); font: inherit; color: inherit; cursor: pointer; }
+.dui-tf-alanbtn > span:first-child { flex: 1; }
+.dui-tf-alanbtn:hover:not(:disabled), .dui-tf-alanbtn:focus-visible { background: var(--dui-color-sunken); }
+.dui-tf-alanbtn:disabled { cursor: not-allowed; opacity: 0.6; }
+.dui-tf-sira { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.dui-tf-sira__ogesi { display: flex; align-items: center; gap: 6px; min-height: 30px; padding: 0 4px; border-radius: var(--dui-radius-s); background: var(--dui-color-sunken); }
+.dui-tf-sira__ogesi--surukle { opacity: 0.5; }
+.dui-tf-sira__ad { flex: 1; }
+.dui-tf-ok { border: 0; background: none; padding: 2px; display: inline-flex; color: var(--dui-color-text-3); cursor: pointer; }
+.dui-tf-ok:disabled { opacity: 0.3; cursor: default; }
+
+/* telefon: 44 px "Filtre N" düğmesi ve sütun listesi */
+.dui-tf-telefon-dugme { min-height: var(--dui-hit-touch); }
+.dui-tf-telefon-liste { list-style: none; margin: 0; padding: 0; }
+.dui-tf-telefon-liste .dui-tf-alanbtn { min-height: var(--dui-hit-touch); }
+.dui-tf-gorunum__nokta { width: 8px; height: 8px; border-radius: 50%; background: var(--dui-color-warning); }
+.dui-tf-alan--dikey { flex-direction: column; gap: 4px; }
+
+/* Huni ekli başlık (geniş tabloda sütunlar en dar izde): ad daralır, huni/bilgi işareti hücrenin içinde kalır.
+   Kök neden: hücre `overflow:hidden` + `white-space:nowrap`; ad sığmayınca sağa hizalı (sayı/para) başlıkta öndeki huni
+   SOLDAN, sola hizalıda arkadaki huni SAĞDAN hücre dışına itilip kesiliyordu. */
+.dui-table__cell--ekli > * { flex-shrink: 0; }
+.dui-table__cell--ekli > .dui-table__sort,
+.dui-table__cell--ekli > .dui-table__baslik-metin { flex-shrink: 1; min-width: 0; }
+.dui-table__baslik-metin { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Mesaj 30 karar 11 — küçük tablo (çekmece listesi): aynı çatı, huni ve pencere, kompakt (çip 24, çatı 32) */
+.dui-tf-kucuk .dui-cati { min-height: 32px; padding: 2px 0; }
+.dui-tf-kucuk .dui-tf-cip { height: 24px; }
+.dui-tf-kucuk .dui-tf-arac .dui-tf-arac__ad { display: none; }
+
+/* Elle çizilen tablo başlığı (küçük tablo, gruplu tablo, ptable): huni hep görünür (soluk), üzerine gelince belirgin; baskıda yok */
+th:hover > .dui-tf-huni,
+th:focus-within > .dui-tf-huni { opacity: 1; }
+th:hover > .dui-tf-huni:disabled { opacity: 0.35; }
+th.dui-table__cell--filtreli { background: var(--dui-color-accent-tint); }
+.dui-th--ekli { white-space: nowrap; }
+.dui-th--ekli > .dui-tf-huni { vertical-align: middle; }
+@media print { th > .dui-tf-huni { display: none; } }
+
+/* Çatının sağ düğmeleri (Tur 39 → Mesaj 37): dar masaüstü/tablette yalnız ikon kalır (ad, düğmenin erişilebilir adında
+   ve ipucunda). */
+.dui-tf-arac { display: inline-flex; align-items: center; gap: var(--dui-space-2); }
+@media (max-width: 1439px) {
+  .dui-tf-arac .dui-tf-arac__ad { display: none; }
+}
+/* tek görünüm menüsü (Tur 39): satırda ad + sil; sayfa görünümleri ayrı bölüm */
+.dui-tf-menu > .dui-tf-grup__ad { padding: 4px 8px 2px; }
+.dui-tf-menu--gorunum { min-width: 300px; max-height: min(480px, calc(100vh - 120px)); overflow: auto; }
+.dui-tf-menu__satir { display: flex; align-items: center; gap: 2px; }
+.dui-tf-menu__satir > button { border: 0; background: none; padding: 6px 8px; border-radius: var(--dui-radius-s); font: inherit; color: inherit; cursor: pointer; text-align: left; }
+.dui-tf-menu__satir > button:first-of-type { flex: 1; }
+.dui-tf-menu__satir > button:hover, .dui-tf-menu__satir > button:focus-visible { background: var(--dui-color-sunken); }
+.dui-tf-menu__sil { color: var(--dui-color-text-3); display: inline-flex; }
+.dui-tf-menu__soru { flex: 1; padding: 6px 8px; }
+.dui-tf-menu__satir > .dui-tf-menu__tehlike { flex: none; color: var(--dui-color-danger); }
+.dui-tf-menu__bolum { display: flex; flex-direction: column; gap: 4px; margin-top: 4px; padding-top: 4px; border-top: 1px solid var(--dui-color-line); }
+/* "+ Filtre ekle" kutusu sıkı (Tur 39): aynı jetonlar, daha az iç boşluk; grup adı küçük ara etiket */
+.dui-tf-pencere--sik { gap: var(--dui-space-1); padding: var(--dui-space-2); }
+.dui-tf-pencere--sik .dui-tf-gruplar { gap: var(--dui-space-1); }
+.dui-tf-pencere--sik .dui-tf-grup { gap: 0; }
+.dui-tf-pencere--sik .dui-tf-alanbtn { min-height: 28px; }
+.dui-tf-grup__ad--ara { padding: 4px 6px 0; font-weight: 500; color: var(--dui-color-text-3); }
+/* sütun yönlü pencerede arama kutusu esnemez (flex:1 yüksekliği eziyordu) */
+.dui-tf-pencere > .dui-tf-input { flex: none; }
+/* Tur 85 (412/1366 ölçümü: Sütunlar penceresinin tamamı kayıyordu, başlık gidiyor, alt satır görünüm dışında kalıyordu): ortak
+   pencerenin (`.dui-dialog`) baş + gövde + alt yapısı. Baş ve alt sabit, yalnız gövde kayar; gövdenin çocukları sıkışmaz. */
+.dui-tf-katman:has(> .dui-tf-pencere--bolmeli) { display: flex; flex-direction: column; overflow: hidden; }
+.dui-tf-pencere--bolmeli { flex: 1 1 auto; min-height: 0; overflow: hidden; }
+.dui-tf-pencere--bolmeli > .dui-tf-pencere__bas, .dui-tf-pencere--bolmeli > .dui-tf-pencere__alt { flex: none; }
+.dui-tf-katman .dui-tf-pencere__govde { flex: 1 1 auto; min-height: 0; overflow: auto; display: flex; flex-direction: column; gap: 8px; padding-inline: 2px; margin-inline: -2px; }
+.dui-tf-pencere__govde > * { flex: none; }
+
+/* Mesaj 37 karar 4 — sütun türü sınıfları (ui/sutunTurleri `turSinifi`): hiza, yazı, kesme türden; sayfa hücre stili yazmaz.
+   Sayı / tutar asla kesilmez; metin / not tek satır + "…" (tam metin ipucunda), Rahat'ta 2 satır. */
+.dui-tur-sayi, .dui-tur-tutar { text-align: right; white-space: nowrap; overflow: visible; text-overflow: clip; }
+/* Tur 56 TEK hiza kuralı (türden; başlık hücreyle aynı sınıfı taşır): metin/not sola · sayı/tutar sağa · kısa sabit değer
+   (kod, tarih, durum, evet/hayır) ORTAYA. Sayfa sütun başına hiza yazmaz (m40-detektor HIZA). */
+.dui-tur-metin, .dui-tur-not { text-align: left; }
+.dui-tur-sayi, .dui-tur-tutar { justify-content: flex-end; }
+.dui-tur-kod, .dui-tur-tarih, .dui-tur-durum, .dui-tur-evet_hayir { text-align: center; justify-content: center; }
+/* Tur 71: ad/metin taşıyan durum sütunu (en uzun değer ≥ 16 harf — DataTable `uzunDegerSola`, GroupTable `uzunDurumSutunlari`) sola */
+.dui-tur-durum.dui-hiza-sol { text-align: left; justify-content: flex-start; }
+td.dui-tur-kod, .dui-table__row:not(.dui-table__row--head) > .dui-tur-kod { font-size: 12px; color: var(--dui-color-text-2); white-space: nowrap; }
+.dui-tur-tarih { white-space: nowrap; }
+/* Tur 84: kod hücresi ortadan kesilir (ui/sutunTurleri `hucreKesmesi`); üç nokta yalnız sığmayınca çıkar, tam değer ipucunda */
+.dui-orta-kes { display: inline-flex; min-width: 0; max-width: 100%; vertical-align: bottom; }
+.dui-orta-kes__bas { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dui-orta-kes__son { flex: none; white-space: nowrap; }
+/* sabit düzenli tabloda hiçbir içerik kod sütunundan taşıp yan sütuna binmez (veri satırı; grup/özet etiketi hariç) */
+.dui-gtable--olculu td.dui-tur-kod.dui-gtable__keep { overflow: hidden; text-overflow: ellipsis; }
+/* 6 adım (DataTable, masaüstü): esneyen iz yoksa artan yer kenarda kalmaz, izler ortalanır */
+.dui-table--ortala .dui-table__row { justify-content: center; }
+/* satır yok / hepsi filtrelendi: Excel pasif (düğme `disabled`; başka bileşen geldiyse kap tıklamayı keser) */
+.dui-cati__pasif { display: inline-flex; opacity: 0.5; cursor: not-allowed; }
+.dui-cati__pasif > * { pointer-events: none; }
+td.dui-tur-not, .dui-table__row:not(.dui-table__row--head) > .dui-tur-not { color: var(--dui-color-text-2); }
+
+/* ── Tablo araması (Tur 64-A) ─────────────────────────────────────────────────────────────────────────
+   Kutu tablonun hemen üstünde, sayfa kayınca üst çubuğun (ve varsa yapışık şeridin) altına yapışır: `top` = dıştaki
+   `--dui-tablo-ust`. Altındaki tablonun yapışık başlığı kutunun altına iner: `__icerik` (display: contents — yerleşime
+   kutu açmaz) `--dui-tablo-ust`u kutu yüksekliği (`--dui-tarama-h`, JS ölçer) kadar artırır. Döngü olmasın diye dış
+   değer bir üst öğede (`--dui-tarama-dis`) okunur. Çekmece/pencere gövdesinde dış değer 0 — kutu gövdeye yapışır. */
+.dui-tarama {
+  --dui-tarama-dis: var(--dui-tablo-ust, var(--dui-sticky-top, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: var(--dui-space-2);
+  min-width: 0;
+  /* .dui-tf ile aynı: ortalayan esnek ata (ör. sekme paneli `.dui-fill`) içinde de tam genişlik — içerik genişliğine
+     büyüyüp sayfayı yatay taşırmaz (yerleşim taraması teklifler @768) */
+  align-self: stretch;
+}
+.dui-card > .dui-tarama { flex-basis: auto; }
+.dui-tarama__icerik {
+  display: contents;
+  --dui-tablo-ust: calc(var(--dui-tarama-dis) + var(--dui-tarama-h, 0px));
+}
+.dui-tarama__kutu {
+  position: sticky;
+  top: var(--dui-tarama-dis);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: var(--dui-space-1);
+  min-width: 0;
+  padding-block: var(--dui-space-1);
+  background: var(--dui-color-bg);
+}
+.dui-card .dui-tarama__kutu { background: var(--dui-color-surface, var(--dui-color-bg)); }
+.dui-tarama__kutu > .dui-input { flex: 1 1 auto; min-width: 0; max-width: 420px; }
+.dui-tarama__bos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--dui-space-2);
+  margin: 0;
+  color: var(--dui-color-text-2);
+  font-size: var(--dui-type-body);
+}
+@media (max-width: 767px) {
+  .dui-tarama__kutu > .dui-input { max-width: none; }
+}
+/* Tur 83 (telefon ölçümü v01: çatı 3 satır, "Filtre" tek başına 2. satırda, araç ikonları 3. satırda): telefonda sonuç
+   metni tam satır; Filtre ile sağ araç grubu (yer imi, +, sırala, sütun) AYNI satır; not/filtre çipleri varsa altta.
+   Sol grup kutusuz (`contents`) — çocukları çatının kendi sırasına girer. */
+@media (max-width: 767px) {
+  .dui-cati__sol { display: contents; }
+  .dui-cati__sol > *, .dui-tf-cipler > * { order: 2; }
+  .dui-cati__sol > .dui-tf-sonuc { order: 0; flex: 1 0 100%; min-width: 0; }
+  .dui-cati__sol > .dui-tf-telefon-dugme { order: 1; }
+  .dui-cati > .dui-cati__sag { order: 1; }
+  .dui-cati:has(.dui-cati__not, .dui-tf-cip, .dui-cati__temizle)::after { content: ''; order: 1; flex: 1 0 100%; height: 0; }
+}
+@media print {
+  .dui-tarama__kutu { display: none; }
+}
+
+/* ── Tur 67-B: arama araç satırında (masaüstü/tablet) ──────────────────────────────────────────────────────────────
+   Sıra: [süzgeç segmentleri] [bulgu (i)] [ARAMA — kalan genişlik] [tablo çatısı: sayım · Görünüm · Filtre ekle · Sütunlar]
+   ["⋯"]. Kutu satırın içinde yapışmaz; satırın TAMAMI üst çubuğun altına yapışır (arama + filtre düğmeleri erişilebilir),
+   tablo başlığı satırın altına iner (`--dui-tarama-h` = satır yüksekliği, TabloArama ölçer). Telefonda yuva kullanılmaz:
+   64-A düzeni (kutu tablonun hemen üstünde, sütun başlıklarının üstüne yapışır). */
+.dui-ritim__ara {
+  flex: 1 1 14rem;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  min-height: var(--dui-findrow-h);
+}
+.dui-ritim__ara:empty,
+.dui-ritim__sol:empty {
+  display: none;
+}
+/* kutu satıra çıkınca içerik kendi kutusunu açar (aynı sütun düzeni ve aralık): sarmalayıcı yalnız metin taşıyan blok gibi
+   görünmez — `display: contents` tek çocuk kalınca yerleşim taraması tabloyu "sarılı açıklama" sayıyordu */
+.dui-tarama[data-yer='satir'] > .dui-tarama__icerik {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dui-space-2);
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+}
+.dui-ritim__ara > .dui-tarama__kutu {
+  position: static;
+  flex: 1 1 auto;
+  padding-block: 0;
+  background: transparent;
+}
+/* bulgu (i) kipi: satırda yalnız düğme — sol bölüm yer kaplamaz, arama kalan genişliği alır */
+.dui-ritim__sol > .dui-finding--ipucu {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+}
+.dui-ritim > .dui-ritim__satir:has(.dui-finding.dui-finding--ipucu) {
+  align-items: center;
+}
+.dui-ritim__satir:has(> .dui-ritim__ara:not(:empty)) > .dui-ritim__sol,
+.dui-ritim__satir:has(> .dui-ritim__ara:not(:empty)) > .dui-ritim__bas ~ .dui-ritim__sol,
+.dui-ritim__satir:has(> .dui-ritim__arac .dui-cati__ara:not(:empty)) > .dui-ritim__sol,
+.dui-ritim__satir:has(> .dui-ritim__arac .dui-cati__ara:not(:empty)) > .dui-ritim__bas ~ .dui-ritim__sol {
+  flex: 0 1 auto;
+}
+/* Tur 67-D: 768–1023'te kutu satırdaki çatının içinde — çatı kalan genişliği alır (sarınca kendi satırını doldurur) */
+.dui-ritim__arac:has(.dui-cati__ara:not(:empty)) {
+  flex: 1 1 auto;
+}
+@media screen and (min-width: 768px) {
+  .dui-ritim__satir:has(> .dui-ritim__ara:not(:empty)),
+  .dui-ritim__satir:has(> .dui-ritim__arac .dui-cati__ara:not(:empty)) {
+    position: sticky;
+    top: var(--dui-tablo-ust, var(--dui-sticky-top, 0px));
+    z-index: 4;
+    background: var(--dui-color-bg);
+  }
+}
+@media screen and (min-width: 1024px) {
+  /* taban = en dar hâl (8rem): kalan genişliği büyüyerek alır, satır dar gelince ÖNCE kutu daralır — sol metin
+     (Açık siparişler tanım satırı) kırpılmaz (KAPI Tur 67, 1366: tanım 385/380 px kırpılıyordu) */
+  .dui-ritim__ara {
+    flex: 1 1 8rem;
+    min-width: 8rem;
+  }
+}
+
+/* ── Tur 67-D: arama tablonun çatısında (kart içi tablo, ikinci tablo, çekmece; 768–1023'te liste satırındaki çatı) ──
+   Sıra: [sayım · notlar · çipler] [ARAMA — kalan genişlik · Görünüm · Filtre ekle · Sütunlar · Excel]. Kutu çatının düğme
+   grubunun başında: çatı sığmazsa sol (sayım) kendi satırında kalır, arama düğmelerle BİRLİKTE alt satıra iner — tek
+   başına satır açmaz. Çatı kutuyla birlikte yapışır (`top` = kutunun eski tabanı), tablo başlığı çatının altına iner
+   (`--dui-tarama-h` = çatı yüksekliği, TabloArama ölçer). Telefonda yuva yok: 64-A düzeni. */
+.dui-cati__ara {
+  flex: 1 1 12rem;
+  min-width: 8rem;
+  display: flex;
+  align-items: center;
+}
+.dui-cati__ara:empty {
+  display: none;
+}
+.dui-cati__ara > .dui-tarama__kutu {
+  position: static;
+  flex: 1 1 auto;
+  padding-block: 0;
+  background: transparent;
+}
+.dui-cati__sag:has(> .dui-cati__ara:not(:empty)) {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.dui-cati:has(> .dui-cati__sag > .dui-cati__ara:not(:empty)) > .dui-cati__sol {
+  flex: 0 1 auto;
+}
+.dui-tarama[data-yer='cati'] > .dui-tarama__icerik {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dui-space-2);
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+}
+@media screen and (min-width: 768px) {
+  /* satırdaki çatı yapışmaz — satırın tamamı yapışır (yukarıda) */
+  .dui-cati:not(.dui-ritim__arac > .dui-cati):has(> .dui-cati__sag > .dui-cati__ara:not(:empty)) {
+    position: sticky;
+    top: var(--dui-tarama-dis, 0px);
+    z-index: 3;
+    background: var(--dui-color-bg);
+  }
+  .dui-card .dui-cati:not(.dui-ritim__arac > .dui-cati):has(> .dui-cati__sag > .dui-cati__ara:not(:empty)) {
+    background: var(--dui-color-surface, var(--dui-color-bg));
+  }
+}
+
+/* Tur 64-A: arama sonucu boşken tek ileti — kutunun altındaki uyarı; tablonun kendi boş durumu tekrar etmez */
+.dui-tarama[data-arama='bos'] .dui-table-empty { display: none; }

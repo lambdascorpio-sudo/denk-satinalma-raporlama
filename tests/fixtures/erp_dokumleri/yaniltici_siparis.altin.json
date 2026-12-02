@@ -1,0 +1,18 @@
+{
+ "dosya": "yaniltici_siparis.xlsx",
+ "veri_turu": "orders",
+ "satir": 500,
+ "esleme": {
+  "order_no": "Sipariş No",
+  "company_code": "Firma Kodu",
+  "order_date": "Sipariş Tarihi",
+  "supplier_name": "Tedarikçi Adı",
+  "product_code": "Malzeme Kodu",
+  "product_name": "Malzeme Adı",
+  "unit_price": "Miktar",
+  "unit": "Birim",
+  "quantity": "Birim Fiyat",
+  "currency": "Para Birimi",
+  "amount_excl_tax": "Tutar KDV Hariç"
+ }
+}

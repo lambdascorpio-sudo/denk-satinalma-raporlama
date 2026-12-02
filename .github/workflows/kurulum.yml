@@ -1,0 +1,35 @@
+name: kurulum
+# Tur 94-D: v* etiketi itilince Windows kurulum dosyasını derler ve Release'e ekler (imzasız).
+# Eylemler tam commit SHA'sına sabit (etiket kaydırılsa da aynı kod koşar); yorumda sürüm.
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:   # elle deneme: derler, Release adımı yalnız etikette
+permissions:
+  contents: write
+jobs:
+  kurulum:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Inno Setup 6.7.1
+        shell: powershell
+        run: choco install innosetup --version 6.7.1 --allow-downgrade --no-progress -y
+      - name: Arayüz bağımlılıkları
+        run: npm --prefix web ci
+      - name: Kurulum dosyası
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File kurulum\derle.ps1 -Python python.exe -Iscc "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" -WebDerle
+      - if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2.6.2
+        with:
+          files: kurulum/cikti/DenkSatinalmaRaporlama-Kurulum-*.exe

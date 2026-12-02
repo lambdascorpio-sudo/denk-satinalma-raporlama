@@ -1,0 +1,701 @@
+﻿Dahili Sip. No,RFQ No,Firma Kodu,Tedarikçi,Malzeme,Teklif Fiyatı,Mkt,Br.,PB,Teklif Tarihi,Not
+DS-30001,RFQ70001,02,Uyd Ilgaz Teknik Tic. A.Ş.,Karton Koli No 3,"125,07","243,00",ADET,TRY,20.02.2024,opsiyon 15 gün
+DS-30001,RFQ70001,02,Uyd Kaya Lojistik Ltd. Şti.,Karton Koli No 3,"129,24","243,00",ADET,TRY,27.02.2024,
+DS-30001,RFQ70001,02,Uyd Tepe Kimya A.Ş.,Karton Koli No 3,"109,71","243,00",ADET,TRY,21.02.2024,opsiyon 15 gün
+DS-30002,RFQ70002,02,Uyd Ada Elektrik Ltd. Şti.,Temizlik Sıvısı 22,"20,92","33,00",LT,USD,18.07.2024,nakliye dahil
+DS-30002,RFQ70002,01,Uyd Ilgaz Makina Ltd. Şti.,Temizlik Sıvısı 22,"18,05","33,00",LT,USD,21.07.2024,nakliye dahil
+DS-30002,RFQ70002,02,Uyd Deniz Kimya A.Ş.,Temizlik Sıvısı 22,"18,97","33,00",LT,USD,20.07.2024,opsiyon 15 gün
+DS-30003,RFQ70003,01,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Somun M25,"29,36","166,00",ADET,TRY,22.12.2024,nakliye dahil
+DS-30003,RFQ70003,01,Uyd Ada Yapı Ltd. Şti.,Somun M25,"30,74","166,00",ADET,TRY,24.12.2024,
+DS-30004,RFQ70004,01,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Karton Koli No 4,"80,09","177,00",ADET,TRY,18.12.2024,
+DS-30004,RFQ70004,01,Uyd Tepe Makina Tic. A.Ş.,Karton Koli No 4,"80,11","177,00",ADET,TRY,24.12.2024,
+DS-30005,RFQ70005,02,Uyd Çınar Yapı Tic. A.Ş.,Rulman 6213,"12,99","52,00",ADET,TRY,09.10.2024,nakliye dahil
+DS-30005,RFQ70005,02,Uyd Sefa Kimya A.Ş.,Rulman 6213,"15,57","52,00",ADET,TRY,04.10.2024,
+DS-30006,RFQ70006,02,Uyd Çınar Metal Tic. A.Ş.,Temizlik Sıvısı 4,"12,13","2,00",LT,TRY,02.02.2024,opsiyon 15 gün
+DS-30006,RFQ70006,01,Uyd Toprak Makina Tic. A.Ş.,Temizlik Sıvısı 4,"9,54","2,00",LT,TRY,10.02.2024,nakliye dahil
+DS-30006,RFQ70006,01,Uyd Tepe Hırdavat A.Ş.,Temizlik Sıvısı 4,"11,00","2,00",LT,TRY,10.02.2024,
+DS-30007,RFQ70007,01,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Boya Astar Tip 7,"37,89","3,00",KG,USD,16.12.2024,
+DS-30007,RFQ70007,02,Uyd Sefa Elektrik Tic. A.Ş.,Boya Astar Tip 7,"46,34","3,00",KG,USD,17.12.2024,nakliye dahil
+DS-30008,RFQ70008,01,Uyd Deniz Teknik Tic. A.Ş.,"Kablo 3x3,5 mm","20,28","2,00",M,EUR,22.07.2024,opsiyon 15 gün
+DS-30008,RFQ70008,02,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,"Kablo 3x3,5 mm","17,40","2,00",M,EUR,14.07.2024,nakliye dahil
+DS-30008,RFQ70008,01,Uyd Atlas Ambalaj Tic. A.Ş.,"Kablo 3x3,5 mm","14,91","2,00",M,EUR,14.07.2024,
+DS-30009,RFQ70009,01,Uyd Çınar Lojistik Tic. A.Ş.,Filtre Kartuş 4,"3,98","198,00",ADET,TRY,28.01.2024,
+DS-30009,RFQ70009,01,Uyd Ilgaz Hırdavat Ltd. Şti.,Filtre Kartuş 4,"4,82","198,00",ADET,TRY,28.01.2024,
+DS-30009,RFQ70009,01,Uyd Karan Ambalaj Tic. A.Ş.,Filtre Kartuş 4,"5,13","198,00",ADET,TRY,20.01.2024,
+DS-30009,RFQ70009,02,Uyd Ilgaz Makina Ltd. Şti.,Filtre Kartuş 4,"5,29","198,00",ADET,TRY,19.01.2024,
+DS-30010,RFQ70010,02,Uyd Deniz Teknik Tic. A.Ş.,Hidrolik Yağ Sınıf 22,"19,19","156,00",LT,TRY,08.01.2025,
+DS-30010,RFQ70010,02,Uyd Tepe Kimya A.Ş.,Hidrolik Yağ Sınıf 22,"15,14","156,00",LT,TRY,11.01.2025,nakliye dahil
+DS-30010,RFQ70010,01,Uyd Ilgaz Makina Ltd. Şti.,Hidrolik Yağ Sınıf 22,"15,13","156,00",LT,TRY,05.01.2025,nakliye dahil
+DS-30010,RFQ70010,02,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Hidrolik Yağ Sınıf 22,"14,36","156,00",LT,TRY,12.01.2025,
+DS-30011,RFQ70011,02,Uyd Deniz Teknik Tic. A.Ş.,Conta Seti 19,"110,52","220,00",SET,USD,23.04.2024,nakliye dahil
+DS-30011,RFQ70011,02,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Conta Seti 19,"135,29","220,00",SET,USD,16.04.2024,
+DS-30011,RFQ70011,01,Uyd Karan Lojistik A.Ş.,Conta Seti 19,"111,78","220,00",SET,USD,21.04.2024,opsiyon 15 gün
+DS-30011,RFQ70011,02,Uyd Çınar Elektrik Ltd. Şti.,Conta Seti 19,"150,74","220,00",SET,USD,21.04.2024,nakliye dahil
+DS-30012,RFQ70012,01,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,Filtre Kartuş 30,"48,59","285,00",ADET,USD,01.07.2025,opsiyon 15 gün
+DS-30012,RFQ70012,01,Uyd Çınar Elektrik Ltd. Şti.,Filtre Kartuş 30,"47,08","285,00",ADET,USD,25.06.2025,
+DS-30012,RFQ70012,01,Uyd Sefa Elektrik Ltd. Şti.,Filtre Kartuş 30,"62,55","285,00",ADET,USD,30.06.2025,
+DS-30013,RFQ70013,02,Uyd Poyraz Makina A.Ş.,"Kablo 3x2,5 mm","35,01","273,00",M,TRY,21.03.2025,
+DS-30013,RFQ70013,01,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,"Kablo 3x2,5 mm","32,01","273,00",M,TRY,20.03.2025,
+DS-30014,RFQ70014,02,Uyd Karan Kimya San. ve Tic. Ltd. Şti.,Boya Astar Tip 28,"61,59","232,00",KG,TRY,06.06.2024,
+DS-30014,RFQ70014,02,Uyd Ilgaz Makina Ltd. Şti.,Boya Astar Tip 28,"63,72","232,00",KG,TRY,07.06.2024,opsiyon 15 gün
+DS-30014,RFQ70014,01,Uyd Ilgaz Plastik A.Ş.,Boya Astar Tip 28,"49,86","232,00",KG,TRY,12.06.2024,
+DS-30014,RFQ70014,02,Uyd Ormanlı Teknik Ltd. Şti.,Boya Astar Tip 28,"57,39","232,00",KG,TRY,07.06.2024,opsiyon 15 gün
+DS-30015,RFQ70015,01,Uyd Yıldız Yapı A.Ş.,Boya Astar Tip 4,"36,17","175,00",KG,TRY,21.07.2025,nakliye dahil
+DS-30015,RFQ70015,01,Uyd Kaya Lojistik Ltd. Şti.,Boya Astar Tip 4,"40,08","175,00",KG,TRY,22.07.2025,
+DS-30015,RFQ70015,02,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Boya Astar Tip 4,"32,26","175,00",KG,TRY,16.07.2025,opsiyon 15 gün
+DS-30016,RFQ70016,01,Uyd Deniz Teknik Tic. A.Ş.,Karton Koli No 4,"19,77","296,00",ADET,TRY,07.10.2024,opsiyon 15 gün
+DS-30016,RFQ70016,01,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,Karton Koli No 4,"21,95","296,00",ADET,TRY,15.10.2024,opsiyon 15 gün
+DS-30016,RFQ70016,02,Uyd Çınar Elektrik Ltd. Şti.,Karton Koli No 4,"23,49","296,00",ADET,TRY,09.10.2024,
+DS-30016,RFQ70016,02,Uyd Toprak Makina Tic. A.Ş.,Karton Koli No 4,"19,20","296,00",ADET,TRY,14.10.2024,
+DS-30017,RFQ70017,02,Uyd Kaya Lojistik Ltd. Şti.,Karton Koli No 7,"112,31","173,00",ADET,TRY,04.06.2025,
+DS-30017,RFQ70017,02,Uyd Toprak Hırdavat Tic. A.Ş.,Karton Koli No 7,"124,09","173,00",ADET,TRY,02.06.2025,
+DS-30017,RFQ70017,01,Uyd Sefa Kimya A.Ş.,Karton Koli No 7,"99,26","173,00",ADET,TRY,28.05.2025,
+DS-30017,RFQ70017,02,Uyd Sefa Elektrik Ltd. Şti.,Karton Koli No 7,"116,70","173,00",ADET,TRY,03.06.2025,nakliye dahil
+DS-30018,RFQ70018,01,Uyd Ilgaz Makina Ltd. Şti.,Boya Astar Tip 20,"5,20","97,00",KG,EUR,08.11.2024,opsiyon 15 gün
+DS-30018,RFQ70018,02,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Boya Astar Tip 20,"4,48","97,00",KG,EUR,13.11.2024,
+DS-30018,RFQ70018,02,Uyd Karan Ambalaj Tic. A.Ş.,Boya Astar Tip 20,"5,20","97,00",KG,EUR,07.11.2024,opsiyon 15 gün
+DS-30018,RFQ70018,01,Uyd Sefa Elektrik Tic. A.Ş.,Boya Astar Tip 20,"4,03","97,00",KG,EUR,14.11.2024,
+DS-30019,RFQ70019,02,Uyd Bulut Makina A.Ş.,Karton Koli No 24,"5,23","114,00",ADET,TRY,29.07.2025,nakliye dahil
+DS-30019,RFQ70019,01,Uyd Sefa Kimya A.Ş.,Karton Koli No 24,"5,30","114,00",ADET,TRY,06.08.2025,nakliye dahil
+DS-30019,RFQ70019,02,Uyd Kaya Makina Ltd. Şti.,Karton Koli No 24,"4,77","114,00",ADET,TRY,30.07.2025,opsiyon 15 gün
+DS-30019,RFQ70019,01,Uyd Ergin Teknik Ltd. Şti.,Karton Koli No 24,"3,81","114,00",ADET,TRY,02.08.2025,
+DS-30020,RFQ70020,01,Uyd Ilgaz Makina Ltd. Şti.,Temizlik Sıvısı 4,"23,98","215,00",LT,USD,15.02.2025,opsiyon 15 gün
+DS-30020,RFQ70020,01,Uyd Ergin Hırdavat Tic. A.Ş.,Temizlik Sıvısı 4,"20,47","215,00",LT,USD,20.02.2025,nakliye dahil
+DS-30020,RFQ70020,02,Uyd Güneş Makina A.Ş.,Temizlik Sıvısı 4,"23,17","215,00",LT,USD,13.02.2025,
+DS-30020,RFQ70020,01,Uyd Poyraz Hırdavat Tic. A.Ş.,Temizlik Sıvısı 4,"24,42","215,00",LT,USD,18.02.2025,opsiyon 15 gün
+DS-30021,RFQ70021,02,Uyd Ilgaz Makina Ltd. Şti.,Conta Seti 9,"2,67","28,00",SET,EUR,25.04.2024,
+DS-30021,RFQ70021,01,Uyd Çınar Elektrik Ltd. Şti.,Conta Seti 9,"2,59","28,00",SET,EUR,18.04.2024,nakliye dahil
+DS-30021,RFQ70021,01,Uyd Poyraz Makina A.Ş.,Conta Seti 9,"2,27","28,00",SET,EUR,16.04.2024,opsiyon 15 gün
+DS-30022,RFQ70022,02,Uyd Poyraz Hırdavat Tic. A.Ş.,"Kablo 3x22,5 mm","11,48","60,00",M,TRY,19.05.2024,opsiyon 15 gün
+DS-30022,RFQ70022,01,Uyd Poyraz Kimya Ltd. Şti.,"Kablo 3x22,5 mm","11,21","60,00",M,TRY,15.05.2024,opsiyon 15 gün
+DS-30022,RFQ70022,02,Uyd Tepe Teknik San. ve Tic. Ltd. Şti.,"Kablo 3x22,5 mm","8,38","60,00",M,TRY,13.05.2024,
+DS-30022,RFQ70022,01,Uyd Ergin Teknik Ltd. Şti.,"Kablo 3x22,5 mm","10,68","60,00",M,TRY,17.05.2024,
+DS-30023,RFQ70023,02,Uyd Akın Ambalaj A.Ş.,"Kablo 3x23,5 mm","13,54","144,00",M,TRY,18.01.2025,
+DS-30023,RFQ70023,02,Uyd Irmak Metal Tic. A.Ş.,"Kablo 3x23,5 mm","15,22","144,00",M,TRY,22.01.2025,
+DS-30023,RFQ70023,01,Uyd Güneş Makina A.Ş.,"Kablo 3x23,5 mm","17,11","144,00",M,TRY,26.01.2025,nakliye dahil
+DS-30023,RFQ70023,02,Uyd Çınar Metal Tic. A.Ş.,"Kablo 3x23,5 mm","16,92","144,00",M,TRY,18.01.2025,
+DS-30024,RFQ70024,02,Uyd Poyraz Ambalaj Ltd. Şti.,Karton Koli No 4,"69,62","273,00",ADET,TRY,20.09.2024,opsiyon 15 gün
+DS-30024,RFQ70024,01,Uyd Ada Elektrik Ltd. Şti.,Karton Koli No 4,"81,46","273,00",ADET,TRY,27.09.2024,nakliye dahil
+DS-30025,RFQ70025,01,Uyd Deniz Kimya A.Ş.,Boya Astar Tip 4,"48,71","245,00",KG,EUR,11.07.2024,opsiyon 15 gün
+DS-30025,RFQ70025,02,Uyd Atlas Hırdavat Ltd. Şti.,Boya Astar Tip 4,"44,75","245,00",KG,EUR,11.07.2024,
+DS-30025,RFQ70025,02,Uyd Akın Hırdavat San. ve Tic. Ltd. Şti.,Boya Astar Tip 4,"38,18","245,00",KG,EUR,13.07.2024,opsiyon 15 gün
+DS-30026,RFQ70026,02,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Cıvata M5x40,"45,63","91,00",ADET,USD,22.12.2024,
+DS-30026,RFQ70026,02,Uyd Pınar Hırdavat A.Ş.,Cıvata M5x40,"39,87","91,00",ADET,USD,20.12.2024,opsiyon 15 gün
+DS-30026,RFQ70026,02,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,Cıvata M5x40,"47,12","91,00",ADET,USD,14.12.2024,opsiyon 15 gün
+DS-30027,RFQ70027,01,Uyd Yıldız Yapı A.Ş.,Conta Seti 21,"32,94","186,00",SET,USD,17.07.2025,
+DS-30027,RFQ70027,01,Uyd Atlas Hırdavat Ltd. Şti.,Conta Seti 21,"26,81","186,00",SET,USD,19.07.2025,
+DS-30027,RFQ70027,01,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Conta Seti 21,"33,08","186,00",SET,USD,16.07.2025,nakliye dahil
+DS-30028,RFQ70028,01,Uyd Ada Elektrik Ltd. Şti.,Boya Astar Tip 24,"69,44","263,00",KG,USD,03.09.2024,opsiyon 15 gün
+DS-30028,RFQ70028,01,Uyd Ilgaz Makina Ltd. Şti.,Boya Astar Tip 24,"61,36","263,00",KG,USD,04.09.2024,
+DS-30029,RFQ70029,01,Uyd Çınar Yapı Tic. A.Ş.,Temizlik Sıvısı 22,"43,62","165,00",LT,TRY,06.08.2025,nakliye dahil
+DS-30029,RFQ70029,02,Uyd Çınar Lojistik Tic. A.Ş.,Temizlik Sıvısı 22,"35,90","165,00",LT,TRY,05.08.2025,nakliye dahil
+DS-30029,RFQ70029,01,Uyd Poyraz Ambalaj Ltd. Şti.,Temizlik Sıvısı 22,"49,14","165,00",LT,TRY,01.08.2025,
+DS-30030,RFQ70030,01,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,Cıvata M5x40,"36,33","19,00",ADET,USD,20.11.2024,
+DS-30030,RFQ70030,01,Uyd Toprak Makina Tic. A.Ş.,Cıvata M5x40,"40,33","19,00",ADET,USD,22.11.2024,
+DS-30030,RFQ70030,01,Uyd Sefa Kimya San. ve Tic. Ltd. Şti.,Cıvata M5x40,"35,21","19,00",ADET,USD,25.11.2024,nakliye dahil
+DS-30030,RFQ70030,01,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,Cıvata M5x40,"33,24","19,00",ADET,USD,23.11.2024,
+DS-30031,RFQ70031,02,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,Eldiven Nitril No 6,"4,06","57,00",PAKET,TRY,18.11.2024,opsiyon 15 gün
+DS-30031,RFQ70031,01,Uyd Özgür Elektrik San. ve Tic. Ltd. Şti.,Eldiven Nitril No 6,"4,54","57,00",PAKET,TRY,21.11.2024,
+DS-30031,RFQ70031,02,Uyd Tepe Kimya A.Ş.,Eldiven Nitril No 6,"4,40","57,00",PAKET,TRY,24.11.2024,
+DS-30031,RFQ70031,01,Uyd Çınar Lojistik Tic. A.Ş.,Eldiven Nitril No 6,"4,43","57,00",PAKET,TRY,22.11.2024,nakliye dahil
+DS-30032,RFQ70032,02,Uyd Karan Kimya San. ve Tic. Ltd. Şti.,Cıvata M23x40,"34,41","111,00",ADET,USD,17.11.2024,nakliye dahil
+DS-30032,RFQ70032,02,Uyd Irmak Metal Tic. A.Ş.,Cıvata M23x40,"28,63","111,00",ADET,USD,18.11.2024,nakliye dahil
+DS-30033,RFQ70033,01,Uyd Ilgaz Makina Ltd. Şti.,Boya Astar Tip 27,"103,73","243,00",KG,USD,08.02.2024,nakliye dahil
+DS-30033,RFQ70033,01,Uyd Ada Elektrik Ltd. Şti.,Boya Astar Tip 27,"108,58","243,00",KG,USD,14.02.2024,nakliye dahil
+DS-30033,RFQ70033,02,Uyd Kaya Makina Ltd. Şti.,Boya Astar Tip 27,"119,64","243,00",KG,USD,09.02.2024,
+DS-30033,RFQ70033,02,Uyd Pınar Plastik San. ve Tic. Ltd. Şti.,Boya Astar Tip 27,"115,54","243,00",KG,USD,13.02.2024,opsiyon 15 gün
+DS-30034,RFQ70034,02,Uyd Poyraz Ambalaj Ltd. Şti.,"Kablo 3x22,5 mm","94,20","128,00",M,TRY,13.06.2024,
+DS-30034,RFQ70034,02,Uyd Akın Ambalaj A.Ş.,"Kablo 3x22,5 mm","91,77","128,00",M,TRY,11.06.2024,
+DS-30034,RFQ70034,01,Uyd Ilgaz Makina Ltd. Şti.,"Kablo 3x22,5 mm","91,59","128,00",M,TRY,15.06.2024,
+DS-30035,RFQ70035,02,Uyd Toprak Metal A.Ş.,Temizlik Sıvısı 7,"142,90","9,00",LT,TRY,15.07.2025,nakliye dahil
+DS-30035,RFQ70035,02,Uyd Toprak Makina Tic. A.Ş.,Temizlik Sıvısı 7,"139,67","9,00",LT,TRY,11.07.2025,opsiyon 15 gün
+DS-30035,RFQ70035,01,Uyd Kaya Makina Ltd. Şti.,Temizlik Sıvısı 7,"121,09","9,00",LT,TRY,13.07.2025,nakliye dahil
+DS-30036,RFQ70036,02,Uyd Çınar Elektrik Ltd. Şti.,Cıvata M6x40,"81,97","251,00",ADET,TRY,02.08.2025,
+DS-30036,RFQ70036,01,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Cıvata M6x40,"91,31","251,00",ADET,TRY,03.08.2025,nakliye dahil
+DS-30036,RFQ70036,02,Uyd Sefa Elektrik Tic. A.Ş.,Cıvata M6x40,"99,02","251,00",ADET,TRY,09.08.2025,
+DS-30036,RFQ70036,02,Uyd Ilgaz Plastik A.Ş.,Cıvata M6x40,"81,57","251,00",ADET,TRY,09.08.2025,opsiyon 15 gün
+DS-30037,RFQ70037,01,Uyd Poyraz Hırdavat Tic. A.Ş.,Eldiven Nitril No 27,"76,81","196,00",PAKET,USD,30.03.2024,opsiyon 15 gün
+DS-30037,RFQ70037,02,Uyd Poyraz Ambalaj Ltd. Şti.,Eldiven Nitril No 27,"67,80","196,00",PAKET,USD,24.03.2024,
+DS-30037,RFQ70037,01,Uyd Poyraz Makina A.Ş.,Eldiven Nitril No 27,"75,37","196,00",PAKET,USD,28.03.2024,
+DS-30038,RFQ70038,01,Uyd Atlas Hırdavat Ltd. Şti.,Temizlik Sıvısı 10,"105,47","85,00",LT,USD,11.03.2025,
+DS-30038,RFQ70038,01,Uyd Toprak Hırdavat Tic. A.Ş.,Temizlik Sıvısı 10,"116,29","85,00",LT,USD,07.03.2025,
+DS-30038,RFQ70038,02,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Temizlik Sıvısı 10,"122,70","85,00",LT,USD,14.03.2025,opsiyon 15 gün
+DS-30039,RFQ70039,02,Uyd Ilgaz Makina Ltd. Şti.,Cıvata M2x40,"2,97","269,00",ADET,USD,29.03.2025,opsiyon 15 gün
+DS-30039,RFQ70039,02,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Cıvata M2x40,"2,53","269,00",ADET,USD,29.03.2025,nakliye dahil
+DS-30040,RFQ70040,01,Uyd Toprak Makina Tic. A.Ş.,Temizlik Sıvısı 10,"101,70","91,00",LT,EUR,20.03.2024,nakliye dahil
+DS-30040,RFQ70040,02,Uyd Ilgaz Makina Ltd. Şti.,Temizlik Sıvısı 10,"96,88","91,00",LT,EUR,16.03.2024,opsiyon 15 gün
+DS-30040,RFQ70040,02,Uyd Karan Kimya San. ve Tic. Ltd. Şti.,Temizlik Sıvısı 10,"107,37","91,00",LT,EUR,19.03.2024,opsiyon 15 gün
+DS-30040,RFQ70040,01,Uyd Toprak Metal A.Ş.,Temizlik Sıvısı 10,"124,59","91,00",LT,EUR,20.03.2024,
+DS-30041,RFQ70041,01,Uyd Poyraz Kimya Ltd. Şti.,Boya Astar Tip 7,"10,87","287,00",KG,USD,22.02.2025,opsiyon 15 gün
+DS-30041,RFQ70041,02,Uyd Çınar Lojistik Tic. A.Ş.,Boya Astar Tip 7,"11,91","287,00",KG,USD,23.02.2025,
+DS-30042,RFQ70042,01,Uyd Poyraz Kimya Ltd. Şti.,Somun M13,"55,74","189,00",ADET,TRY,05.06.2025,
+DS-30042,RFQ70042,01,Uyd Çınar Metal Tic. A.Ş.,Somun M13,"59,89","189,00",ADET,TRY,03.06.2025,
+DS-30042,RFQ70042,02,Uyd Akın Ambalaj A.Ş.,Somun M13,"60,43","189,00",ADET,TRY,31.05.2025,
+DS-30043,RFQ70043,02,Uyd Poyraz Ambalaj Ltd. Şti.,Boya Astar Tip 4,"27,82","38,00",KG,USD,05.07.2025,
+DS-30043,RFQ70043,01,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Boya Astar Tip 4,"26,34","38,00",KG,USD,02.07.2025,
+DS-30044,RFQ70044,01,Uyd Ada Yapı Ltd. Şti.,Conta Seti 20,"41,94","130,00",SET,EUR,30.07.2025,
+DS-30044,RFQ70044,01,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Conta Seti 20,"46,44","130,00",SET,EUR,03.08.2025,
+DS-30044,RFQ70044,01,Uyd Akın Teknik Tic. A.Ş.,Conta Seti 20,"39,32","130,00",SET,EUR,30.07.2025,nakliye dahil
+DS-30044,RFQ70044,02,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Conta Seti 20,"41,70","130,00",SET,EUR,28.07.2025,
+DS-30045,RFQ70045,02,Uyd Çınar Elektrik Ltd. Şti.,Rulman 6202,"18,93","182,00",ADET,TRY,31.12.2024,
+DS-30045,RFQ70045,01,Uyd Çınar Metal Tic. A.Ş.,Rulman 6202,"22,87","182,00",ADET,TRY,05.01.2025,nakliye dahil
+DS-30046,RFQ70046,02,Uyd Çınar Yapı Tic. A.Ş.,Conta Seti 15,"86,67","134,00",SET,TRY,12.12.2024,
+DS-30046,RFQ70046,02,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Conta Seti 15,"83,46","134,00",SET,TRY,14.12.2024,
+DS-30046,RFQ70046,01,Uyd Kaya Lojistik Ltd. Şti.,Conta Seti 15,"76,87","134,00",SET,TRY,08.12.2024,
+DS-30047,RFQ70047,01,Uyd Poyraz Makina A.Ş.,Rulman 6218,"22,34","133,00",ADET,TRY,19.02.2025,opsiyon 15 gün
+DS-30047,RFQ70047,02,Uyd Poyraz Kimya Ltd. Şti.,Rulman 6218,"18,98","133,00",ADET,TRY,16.02.2025,
+DS-30047,RFQ70047,01,Uyd Yıldız Teknik A.Ş.,Rulman 6218,"24,38","133,00",ADET,TRY,18.02.2025,nakliye dahil
+DS-30047,RFQ70047,01,Uyd Irmak Metal Tic. A.Ş.,Rulman 6218,"24,34","133,00",ADET,TRY,17.02.2025,
+DS-30048,RFQ70048,01,Uyd Karan Yapı A.Ş.,Filtre Kartuş 30,"13,74","187,00",ADET,TRY,30.09.2024,
+DS-30048,RFQ70048,02,Uyd Tepe Teknik San. ve Tic. Ltd. Şti.,Filtre Kartuş 30,"12,89","187,00",ADET,TRY,30.09.2024,
+DS-30048,RFQ70048,02,Uyd Bulut Makina A.Ş.,Filtre Kartuş 30,"12,89","187,00",ADET,TRY,03.10.2024,nakliye dahil
+DS-30049,RFQ70049,01,Uyd Ergin Hırdavat Tic. A.Ş.,Filtre Kartuş 25,"104,99","265,00",ADET,TRY,01.08.2024,opsiyon 15 gün
+DS-30049,RFQ70049,01,Uyd Poyraz Kimya Ltd. Şti.,Filtre Kartuş 25,"80,40","265,00",ADET,TRY,06.08.2024,opsiyon 15 gün
+DS-30049,RFQ70049,02,Uyd Ilgaz Makina Ltd. Şti.,Filtre Kartuş 25,"87,29","265,00",ADET,TRY,30.07.2024,nakliye dahil
+DS-30049,RFQ70049,02,Uyd Ormanlı Teknik Ltd. Şti.,Filtre Kartuş 25,"102,60","265,00",ADET,TRY,06.08.2024,
+DS-30050,RFQ70050,01,Uyd Çınar Elektrik Ltd. Şti.,Cıvata M6x40,"52,02","112,00",ADET,TRY,23.04.2025,
+DS-30050,RFQ70050,01,Uyd Sefa Elektrik Tic. A.Ş.,Cıvata M6x40,"47,31","112,00",ADET,TRY,28.04.2025,
+DS-30050,RFQ70050,02,Uyd Toprak Makina Tic. A.Ş.,Cıvata M6x40,"50,23","112,00",ADET,TRY,27.04.2025,
+DS-30051,RFQ70051,01,Uyd Ilgaz Makina Ltd. Şti.,Cıvata M8x40,"28,22","27,00",ADET,TRY,21.06.2025,nakliye dahil
+DS-30051,RFQ70051,02,Uyd Pınar Hırdavat A.Ş.,Cıvata M8x40,"26,94","27,00",ADET,TRY,17.06.2025,
+DS-30051,RFQ70051,01,Uyd Akın Hırdavat San. ve Tic. Ltd. Şti.,Cıvata M8x40,"34,59","27,00",ADET,TRY,15.06.2025,opsiyon 15 gün
+DS-30052,RFQ70052,01,Uyd Ergin Hırdavat Tic. A.Ş.,Hidrolik Yağ Sınıf 28,"84,92","280,00",LT,USD,05.02.2025,opsiyon 15 gün
+DS-30052,RFQ70052,01,Uyd Deniz Elektrik Tic. A.Ş.,Hidrolik Yağ Sınıf 28,"82,14","280,00",LT,USD,01.02.2025,
+DS-30052,RFQ70052,02,Uyd Pınar Kimya Tic. A.Ş.,Hidrolik Yağ Sınıf 28,"78,82","280,00",LT,USD,07.02.2025,nakliye dahil
+DS-30052,RFQ70052,02,Uyd Karan Kimya San. ve Tic. Ltd. Şti.,Hidrolik Yağ Sınıf 28,"90,48","280,00",LT,USD,09.02.2025,
+DS-30053,RFQ70053,01,Uyd Kaya Lojistik Ltd. Şti.,Karton Koli No 4,"164,83","256,00",ADET,TRY,16.02.2024,opsiyon 15 gün
+DS-30053,RFQ70053,01,Uyd Yıldız Teknik A.Ş.,Karton Koli No 4,"148,60","256,00",ADET,TRY,25.02.2024,
+DS-30054,RFQ70054,01,Uyd Yıldız Yapı A.Ş.,Hidrolik Yağ Sınıf 22,"13,78","92,00",LT,TRY,12.09.2024,nakliye dahil
+DS-30054,RFQ70054,01,Uyd Toprak Makina Tic. A.Ş.,Hidrolik Yağ Sınıf 22,"13,65","92,00",LT,TRY,16.09.2024,opsiyon 15 gün
+DS-30054,RFQ70054,01,Uyd Deniz Kimya A.Ş.,Hidrolik Yağ Sınıf 22,"14,31","92,00",LT,TRY,08.09.2024,nakliye dahil
+DS-30055,RFQ70055,01,Uyd Ilgaz Makina Ltd. Şti.,"Kablo 3x22,5 mm","58,00","153,00",M,EUR,03.11.2024,nakliye dahil
+DS-30055,RFQ70055,02,Uyd Toprak Makina Tic. A.Ş.,"Kablo 3x22,5 mm","51,80","153,00",M,EUR,05.11.2024,nakliye dahil
+DS-30055,RFQ70055,02,Uyd Karan Kimya San. ve Tic. Ltd. Şti.,"Kablo 3x22,5 mm","62,34","153,00",M,EUR,05.11.2024,nakliye dahil
+DS-30055,RFQ70055,02,Uyd Kaya Makina Ltd. Şti.,"Kablo 3x22,5 mm","50,17","153,00",M,EUR,29.10.2024,
+DS-30056,RFQ70056,02,Uyd Pınar Kimya Tic. A.Ş.,Temizlik Sıvısı 4,"42,60","47,00",LT,TRY,19.01.2025,nakliye dahil
+DS-30056,RFQ70056,01,Uyd Sefa Kimya A.Ş.,Temizlik Sıvısı 4,"47,01","47,00",LT,TRY,14.01.2025,opsiyon 15 gün
+DS-30056,RFQ70056,01,Uyd Karan Yapı A.Ş.,Temizlik Sıvısı 4,"34,95","47,00",LT,TRY,14.01.2025,
+DS-30056,RFQ70056,01,Uyd Çınar Yapı Tic. A.Ş.,Temizlik Sıvısı 4,"41,01","47,00",LT,TRY,14.01.2025,
+DS-30057,RFQ70057,01,Uyd Atlas Hırdavat Ltd. Şti.,Eldiven Nitril No 20,"69,21","195,00",PAKET,USD,24.10.2024,opsiyon 15 gün
+DS-30057,RFQ70057,02,Uyd Sefa Elektrik Ltd. Şti.,Eldiven Nitril No 20,"93,71","195,00",PAKET,USD,30.10.2024,
+DS-30058,RFQ70058,02,Uyd Sefa Elektrik Ltd. Şti.,Filtre Kartuş 30,"24,43","266,00",ADET,TRY,09.08.2025,
+DS-30058,RFQ70058,02,Uyd Ergin Hırdavat Tic. A.Ş.,Filtre Kartuş 30,"23,02","266,00",ADET,TRY,05.08.2025,
+DS-30058,RFQ70058,02,Uyd Toprak Hırdavat Tic. A.Ş.,Filtre Kartuş 30,"24,27","266,00",ADET,TRY,09.08.2025,nakliye dahil
+DS-30058,RFQ70058,01,Uyd Deniz Elektrik Tic. A.Ş.,Filtre Kartuş 30,"20,64","266,00",ADET,TRY,07.08.2025,nakliye dahil
+DS-30059,RFQ70059,01,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Filtre Kartuş 30,"14,05","128,00",ADET,USD,02.08.2025,
+DS-30059,RFQ70059,02,Uyd Güneş Makina A.Ş.,Filtre Kartuş 30,"16,83","128,00",ADET,USD,02.08.2025,opsiyon 15 gün
+DS-30060,RFQ70060,01,Uyd Ormanlı Teknik Ltd. Şti.,Karton Koli No 8,"38,86","23,00",ADET,TRY,05.12.2024,nakliye dahil
+DS-30060,RFQ70060,02,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Karton Koli No 8,"39,19","23,00",ADET,TRY,28.11.2024,
+DS-30061,RFQ70061,01,Uyd Akın Hırdavat San. ve Tic. Ltd. Şti.,Somun M12,"9,01","20,00",ADET,TRY,17.05.2025,opsiyon 15 gün
+DS-30061,RFQ70061,02,Uyd Kaya Lojistik Ltd. Şti.,Somun M12,"6,83","20,00",ADET,TRY,22.05.2025,
+DS-30061,RFQ70061,01,Uyd Sefa Elektrik Ltd. Şti.,Somun M12,"8,02","20,00",ADET,TRY,16.05.2025,
+DS-30062,RFQ70062,01,Uyd Pınar Hırdavat A.Ş.,Rulman 6218,"32,38","50,00",ADET,TRY,16.11.2024,opsiyon 15 gün
+DS-30062,RFQ70062,02,Uyd Çınar Elektrik Ltd. Şti.,Rulman 6218,"38,29","50,00",ADET,TRY,18.11.2024,nakliye dahil
+DS-30063,RFQ70063,02,Uyd Pınar Kimya Tic. A.Ş.,Rulman 6227,"19,16","146,00",ADET,TRY,15.05.2025,
+DS-30063,RFQ70063,02,Uyd Poyraz Hırdavat Tic. A.Ş.,Rulman 6227,"19,34","146,00",ADET,TRY,06.05.2025,
+DS-30063,RFQ70063,02,Uyd Toprak Metal A.Ş.,Rulman 6227,"17,50","146,00",ADET,TRY,06.05.2025,opsiyon 15 gün
+DS-30063,RFQ70063,01,Uyd Ilgaz Makina Ltd. Şti.,Rulman 6227,"14,47","146,00",ADET,TRY,10.05.2025,nakliye dahil
+DS-30064,RFQ70064,02,Uyd Yıldız Teknik A.Ş.,Somun M26,"170,24","20,00",ADET,USD,15.06.2024,opsiyon 15 gün
+DS-30064,RFQ70064,01,Uyd Poyraz Makina A.Ş.,Somun M26,"197,60","20,00",ADET,USD,14.06.2024,nakliye dahil
+DS-30064,RFQ70064,02,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Somun M26,"157,71","20,00",ADET,USD,17.06.2024,
+DS-30065,RFQ70065,01,Uyd Akın Ambalaj A.Ş.,"Kablo 3x16,5 mm","27,68","68,00",M,TRY,23.06.2024,nakliye dahil
+DS-30065,RFQ70065,01,Uyd Karan Lojistik A.Ş.,"Kablo 3x16,5 mm","24,79","68,00",M,TRY,24.06.2024,
+DS-30065,RFQ70065,02,Uyd Pınar Plastik San. ve Tic. Ltd. Şti.,"Kablo 3x16,5 mm","21,59","68,00",M,TRY,30.06.2024,
+DS-30066,RFQ70066,02,Uyd Deniz Elektrik Tic. A.Ş.,Rulman 6203,"189,02","292,00",ADET,TRY,07.05.2024,nakliye dahil
+DS-30066,RFQ70066,02,Uyd Pınar Plastik San. ve Tic. Ltd. Şti.,Rulman 6203,"208,16","292,00",ADET,TRY,06.05.2024,nakliye dahil
+DS-30066,RFQ70066,02,Uyd Tepe Kimya A.Ş.,Rulman 6203,"160,83","292,00",ADET,TRY,12.05.2024,
+DS-30067,RFQ70067,01,Uyd Güneş Makina A.Ş.,Kaynak Teli 7 mm,"173,79","59,00",KG,TRY,28.01.2025,
+DS-30067,RFQ70067,02,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,Kaynak Teli 7 mm,"136,67","59,00",KG,TRY,03.02.2025,opsiyon 15 gün
+DS-30067,RFQ70067,02,Uyd Akın Ambalaj A.Ş.,Kaynak Teli 7 mm,"152,15","59,00",KG,TRY,01.02.2025,
+DS-30067,RFQ70067,01,Uyd Karan Ambalaj Tic. A.Ş.,Kaynak Teli 7 mm,"150,05","59,00",KG,TRY,30.01.2025,
+DS-30068,RFQ70068,01,Uyd Pınar Plastik San. ve Tic. Ltd. Şti.,Hidrolik Yağ Sınıf 2,"10,86","125,00",LT,TRY,13.06.2024,nakliye dahil
+DS-30068,RFQ70068,02,Uyd Tepe Hırdavat A.Ş.,Hidrolik Yağ Sınıf 2,"9,31","125,00",LT,TRY,13.06.2024,opsiyon 15 gün
+DS-30069,RFQ70069,02,Uyd Ergin Teknik Ltd. Şti.,Temizlik Sıvısı 10,"10,52","38,00",LT,TRY,15.04.2025,
+DS-30069,RFQ70069,01,Uyd Kaya Makina Ltd. Şti.,Temizlik Sıvısı 10,"14,13","38,00",LT,TRY,16.04.2025,opsiyon 15 gün
+DS-30070,RFQ70070,01,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Conta Seti 19,"16,97","140,00",SET,TRY,27.09.2024,
+DS-30070,RFQ70070,02,Uyd Ilgaz Makina Ltd. Şti.,Conta Seti 19,"15,44","140,00",SET,TRY,27.09.2024,
+DS-30071,RFQ70071,01,Uyd Pınar Plastik San. ve Tic. Ltd. Şti.,Rulman 6209,"12,62","281,00",ADET,TRY,20.07.2025,nakliye dahil
+DS-30071,RFQ70071,01,Uyd Akın Ambalaj A.Ş.,Rulman 6209,"10,29","281,00",ADET,TRY,17.07.2025,
+DS-30072,RFQ70072,01,Uyd Çınar Lojistik Tic. A.Ş.,Temizlik Sıvısı 24,"3,08","42,00",LT,EUR,20.03.2024,opsiyon 15 gün
+DS-30072,RFQ70072,01,Uyd Sefa Kimya A.Ş.,Temizlik Sıvısı 24,"3,46","42,00",LT,EUR,17.03.2024,nakliye dahil
+DS-30072,RFQ70072,01,Uyd Atlas Ambalaj Tic. A.Ş.,Temizlik Sıvısı 24,"2,66","42,00",LT,EUR,16.03.2024,nakliye dahil
+DS-30073,RFQ70073,02,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Kaynak Teli 14 mm,"14,64","111,00",KG,TRY,16.03.2025,nakliye dahil
+DS-30073,RFQ70073,01,Uyd Karan Yapı A.Ş.,Kaynak Teli 14 mm,"12,30","111,00",KG,TRY,08.03.2025,opsiyon 15 gün
+DS-30073,RFQ70073,01,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Kaynak Teli 14 mm,"14,09","111,00",KG,TRY,09.03.2025,nakliye dahil
+DS-30073,RFQ70073,01,Uyd Ada Yapı Ltd. Şti.,Kaynak Teli 14 mm,"12,49","111,00",KG,TRY,13.03.2025,
+DS-30074,RFQ70074,01,Uyd Tepe Teknik San. ve Tic. Ltd. Şti.,Somun M10,"27,84","121,00",ADET,USD,24.11.2024,
+DS-30074,RFQ70074,01,Uyd Deniz Elektrik Tic. A.Ş.,Somun M10,"36,28","121,00",ADET,USD,24.11.2024,opsiyon 15 gün
+DS-30075,RFQ70075,01,Uyd Ilgaz Makina Ltd. Şti.,"Kablo 3x2,5 mm","13,71","229,00",M,TRY,26.03.2025,
+DS-30075,RFQ70075,02,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,"Kablo 3x2,5 mm","10,16","229,00",M,TRY,02.04.2025,opsiyon 15 gün
+DS-30076,RFQ70076,02,Uyd Pınar Hırdavat A.Ş.,Eldiven Nitril No 29,"6,88","268,00",PAKET,TRY,14.07.2024,nakliye dahil
+DS-30076,RFQ70076,02,Uyd Sefa Elektrik Ltd. Şti.,Eldiven Nitril No 29,"7,03","268,00",PAKET,TRY,10.07.2024,nakliye dahil
+DS-30076,RFQ70076,01,Uyd Ilgaz Teknik Tic. A.Ş.,Eldiven Nitril No 29,"6,08","268,00",PAKET,TRY,19.07.2024,nakliye dahil
+DS-30077,RFQ70077,01,Uyd Ergin Teknik Ltd. Şti.,Cıvata M5x40,"23,16","139,00",ADET,USD,18.06.2025,nakliye dahil
+DS-30077,RFQ70077,02,Uyd Toprak Metal A.Ş.,Cıvata M5x40,"24,73","139,00",ADET,USD,21.06.2025,nakliye dahil
+DS-30077,RFQ70077,01,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Cıvata M5x40,"22,72","139,00",ADET,USD,17.06.2025,
+DS-30077,RFQ70077,01,Uyd Poyraz Ambalaj Ltd. Şti.,Cıvata M5x40,"24,00","139,00",ADET,USD,17.06.2025,nakliye dahil
+DS-30078,RFQ70078,02,Uyd Ilgaz Plastik A.Ş.,Cıvata M8x40,"128,82","184,00",ADET,TRY,16.08.2024,opsiyon 15 gün
+DS-30078,RFQ70078,01,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Cıvata M8x40,"94,51","184,00",ADET,TRY,15.08.2024,
+DS-30078,RFQ70078,01,Uyd Tepe Teknik San. ve Tic. Ltd. Şti.,Cıvata M8x40,"118,42","184,00",ADET,TRY,16.08.2024,nakliye dahil
+DS-30079,RFQ70079,01,Uyd Tepe Hırdavat A.Ş.,Karton Koli No 4,"64,21","271,00",ADET,TRY,14.08.2025,nakliye dahil
+DS-30079,RFQ70079,02,Uyd Sefa Elektrik Tic. A.Ş.,Karton Koli No 4,"75,55","271,00",ADET,TRY,18.08.2025,nakliye dahil
+DS-30079,RFQ70079,02,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Karton Koli No 4,"60,13","271,00",ADET,TRY,11.08.2025,
+DS-30080,RFQ70080,01,Uyd Güneş Makina A.Ş.,Cıvata M15x40,"50,09","232,00",ADET,TRY,03.05.2024,opsiyon 15 gün
+DS-30080,RFQ70080,01,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,Cıvata M15x40,"60,61","232,00",ADET,TRY,05.05.2024,nakliye dahil
+DS-30080,RFQ70080,01,Uyd Ergin Teknik Ltd. Şti.,Cıvata M15x40,"50,38","232,00",ADET,TRY,04.05.2024,
+DS-30080,RFQ70080,02,Uyd Toprak Makina Tic. A.Ş.,Cıvata M15x40,"51,32","232,00",ADET,TRY,06.05.2024,
+DS-30081,RFQ70081,02,Uyd Kaya Makina Ltd. Şti.,Conta Seti 28,"531,20","137,00",SET,TRY,20.09.2024,opsiyon 15 gün
+DS-30081,RFQ70081,01,Uyd Atlas Ambalaj Tic. A.Ş.,Conta Seti 28,"465,68","137,00",SET,TRY,25.09.2024,
+DS-30081,RFQ70081,02,Uyd Poyraz Makina A.Ş.,Conta Seti 28,"540,07","137,00",SET,TRY,23.09.2024,opsiyon 15 gün
+DS-30081,RFQ70081,01,Uyd Sefa Elektrik Ltd. Şti.,Conta Seti 28,"474,08","137,00",SET,TRY,20.09.2024,nakliye dahil
+DS-30082,RFQ70082,02,Uyd Tepe Kimya A.Ş.,"Kablo 3x16,5 mm","57,85","208,00",M,TRY,15.07.2025,
+DS-30082,RFQ70082,01,Uyd Tepe Teknik San. ve Tic. Ltd. Şti.,"Kablo 3x16,5 mm","49,08","208,00",M,TRY,10.07.2025,
+DS-30083,RFQ70083,01,Uyd Ilgaz Hırdavat Ltd. Şti.,"Kablo 3x14,5 mm","33,42","82,00",M,TRY,12.05.2025,opsiyon 15 gün
+DS-30083,RFQ70083,02,Uyd Ergin Teknik Ltd. Şti.,"Kablo 3x14,5 mm","35,13","82,00",M,TRY,16.05.2025,
+DS-30084,RFQ70084,02,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Boya Astar Tip 13,"45,30","18,00",KG,TRY,24.03.2024,
+DS-30084,RFQ70084,01,Uyd Ilgaz Makina Ltd. Şti.,Boya Astar Tip 13,"48,62","18,00",KG,TRY,25.03.2024,
+DS-30084,RFQ70084,01,Uyd Güneş Makina A.Ş.,Boya Astar Tip 13,"61,63","18,00",KG,TRY,25.03.2024,nakliye dahil
+DS-30085,RFQ70085,02,Uyd Kaya Lojistik Ltd. Şti.,Temizlik Sıvısı 30,"33,15","57,00",LT,TRY,22.06.2025,
+DS-30085,RFQ70085,01,Uyd Sefa Kimya A.Ş.,Temizlik Sıvısı 30,"31,99","57,00",LT,TRY,22.06.2025,opsiyon 15 gün
+DS-30085,RFQ70085,02,Uyd Sefa Elektrik Ltd. Şti.,Temizlik Sıvısı 30,"31,37","57,00",LT,TRY,18.06.2025,opsiyon 15 gün
+DS-30085,RFQ70085,01,Uyd Karan Yapı A.Ş.,Temizlik Sıvısı 30,"33,17","57,00",LT,TRY,21.06.2025,opsiyon 15 gün
+DS-30086,RFQ70086,01,Uyd Sefa Kimya A.Ş.,Boya Astar Tip 13,"26,95","226,00",KG,TRY,04.02.2024,nakliye dahil
+DS-30086,RFQ70086,02,Uyd Deniz Kimya A.Ş.,Boya Astar Tip 13,"22,15","226,00",KG,TRY,09.02.2024,
+DS-30087,RFQ70087,02,Uyd Tepe Hırdavat A.Ş.,Hidrolik Yağ Sınıf 5,"104,46","222,00",LT,TRY,24.04.2024,nakliye dahil
+DS-30087,RFQ70087,02,Uyd Tepe Kimya A.Ş.,Hidrolik Yağ Sınıf 5,"85,81","222,00",LT,TRY,28.04.2024,nakliye dahil
+DS-30088,RFQ70088,01,Uyd Deniz Kimya A.Ş.,"Kablo 3x5,5 mm","45,09","71,00",M,TRY,15.05.2024,nakliye dahil
+DS-30088,RFQ70088,02,Uyd Sefa Kimya San. ve Tic. Ltd. Şti.,"Kablo 3x5,5 mm","40,25","71,00",M,TRY,17.05.2024,opsiyon 15 gün
+DS-30089,RFQ70089,01,Uyd Akın Ambalaj A.Ş.,Rulman 6216,"74,20","298,00",ADET,USD,10.09.2024,
+DS-30089,RFQ70089,02,Uyd Ergin Teknik Ltd. Şti.,Rulman 6216,"69,98","298,00",ADET,USD,12.09.2024,nakliye dahil
+DS-30089,RFQ70089,01,Uyd Toprak Makina Tic. A.Ş.,Rulman 6216,"73,68","298,00",ADET,USD,10.09.2024,nakliye dahil
+DS-30090,RFQ70090,02,Uyd Kaya Makina Ltd. Şti.,Cıvata M30x40,"140,66","272,00",ADET,TRY,16.10.2024,nakliye dahil
+DS-30090,RFQ70090,02,Uyd Çınar Yapı Tic. A.Ş.,Cıvata M30x40,"103,78","272,00",ADET,TRY,14.10.2024,opsiyon 15 gün
+DS-30090,RFQ70090,01,Uyd Kaya Lojistik Ltd. Şti.,Cıvata M30x40,"120,63","272,00",ADET,TRY,08.10.2024,
+DS-30090,RFQ70090,01,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Cıvata M30x40,"135,48","272,00",ADET,TRY,10.10.2024,nakliye dahil
+DS-30091,RFQ70091,02,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Temizlik Sıvısı 23,"64,86","225,00",LT,TRY,23.08.2025,opsiyon 15 gün
+DS-30091,RFQ70091,01,Uyd Karan Yapı A.Ş.,Temizlik Sıvısı 23,"62,10","225,00",LT,TRY,25.08.2025,nakliye dahil
+DS-30091,RFQ70091,01,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,Temizlik Sıvısı 23,"57,74","225,00",LT,TRY,23.08.2025,
+DS-30092,RFQ70092,02,Uyd Karan Lojistik A.Ş.,Karton Koli No 9,"43,70","291,00",ADET,TRY,17.11.2024,opsiyon 15 gün
+DS-30092,RFQ70092,02,Uyd Pınar Kimya Tic. A.Ş.,Karton Koli No 9,"39,57","291,00",ADET,TRY,15.11.2024,
+DS-30093,RFQ70093,02,Uyd Güneş Makina A.Ş.,Temizlik Sıvısı 7,"10,83","40,00",LT,TRY,06.11.2024,
+DS-30093,RFQ70093,02,Uyd Yıldız Yapı A.Ş.,Temizlik Sıvısı 7,"9,07","40,00",LT,TRY,13.11.2024,nakliye dahil
+DS-30093,RFQ70093,01,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Temizlik Sıvısı 7,"10,27","40,00",LT,TRY,11.11.2024,nakliye dahil
+DS-30093,RFQ70093,02,Uyd Sefa Elektrik Ltd. Şti.,Temizlik Sıvısı 7,"10,24","40,00",LT,TRY,12.11.2024,
+DS-30094,RFQ70094,01,Uyd Sefa Elektrik Ltd. Şti.,Eldiven Nitril No 17,"76,63","110,00",PAKET,USD,21.01.2024,
+DS-30094,RFQ70094,02,Uyd Özgür Elektrik San. ve Tic. Ltd. Şti.,Eldiven Nitril No 17,"88,88","110,00",PAKET,USD,17.01.2024,nakliye dahil
+DS-30094,RFQ70094,02,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Eldiven Nitril No 17,"82,63","110,00",PAKET,USD,19.01.2024,
+DS-30095,RFQ70095,01,Uyd Atlas Ambalaj Tic. A.Ş.,Cıvata M8x40,"60,12","28,00",ADET,TRY,01.04.2024,
+DS-30095,RFQ70095,01,Uyd Sefa Elektrik Ltd. Şti.,Cıvata M8x40,"54,99","28,00",ADET,TRY,31.03.2024,
+DS-30095,RFQ70095,01,Uyd Karan Kimya San. ve Tic. Ltd. Şti.,Cıvata M8x40,"46,37","28,00",ADET,TRY,02.04.2024,
+DS-30095,RFQ70095,01,Uyd Poyraz Kimya Ltd. Şti.,Cıvata M8x40,"48,38","28,00",ADET,TRY,02.04.2024,
+DS-30096,RFQ70096,01,Uyd Ergin Teknik Ltd. Şti.,Kaynak Teli 14 mm,"79,28","283,00",KG,TRY,15.09.2024,
+DS-30096,RFQ70096,02,Uyd Çınar Yapı Tic. A.Ş.,Kaynak Teli 14 mm,"71,32","283,00",KG,TRY,20.09.2024,opsiyon 15 gün
+DS-30096,RFQ70096,01,Uyd Poyraz Ambalaj Ltd. Şti.,Kaynak Teli 14 mm,"74,74","283,00",KG,TRY,19.09.2024,nakliye dahil
+DS-30097,RFQ70097,01,Uyd Ergin Hırdavat Tic. A.Ş.,Temizlik Sıvısı 4,"9,25","269,00",LT,TRY,07.12.2024,nakliye dahil
+DS-30097,RFQ70097,02,Uyd Irmak Metal Tic. A.Ş.,Temizlik Sıvısı 4,"9,82","269,00",LT,TRY,03.12.2024,
+DS-30098,RFQ70098,01,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,Rulman 6218,"103,47","259,00",ADET,TRY,08.10.2024,opsiyon 15 gün
+DS-30098,RFQ70098,02,Uyd Poyraz Kimya Ltd. Şti.,Rulman 6218,"110,44","259,00",ADET,TRY,10.10.2024,
+DS-30098,RFQ70098,02,Uyd Karan Yapı A.Ş.,Rulman 6218,"104,69","259,00",ADET,TRY,05.10.2024,
+DS-30099,RFQ70099,02,Uyd Irmak Metal Tic. A.Ş.,Karton Koli No 7,"5,67","287,00",ADET,TRY,08.06.2024,
+DS-30099,RFQ70099,01,Uyd Ada Yapı Ltd. Şti.,Karton Koli No 7,"5,25","287,00",ADET,TRY,15.06.2024,
+DS-30099,RFQ70099,01,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Karton Koli No 7,"6,09","287,00",ADET,TRY,10.06.2024,nakliye dahil
+DS-30099,RFQ70099,02,Uyd Ada Elektrik Ltd. Şti.,Karton Koli No 7,"5,48","287,00",ADET,TRY,09.06.2024,nakliye dahil
+DS-30100,RFQ70100,02,Uyd Tepe Kimya A.Ş.,Conta Seti 20,"55,98","178,00",SET,TRY,29.06.2024,opsiyon 15 gün
+DS-30100,RFQ70100,02,Uyd Poyraz Hırdavat Tic. A.Ş.,Conta Seti 20,"65,76","178,00",SET,TRY,08.07.2024,
+DS-30100,RFQ70100,02,Uyd Yıldız Teknik A.Ş.,Conta Seti 20,"67,93","178,00",SET,TRY,29.06.2024,opsiyon 15 gün
+DS-30101,RFQ70101,02,Uyd Ada Yapı Ltd. Şti.,Filtre Kartuş 30,"14,31","42,00",ADET,TRY,29.05.2025,opsiyon 15 gün
+DS-30101,RFQ70101,02,Uyd Akın Ambalaj A.Ş.,Filtre Kartuş 30,"18,31","42,00",ADET,TRY,05.06.2025,nakliye dahil
+DS-30102,RFQ70102,02,Uyd Kaya Makina Ltd. Şti.,"Kablo 3x2,5 mm","14,71","196,00",M,TRY,27.10.2024,nakliye dahil
+DS-30102,RFQ70102,01,Uyd Kaya Ambalaj Ltd. Şti.,"Kablo 3x2,5 mm","17,70","196,00",M,TRY,30.10.2024,nakliye dahil
+DS-30102,RFQ70102,02,Uyd Deniz Elektrik Tic. A.Ş.,"Kablo 3x2,5 mm","19,43","196,00",M,TRY,24.10.2024,nakliye dahil
+DS-30102,RFQ70102,02,Uyd Atlas Hırdavat Ltd. Şti.,"Kablo 3x2,5 mm","16,54","196,00",M,TRY,30.10.2024,
+DS-30103,RFQ70103,02,Uyd Poyraz Hırdavat Tic. A.Ş.,Somun M25,"214,90","160,00",ADET,TRY,23.04.2025,
+DS-30103,RFQ70103,02,Uyd Ilgaz Makina Ltd. Şti.,Somun M25,"239,63","160,00",ADET,TRY,01.05.2025,
+DS-30103,RFQ70103,02,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Somun M25,"230,60","160,00",ADET,TRY,22.04.2025,nakliye dahil
+DS-30103,RFQ70103,01,Uyd Karan Lojistik A.Ş.,Somun M25,"247,54","160,00",ADET,TRY,28.04.2025,nakliye dahil
+DS-30104,RFQ70104,02,Uyd Tepe Teknik San. ve Tic. Ltd. Şti.,Cıvata M5x40,"7,66","21,00",ADET,TRY,23.11.2024,
+DS-30104,RFQ70104,02,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,Cıvata M5x40,"9,70","21,00",ADET,TRY,18.11.2024,
+DS-30104,RFQ70104,02,Uyd Çınar Yapı Tic. A.Ş.,Cıvata M5x40,"7,15","21,00",ADET,TRY,16.11.2024,
+DS-30104,RFQ70104,01,Uyd Poyraz Kimya Ltd. Şti.,Cıvata M5x40,"7,69","21,00",ADET,TRY,21.11.2024,
+DS-30105,RFQ70105,02,Uyd Deniz Elektrik Tic. A.Ş.,Temizlik Sıvısı 23,"6,37","199,00",LT,USD,14.07.2024,
+DS-30105,RFQ70105,02,Uyd Ergin Teknik Ltd. Şti.,Temizlik Sıvısı 23,"6,42","199,00",LT,USD,14.07.2024,
+DS-30106,RFQ70106,02,Uyd Ilgaz Makina Ltd. Şti.,Boya Astar Tip 24,"38,15","193,00",KG,USD,10.07.2025,
+DS-30106,RFQ70106,01,Uyd Ergin Teknik Ltd. Şti.,Boya Astar Tip 24,"45,79","193,00",KG,USD,06.07.2025,
+DS-30107,RFQ70107,02,Uyd Pınar Kimya Tic. A.Ş.,Filtre Kartuş 30,"118,80","27,00",ADET,EUR,15.05.2025,
+DS-30107,RFQ70107,01,Uyd Ilgaz Makina Ltd. Şti.,Filtre Kartuş 30,"124,78","27,00",ADET,EUR,11.05.2025,opsiyon 15 gün
+DS-30108,RFQ70108,02,Uyd Toprak Metal A.Ş.,Somun M26,"6,33","133,00",ADET,TRY,08.01.2024,nakliye dahil
+DS-30108,RFQ70108,01,Uyd Poyraz Makina A.Ş.,Somun M26,"6,69","133,00",ADET,TRY,03.01.2024,nakliye dahil
+DS-30108,RFQ70108,01,Uyd Atlas Ambalaj Tic. A.Ş.,Somun M26,"7,21","133,00",ADET,TRY,04.01.2024,opsiyon 15 gün
+DS-30109,RFQ70109,02,Uyd Sefa Kimya A.Ş.,Karton Koli No 4,"55,29","178,00",ADET,USD,16.10.2024,opsiyon 15 gün
+DS-30109,RFQ70109,01,Uyd Çınar Lojistik Tic. A.Ş.,Karton Koli No 4,"59,43","178,00",ADET,USD,10.10.2024,nakliye dahil
+DS-30109,RFQ70109,01,Uyd Kaya Lojistik Ltd. Şti.,Karton Koli No 4,"65,17","178,00",ADET,USD,12.10.2024,nakliye dahil
+DS-30110,RFQ70110,02,Uyd Özgür Elektrik San. ve Tic. Ltd. Şti.,Eldiven Nitril No 2,"10,37","132,00",PAKET,USD,27.01.2025,
+DS-30110,RFQ70110,02,Uyd Deniz Elektrik Tic. A.Ş.,Eldiven Nitril No 2,"10,78","132,00",PAKET,USD,26.01.2025,
+DS-30110,RFQ70110,01,Uyd Karan Ambalaj Tic. A.Ş.,Eldiven Nitril No 2,"9,73","132,00",PAKET,USD,29.01.2025,
+DS-30111,RFQ70111,02,Uyd Atlas Hırdavat Ltd. Şti.,Cıvata M8x40,"42,53","85,00",ADET,TRY,30.08.2025,nakliye dahil
+DS-30111,RFQ70111,01,Uyd Poyraz Makina A.Ş.,Cıvata M8x40,"39,61","85,00",ADET,TRY,26.08.2025,
+DS-30111,RFQ70111,02,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Cıvata M8x40,"38,68","85,00",ADET,TRY,24.08.2025,
+DS-30112,RFQ70112,02,Uyd Deniz Teknik Tic. A.Ş.,Temizlik Sıvısı 30,"96,28","272,00",LT,USD,25.10.2024,
+DS-30112,RFQ70112,01,Uyd Sefa Elektrik Tic. A.Ş.,Temizlik Sıvısı 30,"97,23","272,00",LT,USD,20.10.2024,opsiyon 15 gün
+DS-30112,RFQ70112,02,Uyd Pınar Hırdavat A.Ş.,Temizlik Sıvısı 30,"93,50","272,00",LT,USD,20.10.2024,nakliye dahil
+DS-30112,RFQ70112,01,Uyd Poyraz Makina A.Ş.,Temizlik Sıvısı 30,"121,03","272,00",LT,USD,21.10.2024,opsiyon 15 gün
+DS-30113,RFQ70113,01,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Boya Astar Tip 7,"83,01","56,00",KG,TRY,12.01.2024,
+DS-30113,RFQ70113,02,Uyd Ilgaz Teknik Tic. A.Ş.,Boya Astar Tip 7,"68,54","56,00",KG,TRY,12.01.2024,opsiyon 15 gün
+DS-30114,RFQ70114,01,Uyd Sefa Elektrik Ltd. Şti.,Rulman 6216,"64,96","18,00",ADET,USD,17.04.2025,nakliye dahil
+DS-30114,RFQ70114,01,Uyd Yıldız Yapı A.Ş.,Rulman 6216,"51,60","18,00",ADET,USD,18.04.2025,
+DS-30115,RFQ70115,01,Uyd Deniz Teknik Tic. A.Ş.,Temizlik Sıvısı 16,"30,36","259,00",LT,USD,19.04.2025,
+DS-30115,RFQ70115,01,Uyd Sefa Kimya A.Ş.,Temizlik Sıvısı 16,"28,20","259,00",LT,USD,21.04.2025,nakliye dahil
+DS-30116,RFQ70116,02,Uyd Pınar Hırdavat A.Ş.,Kaynak Teli 11 mm,"26,91","122,00",KG,TRY,04.11.2024,
+DS-30116,RFQ70116,01,Uyd Akın Ambalaj A.Ş.,Kaynak Teli 11 mm,"23,87","122,00",KG,TRY,08.11.2024,
+DS-30116,RFQ70116,02,Uyd Kaya Makina Ltd. Şti.,Kaynak Teli 11 mm,"25,37","122,00",KG,TRY,11.11.2024,
+DS-30116,RFQ70116,01,Uyd Ilgaz Makina Tic. A.Ş.,Kaynak Teli 11 mm,"23,86","122,00",KG,TRY,07.11.2024,nakliye dahil
+DS-30117,RFQ70117,01,Uyd Pınar Plastik San. ve Tic. Ltd. Şti.,Rulman 6213,"78,37","279,00",ADET,USD,16.04.2024,
+DS-30117,RFQ70117,02,Uyd Akın Hırdavat San. ve Tic. Ltd. Şti.,Rulman 6213,"67,86","279,00",ADET,USD,20.04.2024,
+DS-30117,RFQ70117,02,Uyd Sefa Kimya San. ve Tic. Ltd. Şti.,Rulman 6213,"66,50","279,00",ADET,USD,17.04.2024,
+DS-30118,RFQ70118,02,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Hidrolik Yağ Sınıf 22,"37,72","46,00",LT,TRY,28.03.2025,nakliye dahil
+DS-30118,RFQ70118,02,Uyd Ergin Teknik Ltd. Şti.,Hidrolik Yağ Sınıf 22,"42,39","46,00",LT,TRY,24.03.2025,opsiyon 15 gün
+DS-30118,RFQ70118,01,Uyd Tepe Teknik San. ve Tic. Ltd. Şti.,Hidrolik Yağ Sınıf 22,"40,68","46,00",LT,TRY,21.03.2025,
+DS-30118,RFQ70118,01,Uyd Ilgaz Plastik A.Ş.,Hidrolik Yağ Sınıf 22,"44,55","46,00",LT,TRY,22.03.2025,opsiyon 15 gün
+DS-30119,RFQ70119,02,Uyd Karan Kimya San. ve Tic. Ltd. Şti.,"Kablo 3x23,5 mm","68,59","196,00",M,USD,14.05.2024,nakliye dahil
+DS-30119,RFQ70119,02,Uyd Poyraz Ambalaj Ltd. Şti.,"Kablo 3x23,5 mm","53,90","196,00",M,USD,11.05.2024,nakliye dahil
+DS-30119,RFQ70119,02,Uyd Poyraz Makina A.Ş.,"Kablo 3x23,5 mm","53,38","196,00",M,USD,13.05.2024,
+DS-30120,RFQ70120,02,Uyd Bulut Makina A.Ş.,Eldiven Nitril No 6,"102,56","212,00",PAKET,TRY,13.10.2024,
+DS-30120,RFQ70120,02,Uyd Ilgaz Teknik Tic. A.Ş.,Eldiven Nitril No 6,"85,66","212,00",PAKET,TRY,15.10.2024,
+DS-30121,RFQ70121,01,Uyd Kaya Lojistik Ltd. Şti.,Somun M17,"7,57","289,00",ADET,TRY,12.11.2024,opsiyon 15 gün
+DS-30121,RFQ70121,01,Uyd Ilgaz Teknik Tic. A.Ş.,Somun M17,"6,70","289,00",ADET,TRY,08.11.2024,
+DS-30122,RFQ70122,02,Uyd Tepe Hırdavat A.Ş.,Kaynak Teli 7 mm,"7,19","44,00",KG,TRY,23.03.2024,
+DS-30122,RFQ70122,02,Uyd Deniz Elektrik Tic. A.Ş.,Kaynak Teli 7 mm,"7,25","44,00",KG,TRY,16.03.2024,
+DS-30122,RFQ70122,02,Uyd Ilgaz Teknik Tic. A.Ş.,Kaynak Teli 7 mm,"5,83","44,00",KG,TRY,18.03.2024,nakliye dahil
+DS-30122,RFQ70122,01,Uyd Kaya Ambalaj Ltd. Şti.,Kaynak Teli 7 mm,"7,44","44,00",KG,TRY,23.03.2024,nakliye dahil
+DS-30123,RFQ70123,01,Uyd Çınar Yapı Tic. A.Ş.,Temizlik Sıvısı 7,"26,18","277,00",LT,USD,16.12.2024,nakliye dahil
+DS-30123,RFQ70123,02,Uyd Çınar Lojistik Tic. A.Ş.,Temizlik Sıvısı 7,"28,56","277,00",LT,USD,17.12.2024,opsiyon 15 gün
+DS-30123,RFQ70123,01,Uyd Toprak Metal A.Ş.,Temizlik Sıvısı 7,"30,48","277,00",LT,USD,16.12.2024,
+DS-30123,RFQ70123,02,Uyd Kaya Ambalaj Ltd. Şti.,Temizlik Sıvısı 7,"27,94","277,00",LT,USD,20.12.2024,opsiyon 15 gün
+DS-30124,RFQ70124,01,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Rulman 6216,"130,09","143,00",ADET,TRY,19.12.2024,
+DS-30124,RFQ70124,02,Uyd Karan Kimya San. ve Tic. Ltd. Şti.,Rulman 6216,"116,28","143,00",ADET,TRY,19.12.2024,opsiyon 15 gün
+DS-30124,RFQ70124,01,Uyd Kaya Makina Ltd. Şti.,Rulman 6216,"120,51","143,00",ADET,TRY,17.12.2024,nakliye dahil
+DS-30125,RFQ70125,02,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Karton Koli No 22,"196,74","283,00",ADET,TRY,09.08.2024,
+DS-30125,RFQ70125,01,Uyd Sefa Elektrik Tic. A.Ş.,Karton Koli No 22,"242,15","283,00",ADET,TRY,13.08.2024,
+DS-30125,RFQ70125,02,Uyd Ormanlı Teknik Ltd. Şti.,Karton Koli No 22,"261,30","283,00",ADET,TRY,17.08.2024,
+DS-30125,RFQ70125,01,Uyd Ilgaz Makina Tic. A.Ş.,Karton Koli No 22,"207,08","283,00",ADET,TRY,12.08.2024,
+DS-30126,RFQ70126,01,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,Rulman 6206,"16,05","25,00",ADET,TRY,01.11.2024,nakliye dahil
+DS-30126,RFQ70126,01,Uyd Atlas Ambalaj Tic. A.Ş.,Rulman 6206,"20,61","25,00",ADET,TRY,03.11.2024,nakliye dahil
+DS-30126,RFQ70126,02,Uyd Çınar Metal Tic. A.Ş.,Rulman 6206,"20,41","25,00",ADET,TRY,29.10.2024,
+DS-30127,RFQ70127,01,Uyd Ergin Teknik Ltd. Şti.,Cıvata M5x40,"58,12","104,00",ADET,TRY,15.06.2024,
+DS-30127,RFQ70127,02,Uyd Çınar Yapı Tic. A.Ş.,Cıvata M5x40,"77,18","104,00",ADET,TRY,22.06.2024,nakliye dahil
+DS-30127,RFQ70127,02,Uyd Ada Yapı Ltd. Şti.,Cıvata M5x40,"64,30","104,00",ADET,TRY,15.06.2024,nakliye dahil
+DS-30128,RFQ70128,02,Uyd Poyraz Ambalaj Ltd. Şti.,Karton Koli No 3,"11,24","189,00",ADET,TRY,28.05.2024,
+DS-30128,RFQ70128,02,Uyd Irmak Metal Tic. A.Ş.,Karton Koli No 3,"11,16","189,00",ADET,TRY,27.05.2024,opsiyon 15 gün
+DS-30128,RFQ70128,02,Uyd Poyraz Makina A.Ş.,Karton Koli No 3,"12,76","189,00",ADET,TRY,22.05.2024,
+DS-30128,RFQ70128,02,Uyd Ada Yapı Ltd. Şti.,Karton Koli No 3,"12,33","189,00",ADET,TRY,21.05.2024,nakliye dahil
+DS-30129,RFQ70129,02,Uyd Poyraz Hırdavat Tic. A.Ş.,Conta Seti 2,"12,34","234,00",SET,TRY,11.12.2024,opsiyon 15 gün
+DS-30129,RFQ70129,01,Uyd Kaya Ambalaj Ltd. Şti.,Conta Seti 2,"11,53","234,00",SET,TRY,13.12.2024,nakliye dahil
+DS-30129,RFQ70129,01,Uyd Çınar Metal Tic. A.Ş.,Conta Seti 2,"11,35","234,00",SET,TRY,11.12.2024,
+DS-30130,RFQ70130,02,Uyd Poyraz Ambalaj Ltd. Şti.,"Kablo 3x16,5 mm","54,42","54,00",M,TRY,23.12.2024,nakliye dahil
+DS-30130,RFQ70130,01,Uyd Pınar Plastik San. ve Tic. Ltd. Şti.,"Kablo 3x16,5 mm","54,89","54,00",M,TRY,24.12.2024,
+DS-30131,RFQ70131,02,Uyd Akın Teknik Tic. A.Ş.,Eldiven Nitril No 11,"6,00","21,00",PAKET,TRY,10.10.2024,nakliye dahil
+DS-30131,RFQ70131,02,Uyd Karan Kimya San. ve Tic. Ltd. Şti.,Eldiven Nitril No 11,"7,49","21,00",PAKET,TRY,18.10.2024,
+DS-30131,RFQ70131,02,Uyd Özgür Elektrik San. ve Tic. Ltd. Şti.,Eldiven Nitril No 11,"6,72","21,00",PAKET,TRY,15.10.2024,
+DS-30132,RFQ70132,01,Uyd Sefa Elektrik Ltd. Şti.,Cıvata M2x40,"37,03","211,00",ADET,EUR,30.08.2024,nakliye dahil
+DS-30132,RFQ70132,02,Uyd Poyraz Hırdavat Tic. A.Ş.,Cıvata M2x40,"42,13","211,00",ADET,EUR,27.08.2024,nakliye dahil
+DS-30132,RFQ70132,01,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Cıvata M2x40,"43,92","211,00",ADET,EUR,29.08.2024,
+DS-30132,RFQ70132,02,Uyd Karan Yapı A.Ş.,Cıvata M2x40,"37,83","211,00",ADET,EUR,21.08.2024,nakliye dahil
+DS-30133,RFQ70133,01,Uyd Ilgaz Teknik Tic. A.Ş.,Boya Astar Tip 28,"57,46","278,00",KG,USD,21.03.2024,opsiyon 15 gün
+DS-30133,RFQ70133,02,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,Boya Astar Tip 28,"64,06","278,00",KG,USD,19.03.2024,opsiyon 15 gün
+DS-30133,RFQ70133,01,Uyd Poyraz Hırdavat Tic. A.Ş.,Boya Astar Tip 28,"59,63","278,00",KG,USD,18.03.2024,opsiyon 15 gün
+DS-30133,RFQ70133,02,Uyd Ergin Hırdavat Tic. A.Ş.,Boya Astar Tip 28,"65,52","278,00",KG,USD,16.03.2024,opsiyon 15 gün
+DS-30134,RFQ70134,01,Uyd Ormanlı Teknik Ltd. Şti.,Cıvata M5x40,"236,93","254,00",ADET,TRY,16.03.2024,
+DS-30134,RFQ70134,01,Uyd Ilgaz Plastik A.Ş.,Cıvata M5x40,"246,58","254,00",ADET,TRY,13.03.2024,
+DS-30134,RFQ70134,02,Uyd Kaya Lojistik Ltd. Şti.,Cıvata M5x40,"281,88","254,00",ADET,TRY,15.03.2024,nakliye dahil
+DS-30135,RFQ70135,02,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Boya Astar Tip 3,"61,19","66,00",KG,TRY,04.01.2025,opsiyon 15 gün
+DS-30135,RFQ70135,02,Uyd Akın Hırdavat San. ve Tic. Ltd. Şti.,Boya Astar Tip 3,"57,65","66,00",KG,TRY,28.12.2024,opsiyon 15 gün
+DS-30135,RFQ70135,02,Uyd Deniz Elektrik Tic. A.Ş.,Boya Astar Tip 3,"60,77","66,00",KG,TRY,31.12.2024,
+DS-30135,RFQ70135,01,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Boya Astar Tip 3,"58,73","66,00",KG,TRY,30.12.2024,
+DS-30136,RFQ70136,01,Uyd Karan Yapı A.Ş.,Hidrolik Yağ Sınıf 22,"8,86","62,00",LT,TRY,26.05.2025,
+DS-30136,RFQ70136,02,Uyd Bulut Makina A.Ş.,Hidrolik Yağ Sınıf 22,"7,61","62,00",LT,TRY,27.05.2025,
+DS-30137,RFQ70137,01,Uyd Çınar Yapı Tic. A.Ş.,Somun M12,"11,69","102,00",ADET,TRY,27.02.2025,opsiyon 15 gün
+DS-30137,RFQ70137,02,Uyd Ilgaz Hırdavat Ltd. Şti.,Somun M12,"14,68","102,00",ADET,TRY,01.03.2025,
+DS-30137,RFQ70137,01,Uyd Tepe Makina Tic. A.Ş.,Somun M12,"11,21","102,00",ADET,TRY,25.02.2025,nakliye dahil
+DS-30137,RFQ70137,01,Uyd Deniz Kimya A.Ş.,Somun M12,"13,33","102,00",ADET,TRY,27.02.2025,nakliye dahil
+DS-30138,RFQ70138,01,Uyd Pınar Hırdavat A.Ş.,"Kablo 3x14,5 mm","20,61","215,00",M,EUR,24.02.2025,nakliye dahil
+DS-30138,RFQ70138,02,Uyd Poyraz Hırdavat Tic. A.Ş.,"Kablo 3x14,5 mm","20,03","215,00",M,EUR,25.02.2025,opsiyon 15 gün
+DS-30139,RFQ70139,01,Uyd Toprak Hırdavat Tic. A.Ş.,Karton Koli No 4,"1,84","87,00",ADET,TRY,17.03.2024,
+DS-30139,RFQ70139,02,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Karton Koli No 4,"1,67","87,00",ADET,TRY,13.03.2024,
+DS-30140,RFQ70140,01,Uyd Akın Ambalaj A.Ş.,Kaynak Teli 25 mm,"8,20","231,00",KG,TRY,22.06.2025,opsiyon 15 gün
+DS-30140,RFQ70140,01,Uyd Akın Teknik Tic. A.Ş.,Kaynak Teli 25 mm,"6,12","231,00",KG,TRY,25.06.2025,
+DS-30140,RFQ70140,02,Uyd Çınar Yapı Tic. A.Ş.,Kaynak Teli 25 mm,"8,17","231,00",KG,TRY,23.06.2025,
+DS-30140,RFQ70140,01,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,Kaynak Teli 25 mm,"7,19","231,00",KG,TRY,16.06.2025,opsiyon 15 gün
+DS-30141,RFQ70141,01,Uyd Çınar Metal Tic. A.Ş.,Karton Koli No 3,"46,65","163,00",ADET,TRY,18.03.2025,opsiyon 15 gün
+DS-30141,RFQ70141,01,Uyd Toprak Metal A.Ş.,Karton Koli No 3,"49,78","163,00",ADET,TRY,21.03.2025,
+DS-30141,RFQ70141,02,Uyd Karan Kimya San. ve Tic. Ltd. Şti.,Karton Koli No 3,"45,84","163,00",ADET,TRY,21.03.2025,
+DS-30142,RFQ70142,02,Uyd Ilgaz Makina Tic. A.Ş.,Hidrolik Yağ Sınıf 5,"30,71","97,00",LT,TRY,19.04.2024,opsiyon 15 gün
+DS-30142,RFQ70142,02,Uyd Tepe Kimya A.Ş.,Hidrolik Yağ Sınıf 5,"32,64","97,00",LT,TRY,19.04.2024,opsiyon 15 gün
+DS-30143,RFQ70143,01,Uyd Pınar Hırdavat A.Ş.,Karton Koli No 8,"27,65","137,00",ADET,TRY,06.07.2024,opsiyon 15 gün
+DS-30143,RFQ70143,01,Uyd Kaya Lojistik Ltd. Şti.,Karton Koli No 8,"25,30","137,00",ADET,TRY,04.07.2024,
+DS-30144,RFQ70144,02,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,"Kablo 3x3,5 mm","43,29","116,00",M,TRY,05.07.2024,opsiyon 15 gün
+DS-30144,RFQ70144,02,Uyd Deniz Kimya A.Ş.,"Kablo 3x3,5 mm","45,57","116,00",M,TRY,10.07.2024,
+DS-30144,RFQ70144,01,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,"Kablo 3x3,5 mm","35,49","116,00",M,TRY,12.07.2024,
+DS-30145,RFQ70145,01,Uyd Kaya Lojistik Ltd. Şti.,Temizlik Sıvısı 20,"18,33","72,00",LT,TRY,21.03.2024,nakliye dahil
+DS-30145,RFQ70145,01,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,Temizlik Sıvısı 20,"16,08","72,00",LT,TRY,26.03.2024,
+DS-30145,RFQ70145,02,Uyd Poyraz Kimya Ltd. Şti.,Temizlik Sıvısı 20,"13,43","72,00",LT,TRY,29.03.2024,nakliye dahil
+DS-30145,RFQ70145,02,Uyd Ergin Hırdavat Tic. A.Ş.,Temizlik Sıvısı 20,"16,32","72,00",LT,TRY,22.03.2024,
+DS-30146,RFQ70146,02,Uyd Irmak Metal Tic. A.Ş.,Kaynak Teli 10 mm,"11,74","215,00",KG,TRY,15.02.2024,
+DS-30146,RFQ70146,01,Uyd Sefa Kimya San. ve Tic. Ltd. Şti.,Kaynak Teli 10 mm,"9,93","215,00",KG,TRY,11.02.2024,nakliye dahil
+DS-30147,RFQ70147,02,Uyd Çınar Lojistik Tic. A.Ş.,Boya Astar Tip 24,"69,43","165,00",KG,USD,29.05.2024,opsiyon 15 gün
+DS-30147,RFQ70147,01,Uyd Karan Ambalaj Tic. A.Ş.,Boya Astar Tip 24,"55,34","165,00",KG,USD,25.05.2024,opsiyon 15 gün
+DS-30148,RFQ70148,02,Uyd Bulut Makina A.Ş.,"Kablo 3x23,5 mm","432,03","250,00",M,EUR,04.02.2024,
+DS-30148,RFQ70148,01,Uyd Ilgaz Makina Ltd. Şti.,"Kablo 3x23,5 mm","340,72","250,00",M,EUR,01.02.2024,nakliye dahil
+DS-30148,RFQ70148,02,Uyd Karan Yapı A.Ş.,"Kablo 3x23,5 mm","393,07","250,00",M,EUR,03.02.2024,opsiyon 15 gün
+DS-30148,RFQ70148,02,Uyd Kaya Makina Ltd. Şti.,"Kablo 3x23,5 mm","344,07","250,00",M,EUR,03.02.2024,
+DS-30149,RFQ70149,02,Uyd Ada Elektrik Ltd. Şti.,Rulman 6206,"27,51","207,00",ADET,TRY,13.12.2024,
+DS-30149,RFQ70149,01,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Rulman 6206,"27,97","207,00",ADET,TRY,11.12.2024,nakliye dahil
+DS-30150,RFQ70150,02,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Karton Koli No 22,"0,74","93,00",ADET,TRY,30.04.2025,opsiyon 15 gün
+DS-30150,RFQ70150,01,Uyd Bulut Makina A.Ş.,Karton Koli No 22,"0,78","93,00",ADET,TRY,01.05.2025,opsiyon 15 gün
+DS-30150,RFQ70150,02,Uyd Ilgaz Makina Ltd. Şti.,Karton Koli No 22,"0,66","93,00",ADET,TRY,03.05.2025,
+DS-30150,RFQ70150,01,Uyd Sefa Kimya A.Ş.,Karton Koli No 22,"0,68","93,00",ADET,TRY,01.05.2025,
+DS-30151,RFQ70151,01,Uyd Ilgaz Plastik A.Ş.,Hidrolik Yağ Sınıf 28,"12,40","82,00",LT,TRY,16.06.2024,nakliye dahil
+DS-30151,RFQ70151,01,Uyd Akın Hırdavat San. ve Tic. Ltd. Şti.,Hidrolik Yağ Sınıf 28,"9,44","82,00",LT,TRY,18.06.2024,
+DS-30151,RFQ70151,02,Uyd Tepe Makina Tic. A.Ş.,Hidrolik Yağ Sınıf 28,"10,33","82,00",LT,TRY,20.06.2024,
+DS-30152,RFQ70152,01,Uyd Ilgaz Makina Ltd. Şti.,Karton Koli No 4,"56,03","188,00",ADET,TRY,13.04.2025,
+DS-30152,RFQ70152,01,Uyd Çınar Metal Tic. A.Ş.,Karton Koli No 4,"55,33","188,00",ADET,TRY,18.04.2025,
+DS-30153,RFQ70153,01,Uyd Ada Elektrik Ltd. Şti.,Kaynak Teli 7 mm,"142,50","3,00",KG,TRY,01.02.2024,opsiyon 15 gün
+DS-30153,RFQ70153,01,Uyd Poyraz Ambalaj Ltd. Şti.,Kaynak Teli 7 mm,"126,31","3,00",KG,TRY,02.02.2024,opsiyon 15 gün
+DS-30154,RFQ70154,01,Uyd Deniz Kimya A.Ş.,Rulman 6218,"3,75","279,00",ADET,TRY,23.05.2024,nakliye dahil
+DS-30154,RFQ70154,01,Uyd Ilgaz Makina Ltd. Şti.,Rulman 6218,"4,09","279,00",ADET,TRY,25.05.2024,
+DS-30154,RFQ70154,01,Uyd Yıldız Teknik A.Ş.,Rulman 6218,"3,31","279,00",ADET,TRY,21.05.2024,
+DS-30155,RFQ70155,02,Uyd Pınar Hırdavat A.Ş.,Filtre Kartuş 11,"9,75","297,00",ADET,TRY,07.11.2024,
+DS-30155,RFQ70155,01,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,Filtre Kartuş 11,"8,45","297,00",ADET,TRY,07.11.2024,
+DS-30155,RFQ70155,02,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Filtre Kartuş 11,"10,71","297,00",ADET,TRY,05.11.2024,
+DS-30156,RFQ70156,01,Uyd Atlas Ambalaj Tic. A.Ş.,"Kablo 3x22,5 mm","25,04","74,00",M,EUR,06.05.2025,nakliye dahil
+DS-30156,RFQ70156,02,Uyd Sefa Kimya A.Ş.,"Kablo 3x22,5 mm","27,60","74,00",M,EUR,14.05.2025,
+DS-30157,RFQ70157,01,Uyd Deniz Teknik Tic. A.Ş.,Temizlik Sıvısı 20,"29,79","88,00",LT,TRY,08.07.2024,
+DS-30157,RFQ70157,01,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Temizlik Sıvısı 20,"33,05","88,00",LT,TRY,01.07.2024,nakliye dahil
+DS-30158,RFQ70158,01,Uyd Sefa Elektrik Tic. A.Ş.,Boya Astar Tip 27,"7,80","233,00",KG,TRY,10.06.2024,
+DS-30158,RFQ70158,01,Uyd Tepe Makina Tic. A.Ş.,Boya Astar Tip 27,"7,43","233,00",KG,TRY,14.06.2024,
+DS-30159,RFQ70159,02,Uyd Çınar Lojistik Tic. A.Ş.,"Kablo 3x2,5 mm","420,11","146,00",M,TRY,13.09.2024,nakliye dahil
+DS-30159,RFQ70159,02,Uyd Akın Teknik Tic. A.Ş.,"Kablo 3x2,5 mm","427,06","146,00",M,TRY,11.09.2024,opsiyon 15 gün
+DS-30160,RFQ70160,01,Uyd Pınar Kimya Tic. A.Ş.,Filtre Kartuş 4,"264,98","67,00",ADET,USD,10.07.2024,nakliye dahil
+DS-30160,RFQ70160,02,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Filtre Kartuş 4,"248,90","67,00",ADET,USD,14.07.2024,opsiyon 15 gün
+DS-30161,RFQ70161,02,Uyd Tepe Teknik San. ve Tic. Ltd. Şti.,Rulman 6226,"18,97","17,00",ADET,EUR,16.03.2024,opsiyon 15 gün
+DS-30161,RFQ70161,02,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Rulman 6226,"19,35","17,00",ADET,EUR,15.03.2024,
+DS-30161,RFQ70161,01,Uyd Çınar Lojistik Tic. A.Ş.,Rulman 6226,"14,13","17,00",ADET,EUR,17.03.2024,opsiyon 15 gün
+DS-30161,RFQ70161,02,Uyd Kaya Lojistik Ltd. Şti.,Rulman 6226,"18,44","17,00",ADET,EUR,19.03.2024,
+DS-30162,RFQ70162,02,Uyd Poyraz Hırdavat Tic. A.Ş.,Temizlik Sıvısı 10,"68,39","129,00",LT,USD,09.05.2025,
+DS-30162,RFQ70162,02,Uyd Pınar Hırdavat A.Ş.,Temizlik Sıvısı 10,"80,54","129,00",LT,USD,08.05.2025,
+DS-30162,RFQ70162,02,Uyd Kaya Makina Ltd. Şti.,Temizlik Sıvısı 10,"65,80","129,00",LT,USD,13.05.2025,opsiyon 15 gün
+DS-30163,RFQ70163,02,Uyd Poyraz Hırdavat Tic. A.Ş.,Somun M13,"13,91","13,00",ADET,EUR,23.03.2024,opsiyon 15 gün
+DS-30163,RFQ70163,02,Uyd Pınar Plastik San. ve Tic. Ltd. Şti.,Somun M13,"12,22","13,00",ADET,EUR,29.03.2024,nakliye dahil
+DS-30163,RFQ70163,01,Uyd Çınar Yapı Tic. A.Ş.,Somun M13,"12,76","13,00",ADET,EUR,25.03.2024,opsiyon 15 gün
+DS-30163,RFQ70163,02,Uyd Özgür Elektrik San. ve Tic. Ltd. Şti.,Somun M13,"13,70","13,00",ADET,EUR,24.03.2024,
+DS-30164,RFQ70164,02,Uyd Ilgaz Hırdavat Ltd. Şti.,Kaynak Teli 9 mm,"88,57","5,00",KG,EUR,13.04.2025,opsiyon 15 gün
+DS-30164,RFQ70164,02,Uyd Akın Ambalaj A.Ş.,Kaynak Teli 9 mm,"97,21","5,00",KG,EUR,16.04.2025,
+DS-30164,RFQ70164,02,Uyd Sefa Kimya A.Ş.,Kaynak Teli 9 mm,"102,21","5,00",KG,EUR,12.04.2025,nakliye dahil
+DS-30165,RFQ70165,02,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Somun M25,"32,30","291,00",ADET,TRY,24.01.2024,nakliye dahil
+DS-30165,RFQ70165,02,Uyd Ilgaz Makina Tic. A.Ş.,Somun M25,"25,30","291,00",ADET,TRY,24.01.2024,
+DS-30165,RFQ70165,01,Uyd Tepe Hırdavat A.Ş.,Somun M25,"32,70","291,00",ADET,TRY,30.01.2024,nakliye dahil
+DS-30166,RFQ70166,01,Uyd Ilgaz Plastik A.Ş.,Boya Astar Tip 24,"125,23","41,00",KG,USD,21.06.2025,opsiyon 15 gün
+DS-30166,RFQ70166,02,Uyd Güneş Makina A.Ş.,Boya Astar Tip 24,"106,47","41,00",KG,USD,23.06.2025,nakliye dahil
+DS-30166,RFQ70166,02,Uyd Tepe Hırdavat A.Ş.,Boya Astar Tip 24,"118,46","41,00",KG,USD,22.06.2025,nakliye dahil
+DS-30166,RFQ70166,02,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Boya Astar Tip 24,"123,86","41,00",KG,USD,23.06.2025,opsiyon 15 gün
+DS-30167,RFQ70167,01,Uyd Ilgaz Hırdavat Ltd. Şti.,Karton Koli No 4,"20,93","134,00",ADET,TRY,24.03.2024,
+DS-30167,RFQ70167,02,Uyd Bulut Makina A.Ş.,Karton Koli No 4,"19,29","134,00",ADET,TRY,21.03.2024,nakliye dahil
+DS-30167,RFQ70167,01,Uyd Çınar Metal Tic. A.Ş.,Karton Koli No 4,"20,13","134,00",ADET,TRY,22.03.2024,
+DS-30168,RFQ70168,02,Uyd Ada Elektrik Ltd. Şti.,Cıvata M23x40,"261,72","129,00",ADET,TRY,01.11.2024,opsiyon 15 gün
+DS-30168,RFQ70168,02,Uyd Irmak Metal Tic. A.Ş.,Cıvata M23x40,"315,79","129,00",ADET,TRY,29.10.2024,
+DS-30168,RFQ70168,02,Uyd Akın Hırdavat San. ve Tic. Ltd. Şti.,Cıvata M23x40,"263,54","129,00",ADET,TRY,04.11.2024,
+DS-30169,RFQ70169,01,Uyd Pınar Hırdavat A.Ş.,Temizlik Sıvısı 23,"9,68","175,00",LT,USD,10.06.2025,
+DS-30169,RFQ70169,02,Uyd Çınar Lojistik Tic. A.Ş.,Temizlik Sıvısı 23,"9,69","175,00",LT,USD,07.06.2025,
+DS-30169,RFQ70169,02,Uyd Irmak Metal Tic. A.Ş.,Temizlik Sıvısı 23,"7,78","175,00",LT,USD,04.06.2025,opsiyon 15 gün
+DS-30169,RFQ70169,02,Uyd Sefa Kimya A.Ş.,Temizlik Sıvısı 23,"10,91","175,00",LT,USD,06.06.2025,
+DS-30170,RFQ70170,01,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,"Kablo 3x23,5 mm","10,06","166,00",M,TRY,14.08.2024,opsiyon 15 gün
+DS-30170,RFQ70170,01,Uyd Ormanlı Teknik Ltd. Şti.,"Kablo 3x23,5 mm","9,41","166,00",M,TRY,09.08.2024,nakliye dahil
+DS-30170,RFQ70170,02,Uyd Pınar Plastik San. ve Tic. Ltd. Şti.,"Kablo 3x23,5 mm","10,72","166,00",M,TRY,07.08.2024,opsiyon 15 gün
+DS-30170,RFQ70170,01,Uyd Bulut Makina A.Ş.,"Kablo 3x23,5 mm","8,89","166,00",M,TRY,10.08.2024,opsiyon 15 gün
+DS-30171,RFQ70171,01,Uyd Karan Kimya San. ve Tic. Ltd. Şti.,Somun M8,"10,70","275,00",ADET,TRY,14.11.2024,
+DS-30171,RFQ70171,01,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Somun M8,"8,37","275,00",ADET,TRY,16.11.2024,opsiyon 15 gün
+DS-30171,RFQ70171,01,Uyd Deniz Elektrik Tic. A.Ş.,Somun M8,"11,32","275,00",ADET,TRY,21.11.2024,nakliye dahil
+DS-30172,RFQ70172,01,Uyd Bulut Makina A.Ş.,Kaynak Teli 18 mm,"43,73","134,00",KG,TRY,19.02.2025,
+DS-30172,RFQ70172,01,Uyd Poyraz Hırdavat Tic. A.Ş.,Kaynak Teli 18 mm,"46,44","134,00",KG,TRY,27.02.2025,
+DS-30172,RFQ70172,01,Uyd Pınar Kimya Tic. A.Ş.,Kaynak Teli 18 mm,"52,81","134,00",KG,TRY,26.02.2025,
+DS-30173,RFQ70173,02,Uyd Bulut Makina A.Ş.,Kaynak Teli 14 mm,"17,73","112,00",KG,TRY,14.08.2025,
+DS-30173,RFQ70173,02,Uyd Ilgaz Makina Ltd. Şti.,Kaynak Teli 14 mm,"21,88","112,00",KG,TRY,20.08.2025,opsiyon 15 gün
+DS-30173,RFQ70173,02,Uyd Ilgaz Hırdavat Ltd. Şti.,Kaynak Teli 14 mm,"20,78","112,00",KG,TRY,20.08.2025,nakliye dahil
+DS-30174,RFQ70174,01,Uyd Tepe Hırdavat A.Ş.,Cıvata M2x40,"8,56","14,00",ADET,TRY,04.06.2024,
+DS-30174,RFQ70174,02,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Cıvata M2x40,"11,32","14,00",ADET,TRY,07.06.2024,opsiyon 15 gün
+DS-30174,RFQ70174,01,Uyd Deniz Elektrik Tic. A.Ş.,Cıvata M2x40,"11,59","14,00",ADET,TRY,06.06.2024,opsiyon 15 gün
+DS-30174,RFQ70174,01,Uyd Tepe Kimya A.Ş.,Cıvata M2x40,"10,32","14,00",ADET,TRY,10.06.2024,
+DS-30175,RFQ70175,02,Uyd Ilgaz Hırdavat Ltd. Şti.,Cıvata M5x40,"30,95","286,00",ADET,TRY,22.05.2025,
+DS-30175,RFQ70175,02,Uyd Akın Hırdavat San. ve Tic. Ltd. Şti.,Cıvata M5x40,"42,00","286,00",ADET,TRY,28.05.2025,opsiyon 15 gün
+DS-30175,RFQ70175,01,Uyd Tepe Kimya A.Ş.,Cıvata M5x40,"40,35","286,00",ADET,TRY,24.05.2025,
+DS-30175,RFQ70175,02,Uyd Poyraz Makina A.Ş.,Cıvata M5x40,"38,87","286,00",ADET,TRY,30.05.2025,
+DS-30176,RFQ70176,01,Uyd Ilgaz Hırdavat Ltd. Şti.,Eldiven Nitril No 27,"44,88","49,00",PAKET,TRY,15.02.2025,
+DS-30176,RFQ70176,02,Uyd Sefa Elektrik Ltd. Şti.,Eldiven Nitril No 27,"36,69","49,00",PAKET,TRY,19.02.2025,opsiyon 15 gün
+DS-30176,RFQ70176,02,Uyd Atlas Hırdavat Ltd. Şti.,Eldiven Nitril No 27,"35,13","49,00",PAKET,TRY,19.02.2025,
+DS-30177,RFQ70177,02,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,Somun M29,"42,28","91,00",ADET,USD,28.06.2024,
+DS-30177,RFQ70177,02,Uyd Toprak Makina Tic. A.Ş.,Somun M29,"44,55","91,00",ADET,USD,01.07.2024,
+DS-30177,RFQ70177,01,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,Somun M29,"38,35","91,00",ADET,USD,29.06.2024,opsiyon 15 gün
+DS-30177,RFQ70177,01,Uyd Ilgaz Teknik Tic. A.Ş.,Somun M29,"33,96","91,00",ADET,USD,25.06.2024,
+DS-30178,RFQ70178,02,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,"Kablo 3x2,5 mm","494,20","99,00",M,TRY,27.03.2024,
+DS-30178,RFQ70178,01,Uyd Kaya Lojistik Ltd. Şti.,"Kablo 3x2,5 mm","416,90","99,00",M,TRY,23.03.2024,opsiyon 15 gün
+DS-30178,RFQ70178,01,Uyd Atlas Hırdavat Ltd. Şti.,"Kablo 3x2,5 mm","432,29","99,00",M,TRY,24.03.2024,
+DS-30178,RFQ70178,02,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,"Kablo 3x2,5 mm","431,71","99,00",M,TRY,26.03.2024,
+DS-30179,RFQ70179,02,Uyd Güneş Makina A.Ş.,Filtre Kartuş 8,"13,93","90,00",ADET,USD,09.02.2024,nakliye dahil
+DS-30179,RFQ70179,01,Uyd Çınar Metal Tic. A.Ş.,Filtre Kartuş 8,"14,08","90,00",ADET,USD,09.02.2024,
+DS-30179,RFQ70179,01,Uyd Ilgaz Plastik A.Ş.,Filtre Kartuş 8,"15,03","90,00",ADET,USD,14.02.2024,
+DS-30179,RFQ70179,02,Uyd Pınar Hırdavat A.Ş.,Filtre Kartuş 8,"15,46","90,00",ADET,USD,13.02.2024,
+DS-30180,RFQ70180,01,Uyd Akın Ambalaj A.Ş.,"Kablo 3x22,5 mm","29,67","103,00",M,TRY,25.03.2024,
+DS-30180,RFQ70180,02,Uyd Ilgaz Makina Ltd. Şti.,"Kablo 3x22,5 mm","28,99","103,00",M,TRY,03.04.2024,
+DS-30180,RFQ70180,02,Uyd Ada Yapı Ltd. Şti.,"Kablo 3x22,5 mm","29,79","103,00",M,TRY,30.03.2024,
+DS-30181,RFQ70181,01,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Cıvata M5x40,"9,76","97,00",ADET,TRY,29.06.2024,
+DS-30181,RFQ70181,02,Uyd Karan Yapı A.Ş.,Cıvata M5x40,"11,39","97,00",ADET,TRY,01.07.2024,opsiyon 15 gün
+DS-30181,RFQ70181,02,Uyd Ada Elektrik Ltd. Şti.,Cıvata M5x40,"9,60","97,00",ADET,TRY,28.06.2024,nakliye dahil
+DS-30181,RFQ70181,02,Uyd Çınar Elektrik Ltd. Şti.,Cıvata M5x40,"10,16","97,00",ADET,TRY,26.06.2024,nakliye dahil
+DS-30182,RFQ70182,01,Uyd Çınar Elektrik Ltd. Şti.,Cıvata M15x40,"25,08","2,00",ADET,USD,27.04.2024,
+DS-30182,RFQ70182,01,Uyd Kaya Lojistik Ltd. Şti.,Cıvata M15x40,"26,79","2,00",ADET,USD,03.05.2024,opsiyon 15 gün
+DS-30182,RFQ70182,01,Uyd Çınar Lojistik Tic. A.Ş.,Cıvata M15x40,"25,57","2,00",ADET,USD,30.04.2024,
+DS-30182,RFQ70182,02,Uyd Ilgaz Plastik A.Ş.,Cıvata M15x40,"25,70","2,00",ADET,USD,30.04.2024,opsiyon 15 gün
+DS-30183,RFQ70183,01,Uyd Yıldız Teknik A.Ş.,Rulman 6227,"42,79","125,00",ADET,TRY,19.03.2024,opsiyon 15 gün
+DS-30183,RFQ70183,01,Uyd Deniz Kimya A.Ş.,Rulman 6227,"43,88","125,00",ADET,TRY,21.03.2024,
+DS-30183,RFQ70183,02,Uyd Sefa Kimya San. ve Tic. Ltd. Şti.,Rulman 6227,"50,78","125,00",ADET,TRY,18.03.2024,
+DS-30183,RFQ70183,01,Uyd Pınar Hırdavat A.Ş.,Rulman 6227,"38,36","125,00",ADET,TRY,15.03.2024,
+DS-30184,RFQ70184,01,Uyd Sefa Elektrik Ltd. Şti.,Boya Astar Tip 4,"17,68","73,00",KG,USD,04.08.2025,
+DS-30184,RFQ70184,02,Uyd Deniz Teknik Tic. A.Ş.,Boya Astar Tip 4,"17,26","73,00",KG,USD,03.08.2025,
+DS-30184,RFQ70184,02,Uyd Ilgaz Makina Tic. A.Ş.,Boya Astar Tip 4,"16,38","73,00",KG,USD,02.08.2025,nakliye dahil
+DS-30184,RFQ70184,02,Uyd Ormanlı Teknik Ltd. Şti.,Boya Astar Tip 4,"17,19","73,00",KG,USD,28.07.2025,
+DS-30185,RFQ70185,01,Uyd Yıldız Teknik A.Ş.,"Kablo 3x22,5 mm","978,90","252,00",M,TRY,08.07.2024,opsiyon 15 gün
+DS-30185,RFQ70185,02,Uyd Deniz Teknik Tic. A.Ş.,"Kablo 3x22,5 mm","868,79","252,00",M,TRY,03.07.2024,
+DS-30185,RFQ70185,01,Uyd Atlas Ambalaj Tic. A.Ş.,"Kablo 3x22,5 mm","909,58","252,00",M,TRY,02.07.2024,
+DS-30186,RFQ70186,01,Uyd Poyraz Teknik San. ve Tic. Ltd. Şti.,Boya Astar Tip 23,"13,68","217,00",KG,USD,09.06.2025,nakliye dahil
+DS-30186,RFQ70186,02,Uyd Pınar Kimya Tic. A.Ş.,Boya Astar Tip 23,"17,47","217,00",KG,USD,03.06.2025,
+DS-30186,RFQ70186,01,Uyd Irmak Metal Tic. A.Ş.,Boya Astar Tip 23,"16,45","217,00",KG,USD,06.06.2025,opsiyon 15 gün
+DS-30187,RFQ70187,01,Uyd Akın Ambalaj A.Ş.,Boya Astar Tip 27,"146,47","288,00",KG,TRY,28.07.2024,opsiyon 15 gün
+DS-30187,RFQ70187,02,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,Boya Astar Tip 27,"144,79","288,00",KG,TRY,31.07.2024,
+DS-30188,RFQ70188,01,Uyd Deniz Elektrik Tic. A.Ş.,Temizlik Sıvısı 30,"14,06","224,00",LT,TRY,24.11.2024,nakliye dahil
+DS-30188,RFQ70188,02,Uyd Ada Elektrik Ltd. Şti.,Temizlik Sıvısı 30,"15,42","224,00",LT,TRY,22.11.2024,nakliye dahil
+DS-30188,RFQ70188,01,Uyd Pınar Hırdavat A.Ş.,Temizlik Sıvısı 30,"14,42","224,00",LT,TRY,24.11.2024,nakliye dahil
+DS-30189,RFQ70189,01,Uyd Ilgaz Makina Ltd. Şti.,Boya Astar Tip 24,"19,62","249,00",KG,TRY,20.10.2024,opsiyon 15 gün
+DS-30189,RFQ70189,01,Uyd Tepe Kimya A.Ş.,Boya Astar Tip 24,"24,26","249,00",KG,TRY,17.10.2024,nakliye dahil
+DS-30189,RFQ70189,02,Uyd Ilgaz Hırdavat Ltd. Şti.,Boya Astar Tip 24,"18,51","249,00",KG,TRY,21.10.2024,opsiyon 15 gün
+DS-30190,RFQ70190,02,Uyd Deniz Teknik Tic. A.Ş.,Temizlik Sıvısı 22,"190,71","138,00",LT,TRY,19.05.2024,
+DS-30190,RFQ70190,01,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Temizlik Sıvısı 22,"185,33","138,00",LT,TRY,15.05.2024,
+DS-30190,RFQ70190,02,Uyd Kaya Lojistik Ltd. Şti.,Temizlik Sıvısı 22,"157,70","138,00",LT,TRY,14.05.2024,nakliye dahil
+DS-30190,RFQ70190,01,Uyd Ada Elektrik Ltd. Şti.,Temizlik Sıvısı 22,"158,75","138,00",LT,TRY,19.05.2024,
+DS-30191,RFQ70191,02,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Cıvata M23x40,"269,56","1,00",ADET,USD,30.04.2024,
+DS-30191,RFQ70191,01,Uyd Deniz Teknik Tic. A.Ş.,Cıvata M23x40,"229,61","1,00",ADET,USD,03.05.2024,nakliye dahil
+DS-30191,RFQ70191,02,Uyd Toprak Makina Tic. A.Ş.,Cıvata M23x40,"223,21","1,00",ADET,USD,04.05.2024,
+DS-30192,RFQ70192,01,Uyd Tepe Kimya A.Ş.,Rulman 6209,"63,98","43,00",ADET,USD,26.03.2024,opsiyon 15 gün
+DS-30192,RFQ70192,01,Uyd Ergin Teknik Ltd. Şti.,Rulman 6209,"58,47","43,00",ADET,USD,02.04.2024,nakliye dahil
+DS-30192,RFQ70192,01,Uyd Ada Yapı Ltd. Şti.,Rulman 6209,"67,87","43,00",ADET,USD,30.03.2024,opsiyon 15 gün
+DS-30192,RFQ70192,01,Uyd Tepe Makina Tic. A.Ş.,Rulman 6209,"52,12","43,00",ADET,USD,27.03.2024,nakliye dahil
+DS-30193,RFQ70193,01,Uyd Ormanlı Teknik Ltd. Şti.,"Kablo 3x14,5 mm","31,36","130,00",M,USD,12.08.2025,opsiyon 15 gün
+DS-30193,RFQ70193,02,Uyd Poyraz Makina A.Ş.,"Kablo 3x14,5 mm","26,13","130,00",M,USD,08.08.2025,
+DS-30193,RFQ70193,02,Uyd Ilgaz Makina Tic. A.Ş.,"Kablo 3x14,5 mm","29,04","130,00",M,USD,08.08.2025,opsiyon 15 gün
+DS-30193,RFQ70193,02,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,"Kablo 3x14,5 mm","31,33","130,00",M,USD,12.08.2025,
+DS-30194,RFQ70194,01,Uyd Pınar Hırdavat A.Ş.,Conta Seti 28,"15,73","206,00",SET,USD,08.08.2025,
+DS-30194,RFQ70194,01,Uyd Tepe Kimya A.Ş.,Conta Seti 28,"15,42","206,00",SET,USD,02.08.2025,nakliye dahil
+DS-30195,RFQ70195,01,Uyd Atlas Ambalaj Tic. A.Ş.,Kaynak Teli 14 mm,"198,98","250,00",KG,TRY,14.03.2024,
+DS-30195,RFQ70195,01,Uyd Tepe Teknik San. ve Tic. Ltd. Şti.,Kaynak Teli 14 mm,"207,18","250,00",KG,TRY,18.03.2024,opsiyon 15 gün
+DS-30195,RFQ70195,01,Uyd Karan Lojistik A.Ş.,Kaynak Teli 14 mm,"208,77","250,00",KG,TRY,11.03.2024,
+DS-30195,RFQ70195,02,Uyd Çınar Metal Tic. A.Ş.,Kaynak Teli 14 mm,"241,95","250,00",KG,TRY,16.03.2024,opsiyon 15 gün
+DS-30196,RFQ70196,02,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Kaynak Teli 14 mm,"113,52","277,00",KG,TRY,22.07.2025,nakliye dahil
+DS-30196,RFQ70196,02,Uyd Akın Ambalaj A.Ş.,Kaynak Teli 14 mm,"143,96","277,00",KG,TRY,18.07.2025,
+DS-30196,RFQ70196,01,Uyd Özgür Elektrik San. ve Tic. Ltd. Şti.,Kaynak Teli 14 mm,"127,58","277,00",KG,TRY,21.07.2025,nakliye dahil
+DS-30197,RFQ70197,02,Uyd Ilgaz Hırdavat Ltd. Şti.,"Kablo 3x14,5 mm","54,17","227,00",M,TRY,02.02.2025,nakliye dahil
+DS-30197,RFQ70197,02,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,"Kablo 3x14,5 mm","41,06","227,00",M,TRY,01.02.2025,nakliye dahil
+DS-30197,RFQ70197,02,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,"Kablo 3x14,5 mm","57,42","227,00",M,TRY,06.02.2025,
+DS-30197,RFQ70197,02,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,"Kablo 3x14,5 mm","49,58","227,00",M,TRY,02.02.2025,nakliye dahil
+DS-30198,RFQ70198,02,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Boya Astar Tip 24,"60,60","39,00",KG,TRY,15.05.2025,opsiyon 15 gün
+DS-30198,RFQ70198,02,Uyd Çınar Lojistik Tic. A.Ş.,Boya Astar Tip 24,"72,86","39,00",KG,TRY,16.05.2025,opsiyon 15 gün
+DS-30199,RFQ70199,02,Uyd Ilgaz Hırdavat Ltd. Şti.,Somun M26,"28,71","7,00",ADET,USD,17.06.2024,nakliye dahil
+DS-30199,RFQ70199,01,Uyd Ormanlı Teknik Ltd. Şti.,Somun M26,"29,06","7,00",ADET,USD,20.06.2024,nakliye dahil
+DS-30200,RFQ70200,01,Uyd Akın Teknik Tic. A.Ş.,Rulman 6217,"11,60","196,00",ADET,TRY,30.06.2025,nakliye dahil
+DS-30200,RFQ70200,01,Uyd Yıldız Yapı A.Ş.,Rulman 6217,"11,61","196,00",ADET,TRY,30.06.2025,
+DS-30201,RFQ70201,01,Uyd Yıldız Teknik A.Ş.,Filtre Kartuş 25,"88,38","189,00",ADET,TRY,16.10.2024,
+DS-30201,RFQ70201,02,Uyd Deniz Elektrik Tic. A.Ş.,Filtre Kartuş 25,"105,89","189,00",ADET,TRY,16.10.2024,
+DS-30202,RFQ70202,01,Uyd Karan Lojistik A.Ş.,Kaynak Teli 11 mm,"13,56","149,00",KG,USD,07.12.2024,
+DS-30202,RFQ70202,02,Uyd Yıldız Yapı A.Ş.,Kaynak Teli 11 mm,"15,53","149,00",KG,USD,09.12.2024,opsiyon 15 gün
+DS-30202,RFQ70202,01,Uyd Akın Hırdavat San. ve Tic. Ltd. Şti.,Kaynak Teli 11 mm,"13,37","149,00",KG,USD,09.12.2024,opsiyon 15 gün
+DS-30202,RFQ70202,01,Uyd Bulut Plastik San. ve Tic. Ltd. Şti.,Kaynak Teli 11 mm,"15,83","149,00",KG,USD,05.12.2024,
+DS-30203,RFQ70203,02,Uyd Kaya Lojistik Ltd. Şti.,Kaynak Teli 7 mm,"12,26","71,00",KG,EUR,01.09.2024,
+DS-30203,RFQ70203,02,Uyd Tepe Kimya A.Ş.,Kaynak Teli 7 mm,"11,97","71,00",KG,EUR,27.08.2024,
+DS-30203,RFQ70203,01,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,Kaynak Teli 7 mm,"11,78","71,00",KG,EUR,02.09.2024,
+DS-30203,RFQ70203,02,Uyd Ilgaz Makina Tic. A.Ş.,Kaynak Teli 7 mm,"10,69","71,00",KG,EUR,25.08.2024,
+DS-30204,RFQ70204,01,Uyd Sefa Elektrik Ltd. Şti.,Somun M12,"74,61","210,00",ADET,TRY,01.02.2024,
+DS-30204,RFQ70204,02,Uyd Tepe Kimya A.Ş.,Somun M12,"84,18","210,00",ADET,TRY,25.01.2024,
+DS-30205,RFQ70205,02,Uyd Akın Teknik Tic. A.Ş.,Eldiven Nitril No 27,"276,97","21,00",PAKET,TRY,17.07.2024,opsiyon 15 gün
+DS-30205,RFQ70205,02,Uyd Çınar Elektrik San. ve Tic. Ltd. Şti.,Eldiven Nitril No 27,"317,45","21,00",PAKET,TRY,25.07.2024,
+DS-30205,RFQ70205,01,Uyd Ergin Hırdavat Tic. A.Ş.,Eldiven Nitril No 27,"296,85","21,00",PAKET,TRY,19.07.2024,
+DS-30206,RFQ70206,01,Uyd Sefa Elektrik Tic. A.Ş.,Karton Koli No 4,"40,59","66,00",ADET,TRY,01.02.2024,opsiyon 15 gün
+DS-30206,RFQ70206,01,Uyd Ilgaz Hırdavat Ltd. Şti.,Karton Koli No 4,"37,33","66,00",ADET,TRY,02.02.2024,
+DS-30206,RFQ70206,01,Uyd Poyraz Hırdavat Tic. A.Ş.,Karton Koli No 4,"45,45","66,00",ADET,TRY,31.01.2024,
+DS-30206,RFQ70206,01,Uyd Çınar Yapı Tic. A.Ş.,Karton Koli No 4,"42,48","66,00",ADET,TRY,09.02.2024,opsiyon 15 gün
+DS-30207,RFQ70207,01,Uyd Poyraz Hırdavat Tic. A.Ş.,Rulman 6209,"10,95","257,00",ADET,TRY,17.10.2024,
+DS-30207,RFQ70207,01,Uyd Poyraz Ambalaj Ltd. Şti.,Rulman 6209,"10,54","257,00",ADET,TRY,19.10.2024,
+DS-30207,RFQ70207,02,Uyd Güneş Makina A.Ş.,Rulman 6209,"11,49","257,00",ADET,TRY,19.10.2024,opsiyon 15 gün
+DS-30208,RFQ70208,01,Uyd Irmak Hırdavat San. ve Tic. Ltd. Şti.,Conta Seti 12,"52,24","197,00",SET,TRY,11.02.2024,
+DS-30208,RFQ70208,01,Uyd Ergin Teknik Ltd. Şti.,Conta Seti 12,"49,88","197,00",SET,TRY,09.02.2024,
+DS-30208,RFQ70208,01,Uyd Atlas Hırdavat Ltd. Şti.,Conta Seti 12,"47,16","197,00",SET,TRY,16.02.2024,
+DS-30209,RFQ70209,01,Uyd Kaya Lojistik Ltd. Şti.,Karton Koli No 4,"297,52","191,00",ADET,USD,02.10.2024,
+DS-30209,RFQ70209,02,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Karton Koli No 4,"276,15","191,00",ADET,USD,27.09.2024,
+DS-30210,RFQ70210,01,Uyd Akın Teknik Tic. A.Ş.,Kaynak Teli 7 mm,"37,44","228,00",KG,TRY,28.11.2024,
+DS-30210,RFQ70210,02,Uyd Tepe Makina Tic. A.Ş.,Kaynak Teli 7 mm,"43,53","228,00",KG,TRY,30.11.2024,nakliye dahil
+DS-30211,RFQ70211,01,Uyd Sefa Kimya A.Ş.,Temizlik Sıvısı 10,"28,73","40,00",LT,TRY,04.08.2024,
+DS-30211,RFQ70211,01,Uyd Akın Ambalaj A.Ş.,Temizlik Sıvısı 10,"23,58","40,00",LT,TRY,06.08.2024,nakliye dahil
+DS-30212,RFQ70212,01,Uyd Ilgaz Plastik A.Ş.,Somun M12,"125,09","142,00",ADET,TRY,22.06.2025,
+DS-30212,RFQ70212,02,Uyd Karan Yapı A.Ş.,Somun M12,"127,05","142,00",ADET,TRY,25.06.2025,nakliye dahil
+DS-30212,RFQ70212,02,Uyd Kaya Makina Ltd. Şti.,Somun M12,"147,73","142,00",ADET,TRY,26.06.2025,opsiyon 15 gün
+DS-30213,RFQ70213,02,Uyd Tepe Makina Tic. A.Ş.,Conta Seti 20,"162,93","159,00",SET,TRY,05.04.2025,nakliye dahil
+DS-30213,RFQ70213,01,Uyd Akın Ambalaj A.Ş.,Conta Seti 20,"174,63","159,00",SET,TRY,06.04.2025,
+DS-30213,RFQ70213,01,Uyd Ormanlı Teknik Ltd. Şti.,Conta Seti 20,"145,13","159,00",SET,TRY,03.04.2025,
+DS-30213,RFQ70213,02,Uyd Poyraz Ambalaj Ltd. Şti.,Conta Seti 20,"159,80","159,00",SET,TRY,05.04.2025,
+DS-30214,RFQ70214,02,Uyd Yıldız Yapı A.Ş.,Conta Seti 18,"113,52","272,00",SET,TRY,19.08.2025,
+DS-30214,RFQ70214,02,Uyd Çınar Elektrik Ltd. Şti.,Conta Seti 18,"117,79","272,00",SET,TRY,21.08.2025,
+DS-30214,RFQ70214,02,Uyd Ilgaz Makina Ltd. Şti.,Conta Seti 18,"130,22","272,00",SET,TRY,19.08.2025,
+DS-30215,RFQ70215,02,Uyd Ilgaz Plastik A.Ş.,Karton Koli No 4,"15,27","225,00",ADET,TRY,04.03.2024,opsiyon 15 gün
+DS-30215,RFQ70215,02,Uyd Ilgaz Teknik Tic. A.Ş.,Karton Koli No 4,"16,85","225,00",ADET,TRY,04.03.2024,
+DS-30216,RFQ70216,02,Uyd Poyraz Makina A.Ş.,Karton Koli No 22,"161,18","16,00",ADET,USD,11.05.2025,opsiyon 15 gün
+DS-30216,RFQ70216,02,Uyd Toprak Metal A.Ş.,Karton Koli No 22,"159,16","16,00",ADET,USD,15.05.2025,opsiyon 15 gün
+DS-30217,RFQ70217,01,Uyd Ergin Teknik Ltd. Şti.,Somun M6,"14,07","264,00",ADET,EUR,07.03.2024,
+DS-30217,RFQ70217,02,Uyd Akın Hırdavat San. ve Tic. Ltd. Şti.,Somun M6,"17,24","264,00",ADET,EUR,05.03.2024,
+DS-30218,RFQ70218,02,Uyd Kaya Makina Ltd. Şti.,Temizlik Sıvısı 23,"17,15","50,00",LT,TRY,05.08.2025,nakliye dahil
+DS-30218,RFQ70218,01,Uyd Çınar Yapı Tic. A.Ş.,Temizlik Sıvısı 23,"16,59","50,00",LT,TRY,06.08.2025,opsiyon 15 gün
+DS-30218,RFQ70218,02,Uyd Pınar Kimya Tic. A.Ş.,Temizlik Sıvısı 23,"13,34","50,00",LT,TRY,01.08.2025,opsiyon 15 gün
+DS-30219,RFQ70219,02,Uyd Tepe Hırdavat A.Ş.,Boya Astar Tip 24,"16,36","93,00",KG,TRY,18.08.2024,opsiyon 15 gün
+DS-30219,RFQ70219,02,Uyd Ergin Hırdavat Tic. A.Ş.,Boya Astar Tip 24,"14,39","93,00",KG,TRY,19.08.2024,nakliye dahil
+DS-30219,RFQ70219,02,Uyd Ada Elektrik Ltd. Şti.,Boya Astar Tip 24,"15,64","93,00",KG,TRY,16.08.2024,
+DS-30219,RFQ70219,01,Uyd Poyraz Makina A.Ş.,Boya Astar Tip 24,"12,35","93,00",KG,TRY,15.08.2024,nakliye dahil
+DS-30220,RFQ70220,01,Uyd Poyraz Plastik San. ve Tic. Ltd. Şti.,Kaynak Teli 11 mm,"82,35","26,00",KG,EUR,20.03.2024,
+DS-30220,RFQ70220,01,Uyd Çınar Metal Tic. A.Ş.,Kaynak Teli 11 mm,"76,16","26,00",KG,EUR,20.03.2024,nakliye dahil
+DS-30220,RFQ70220,01,Uyd Tepe Makina Tic. A.Ş.,Kaynak Teli 11 mm,"73,72","26,00",KG,EUR,17.03.2024,
+DS-30220,RFQ70220,02,Uyd Pınar Plastik San. ve Tic. Ltd. Şti.,Kaynak Teli 11 mm,"79,71","26,00",KG,EUR,12.03.2024,opsiyon 15 gün
+DS-30221,RFQ70221,02,Uyd Kaya Makina Ltd. Şti.,Temizlik Sıvısı 21,"236,09","270,00",LT,TRY,14.10.2024,opsiyon 15 gün
+DS-30221,RFQ70221,02,Uyd Pınar Plastik San. ve Tic. Ltd. Şti.,Temizlik Sıvısı 21,"230,79","270,00",LT,TRY,21.10.2024,
+DS-30221,RFQ70221,02,Uyd Çınar Lojistik Tic. A.Ş.,Temizlik Sıvısı 21,"244,71","270,00",LT,TRY,15.10.2024,
+DS-30222,RFQ70222,01,Uyd Deniz Elektrik Tic. A.Ş.,Kaynak Teli 14 mm,"17,73","290,00",KG,TRY,21.12.2024,
+DS-30222,RFQ70222,01,Uyd Akın Teknik Tic. A.Ş.,Kaynak Teli 14 mm,"18,22","290,00",KG,TRY,18.12.2024,
+DS-30223,RFQ70223,02,Uyd Ilgaz Hırdavat Ltd. Şti.,Rulman 6209,"6,20","170,00",ADET,USD,13.02.2025,nakliye dahil
+DS-30223,RFQ70223,01,Uyd Karan Kimya San. ve Tic. Ltd. Şti.,Rulman 6209,"5,78","170,00",ADET,USD,20.02.2025,opsiyon 15 gün
+DS-30223,RFQ70223,01,Uyd Yıldız Yapı A.Ş.,Rulman 6209,"6,06","170,00",ADET,USD,14.02.2025,
+DS-30223,RFQ70223,01,Uyd Ada Yapı Ltd. Şti.,Rulman 6209,"5,70","170,00",ADET,USD,18.02.2025,
+DS-30224,RFQ70224,01,Uyd Tepe Makina Tic. A.Ş.,Conta Seti 15,"4,81","84,00",SET,USD,27.10.2024,
+DS-30224,RFQ70224,01,Uyd Deniz Teknik Tic. A.Ş.,Conta Seti 15,"6,58","84,00",SET,USD,27.10.2024,
+DS-30225,RFQ70225,02,Uyd Yıldız Yapı A.Ş.,Rulman 6226,"244,27","102,00",ADET,USD,15.01.2025,
+DS-30225,RFQ70225,01,Uyd Ilgaz Plastik A.Ş.,Rulman 6226,"213,82","102,00",ADET,USD,20.01.2025,
+DS-30225,RFQ70225,02,Uyd Akın Ambalaj A.Ş.,Rulman 6226,"261,97","102,00",ADET,USD,18.01.2025,
+DS-30225,RFQ70225,01,Uyd Ilgaz Hırdavat Ltd. Şti.,Rulman 6226,"244,27","102,00",ADET,USD,15.01.2025,
+DS-30226,RFQ70226,02,Uyd Sefa Elektrik Tic. A.Ş.,Cıvata M2x40,"31,81","265,00",ADET,TRY,27.05.2025,opsiyon 15 gün
+DS-30226,RFQ70226,01,Uyd Toprak Hırdavat Tic. A.Ş.,Cıvata M2x40,"29,82","265,00",ADET,TRY,22.05.2025,nakliye dahil
+DS-30226,RFQ70226,02,Uyd Karan Yapı A.Ş.,Cıvata M2x40,"23,77","265,00",ADET,TRY,23.05.2025,
+DS-30227,RFQ70227,02,Uyd Pınar Plastik San. ve Tic. Ltd. Şti.,Conta Seti 12,"20,52","21,00",SET,USD,21.05.2025,nakliye dahil
+DS-30227,RFQ70227,02,Uyd Bulut Makina A.Ş.,Conta Seti 12,"21,53","21,00",SET,USD,25.05.2025,nakliye dahil
+DS-30227,RFQ70227,01,Uyd Ilgaz Makina Ltd. Şti.,Conta Seti 12,"17,48","21,00",SET,USD,20.05.2025,
+DS-30227,RFQ70227,01,Uyd Tepe Hırdavat A.Ş.,Conta Seti 12,"17,35","21,00",SET,USD,23.05.2025,
+DS-30228,RFQ70228,01,Uyd Toprak Makina Tic. A.Ş.,Rulman 6212,"66,92","143,00",ADET,TRY,06.07.2025,
+DS-30228,RFQ70228,01,Uyd Deniz Kimya A.Ş.,Rulman 6212,"68,06","143,00",ADET,TRY,12.07.2025,opsiyon 15 gün
+DS-30228,RFQ70228,02,Uyd Tepe Makina Tic. A.Ş.,Rulman 6212,"66,74","143,00",ADET,TRY,06.07.2025,nakliye dahil
+DS-30228,RFQ70228,01,Uyd Ilgaz Plastik A.Ş.,Rulman 6212,"77,01","143,00",ADET,TRY,05.07.2025,
+DS-30229,RFQ70229,01,Uyd Yıldız Yapı A.Ş.,"Kablo 3x2,5 mm","34,82","197,00",M,USD,12.01.2025,opsiyon 15 gün
+DS-30229,RFQ70229,01,Uyd Çınar Yapı Tic. A.Ş.,"Kablo 3x2,5 mm","42,38","197,00",M,USD,11.01.2025,nakliye dahil
+DS-30229,RFQ70229,01,Uyd Akın Ambalaj San. ve Tic. Ltd. Şti.,"Kablo 3x2,5 mm","39,91","197,00",M,USD,07.01.2025,
+DS-30230,RFQ70230,01,Uyd Ormanlı Teknik Ltd. Şti.,Cıvata M8x40,"10,50","57,00",ADET,TRY,21.02.2025,nakliye dahil
+DS-30230,RFQ70230,02,Uyd Deniz Elektrik Tic. A.Ş.,Cıvata M8x40,"11,48","57,00",ADET,TRY,14.02.2025,opsiyon 15 gün

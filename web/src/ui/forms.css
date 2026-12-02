@@ -1,0 +1,1958 @@
+/*
+ * Denk UI — form, adım, diyalog, bölüm gezinmesi, bırakma alanı, giriş kalıbı, düz tablo.
+ * Kaynak: ds-bilesenler (mesaj3) + giris-sifre-kapisi / ayarlar / iceri-aktar (mesaj2-3). Yalnız belirteç.
+ */
+
+/* ── Form ─────────────────────────────────────────────────────────── */
+.dui-field {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 12px;
+  min-width: 0;
+}
+.dui-field__label-wrap {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.dui-field__label {
+  font-size: var(--dui-type-body);
+  font-weight: 600;
+  color: var(--dui-color-text);
+}
+/* Etiket satırının sağı: satır 1'i etiket sarmalayıcısıyla (etiket + denetim) paylaşır. align-self: start olmazsa
+   kutu satır boyunca uzar ve denetimin sağındaki düğmeyi (ör. şifre göster) örtüp tıklamayı yutar (Tur 16A). */
+.dui-field__aside {
+  grid-column: 2;
+  grid-row: 1;
+  font-size: var(--dui-type-small);
+  justify-self: end;
+  align-self: start;
+  line-height: 1.5;
+}
+.dui-field__hint,
+.dui-field__error {
+  grid-column: 1 / -1;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+.dui-field__error {
+  color: var(--dui-color-danger);
+}
+.dui-textinput,
+.dui-textarea,
+.dui-select select,
+.dui-ssel__trigger {
+  font: inherit;
+  font-size: var(--dui-type-body);
+  width: 100%;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--dui-color-line);
+  border-radius: var(--dui-radius-m);
+  background: var(--dui-color-surface);
+  color: var(--dui-color-text);
+  min-width: 0;
+}
+.dui-textarea {
+  padding: 10px 12px;
+  min-height: 120px;
+  resize: vertical;
+  font-family: var(--dui-font-num);
+  font-size: var(--dui-type-num);
+}
+.dui-textinput:focus,
+.dui-textarea:focus,
+.dui-select select:focus,
+.dui-ssel__trigger:focus-visible {
+  outline: 3px solid var(--dui-color-accent-ring);
+  border-color: var(--dui-color-accent);
+}
+/* yerinde düzenleme: görünümde metin gibi durur (üzerine gelince ince alt çizgi), düzenlemede aynı yazı boyutunda kutu */
+.dui-inlineedit {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-bottom: 1px dashed transparent;
+  /* iç odak halkası (-2px; kapsayıcı dış halkayı kırpar) harfin üstüne binmesin diye yatay iç boşluk */
+  padding: 0 4px;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: text;
+  vertical-align: bottom;
+}
+.dui-inlineedit:hover {
+  border-bottom-color: var(--dui-color-line);
+}
+.dui-inlineedit:focus-visible {
+  outline-offset: -2px;
+}
+.dui-inlineedit__input {
+  font: inherit;
+  color: var(--dui-color-text);
+  width: 32ch;
+  max-width: 100%;
+  min-width: 0;
+  height: 28px;
+  padding: 0 6px;
+  border: 1px solid var(--dui-color-accent);
+  border-radius: var(--dui-radius-s);
+  background: var(--dui-color-surface);
+  box-sizing: border-box;
+}
+.dui-inlineedit__input:focus {
+  outline: none;
+  box-shadow: inset 0 0 0 1px var(--dui-color-accent);
+}
+.dui-inlineedit__input[aria-invalid='true'] {
+  border-color: var(--dui-color-danger);
+  box-shadow: inset 0 0 0 1px var(--dui-color-danger);
+}
+.dui-textinput:disabled,
+.dui-textinput[readonly] {
+  background: var(--dui-color-sunken);
+}
+.dui-select {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  width: 100%;
+}
+.dui-select select,
+.dui-ssel__trigger {
+  appearance: none;
+  min-height: var(--dui-hit-min);
+  padding-right: 30px;
+  cursor: pointer;
+}
+.dui-select--dashed select,
+.dui-select--dashed .dui-ssel__trigger {
+  border-style: dashed;
+  color: var(--dui-color-text-3);
+}
+.dui-select__caret {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+  color: var(--dui-color-text-3);
+}
+.dui-check {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: var(--dui-type-body);
+  cursor: pointer;
+  min-height: 24px;
+}
+.dui-check input {
+  margin: 3px 0 0;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--dui-color-accent);
+  flex: none;
+}
+.dui-check__text {
+  display: grid;
+  gap: 2px;
+}
+.dui-check__hint {
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-rules {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 16px;
+}
+.dui-rules__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-2);
+}
+.dui-rules__item--ok {
+  color: var(--dui-color-positive);
+}
+.dui-form {
+  display: grid;
+  gap: 16px;
+}
+.dui-form-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+}
+.dui-form-row > .dui-field {
+  flex: 1 1 180px;
+}
+
+/* ── Adımlar ──────────────────────────────────────────────────────── */
+.dui-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+/* Adım genişliği İÇERİKTEN başlar (nokta + ad), fazla yer yalnız bağlantı çizgisine gider. Eskiden `flex: 1 1 0;
+   min-width: 0` her adıma EŞİT pay veriyordu: uzun ad ("Sütunları eşle") payını aşıp sonraki adımın noktasına
+   biniyordu (Tur 11 F1–F5, dar araç çubuğu). Adım adı hiçbir genişlikte kısalmaz ve binmez. */
+.dui-steps__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 0 auto;
+  font-size: var(--dui-type-body);
+  color: var(--dui-color-text-3);
+}
+.dui-steps__item:not(:last-child)::after {
+  content: '';
+  flex: 1 0 16px; /* bağlantı çizgisi içerik genişliğinde de görünür (en az 16 px) */
+  border-top: 1px dashed var(--dui-color-line);
+  margin-left: 4px;
+}
+.dui-steps__item--done:not(:last-child)::after {
+  border-top: 2px solid var(--dui-color-positive);
+}
+.dui-steps__item:last-child {
+  flex: 0 0 auto;
+}
+.dui-steps__dot {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--dui-color-line);
+  font-family: var(--dui-font-num);
+  font-size: 12px;
+  flex: none;
+}
+.dui-steps__item--on {
+  color: var(--dui-color-text);
+  font-weight: 600;
+}
+.dui-steps__item--on .dui-steps__dot {
+  background: var(--dui-color-text);
+  border-color: var(--dui-color-text);
+  color: var(--dui-color-surface);
+}
+.dui-steps__item--done .dui-steps__dot {
+  background: var(--dui-color-positive);
+  border-color: var(--dui-color-positive);
+  color: var(--dui-color-on-accent);
+}
+.dui-steps__label {
+  white-space: nowrap;
+}
+/* Dar ekran (telefon): 5 adımın adları yan yana sığmaz (390'da 208 px yatay taşma, Tur 18E6). Yalnız GEÇERLİ adımın
+   adı görünür; diğer adlar ekran okuyucuda kalır (.dui-sr ile aynı gizleme). Yine sığmazsa satır kırılır — çubuk
+   hiçbir genişlikte sayfayı yatay taşırmaz. */
+@media (max-width: 599px) {
+  .dui-steps {
+    flex-wrap: wrap;
+    row-gap: 8px;
+    min-width: 0;
+  }
+  .dui-steps__item {
+    flex: 1 0 auto;
+    gap: 4px;
+  }
+  .dui-steps__item:not(.dui-steps__item--on) .dui-steps__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    border: 0;
+  }
+}
+
+/* ── Zaman çizelgesi (m9 süreç) ───────────────────────────────────── */
+.dui-timeline {
+  list-style: none;
+  margin: 0;
+  /* Tur 38: yan yana sığmayan boşluk etiketi üst şeride çıkar; her şerit 18 px üst pay */
+  padding: calc(22px + var(--dui-timeline-seritler, 0) * 18px) 0 0;
+  display: grid;
+  grid-template-columns: repeat(var(--dui-timeline-n, 4), minmax(0, 1fr));
+}
+.dui-timeline__step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding-right: 6px;
+}
+.dui-timeline__step:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: 22px;
+  right: 0;
+  border-top: 2px solid var(--dui-color-line);
+}
+.dui-timeline__dot {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  box-sizing: border-box;
+  border: 2px solid var(--dui-color-text);
+  background: var(--dui-color-surface);
+  color: var(--dui-color-text-3);
+  margin-bottom: 6px;
+}
+.dui-timeline__step--done .dui-timeline__dot {
+  background: var(--dui-color-text);
+  box-shadow: inset 0 0 0 3px var(--dui-color-surface);
+}
+.dui-timeline__step--partial .dui-timeline__dot {
+  background: linear-gradient(90deg, var(--dui-color-text) 50%, var(--dui-color-surface) 50%);
+  box-shadow: inset 0 0 0 3px var(--dui-color-surface);
+}
+.dui-timeline__step--none .dui-timeline__dot {
+  border: 1px solid var(--dui-color-text-3);
+  background: var(--dui-hatch-bg);
+}
+.dui-timeline__step--placeholder .dui-timeline__dot {
+  border: 2px dashed var(--dui-color-warning);
+}
+.dui-timeline__step--locked .dui-timeline__dot {
+  border: 1px dashed var(--dui-color-text-3);
+}
+.dui-timeline__gap {
+  position: absolute;
+  top: calc(-20px - var(--dui-timeline-serit, 0) * 18px);
+  left: 11px;
+  width: 100%;
+  text-align: center;
+  font-size: 12px;
+  color: var(--dui-color-text-2);
+  white-space: nowrap;
+}
+.dui-timeline__gap--uyari,
+.dui-text--uyari {
+  color: var(--dui-color-warning);
+  font-weight: 600;
+}
+.dui-timeline__label {
+  font-weight: 600;
+  color: var(--dui-color-text);
+  overflow-wrap: anywhere;
+}
+.dui-timeline__step--locked .dui-timeline__label {
+  color: var(--dui-color-text-3);
+}
+.dui-timeline__value {
+  font-size: 13px;
+  color: var(--dui-color-text-2);
+  /* Tur 38: tarih kendi sütununda kırılır (çağıranın <wbr> noktasından), komşu sütuna taşmaz */
+  overflow-wrap: anywhere;
+}
+.dui-timeline__note {
+  font-size: 12px;
+  color: var(--dui-color-text-3);
+  overflow-wrap: anywhere;
+}
+.dui-timeline__step--placeholder .dui-timeline__note {
+  color: var(--dui-color-warning);
+}
+@media (max-width: 599px) {
+  .dui-timeline {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 0;
+    row-gap: 12px;
+  }
+  .dui-timeline__step {
+    display: grid;
+    grid-template-columns: 22px minmax(0, 1fr) auto;
+    column-gap: 10px;
+    align-items: start;
+    padding: 0;
+  }
+  .dui-timeline__step:not(:last-child)::before {
+    top: 22px;
+    bottom: -12px;
+    left: 10px;
+    right: auto;
+    border-top: 0;
+    border-left: 2px solid var(--dui-color-line);
+  }
+  .dui-timeline__dot {
+    grid-row: 1 / span 3;
+    margin: 0;
+  }
+  .dui-timeline__label,
+  .dui-timeline__value,
+  .dui-timeline__note {
+    grid-column: 2;
+  }
+  .dui-timeline__gap {
+    position: static;
+    grid-column: 3;
+    grid-row: 1;
+    width: auto;
+    text-align: end;
+  }
+  .dui-timeline__gap::before {
+    content: '↓ ';
+  }
+}
+
+/* ── Diyalog ──────────────────────────────────────────────────────── */
+.dui-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: color-mix(in srgb, var(--dui-color-text) 30%, transparent);
+}
+/* Tur 85: başlık ve eylem satırı her pencerede sabit, yalnız gövde kayar (eskiden pencerenin tamamı kayıyordu; alt satırdaki
+   düğme kaydırmanın sonunda, görünüm dışında kalıyordu) */
+.dui-dialog {
+  width: min(560px, 100%);
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow: hidden;
+  background: var(--dui-color-surface);
+  border: 1px solid var(--dui-color-line);
+  border-radius: var(--dui-radius-xl);
+  box-shadow: 0 16px 48px var(--dui-color-shadow);
+  display: flex;
+  flex-direction: column;
+}
+.dui-dialog__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 24px 8px;
+  flex: none;
+}
+.dui-dialog__head .dui-dialog__kapat {
+  display: none;
+  flex: none;
+}
+@media (max-width: 767px), (hover: none), (pointer: coarse) {
+  .dui-dialog__esc {
+    display: none;
+  }
+  .dui-dialog__head .dui-dialog__kapat {
+    display: inline-flex;
+    min-width: var(--dui-hit-touch);
+    min-height: var(--dui-hit-touch);
+  }
+}
+.dui-dialog__icon {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--dui-color-sunken);
+  flex: none;
+}
+.dui-dialog__titles {
+  display: grid;
+  gap: 4px;
+  flex: 1;
+}
+.dui-dialog__title {
+  margin: 0;
+  font-size: var(--dui-type-section);
+  font-weight: 600;
+}
+.dui-dialog__sub {
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-dialog__body {
+  display: grid;
+  gap: 10px;
+  padding: 8px 24px 16px;
+  font-size: var(--dui-type-body);
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+}
+.dui-dialog__point {
+  display: flex;
+  gap: 10px;
+  margin: 0;
+}
+.dui-dialog__point > .dui-icon {
+  flex: none;
+  margin-top: 2px;
+}
+.dui-dialog__point--uyari > .dui-icon {
+  color: var(--dui-color-warning);
+}
+.dui-dialog__point--iyi > .dui-icon {
+  color: var(--dui-color-positive);
+}
+.dui-dialog__foot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  border-top: 1px solid var(--dui-color-line);
+  background: var(--dui-color-sunken);
+  flex: none;
+}
+.dui-dialog__note {
+  flex: 1;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-dialog__actions {
+  display: inline-flex;
+  gap: 8px;
+  margin-left: auto;
+}
+/* Tur 63-H (Mesaj 41 B): iki bölmeli onay — sol form, sağ önce → sonra (gövdenin iki çocuğu); telefonda alt sayfa */
+.dui-dialog--iki {
+  width: min(900px, 100%);
+}
+.dui-dialog--iki > .dui-dialog__body {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.dui-dialog--iki > .dui-dialog__body > :nth-child(2) {
+  padding: 12px;
+  border-radius: var(--dui-radius-m);
+  background: var(--dui-color-sunken);
+}
+@media (max-width: 767px) {
+  .dui-dialog-backdrop--alt {
+    place-items: end stretch;
+    padding: 0;
+  }
+  /* alt sayfa: başlık ve eylemler sabit, yalnız gövde kayar (geniş pencere `.dui-modal` deseni) — düğmeler kaydırmanın
+     sonunda kalmaz */
+  .dui-dialog--alt {
+    width: 100%;
+    max-height: 92vh;
+    max-height: 92dvh;
+    overflow: hidden;
+    border-radius: var(--dui-radius-xl) var(--dui-radius-xl) 0 0;
+  }
+  /* Tur 85: uzun not düğmeleri sıkıştırmaz; sığmazsa üstte tam satır, düğmeler altında */
+  .dui-dialog--alt .dui-dialog__note {
+    flex: 1 1 12rem;
+  }
+  /* Tur 85: telefondaki seçim çipinde seçili değer kısılıp kaybolmaz (etiket tek başına kalıyordu) */
+  .dui-chip.dui-seg-secim > select {
+    flex: 1 1 auto;
+    min-width: 4.5em;
+  }
+  .dui-chip.dui-seg-secim > .dui-chip__label {
+    flex: none;
+  }
+  .dui-dialog--alt > .dui-dialog__head {
+    flex: none;
+  }
+  .dui-dialog--alt > .dui-dialog__body {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    padding: 8px 16px 16px;
+  }
+  .dui-dialog--iki > .dui-dialog__body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dui-dialog--alt > .dui-dialog__foot {
+    flex: none;
+    flex-wrap: wrap;
+    padding: 12px 16px;
+  }
+  .dui-dialog--alt .dui-dialog__actions .dui-btn {
+    min-height: 44px;
+  }
+}
+.dui-choice__opt:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+/* ── Bölüm gezinmesi ──────────────────────────────────────────────── */
+.dui-sidenav-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.dui-sidenav {
+  display: grid;
+  gap: 16px;
+  position: sticky;
+  top: 12px;
+}
+.dui-sidenav__title {
+  margin: 0;
+  font-size: var(--dui-type-title);
+  font-weight: 600;
+}
+.dui-sidenav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+.dui-sidenav__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-left-width: 3px;
+  border-radius: var(--dui-radius-l);
+  background: none;
+  color: var(--dui-color-text-2);
+  font: inherit;
+  font-size: var(--dui-type-body);
+  text-align: left;
+  cursor: pointer;
+}
+.dui-sidenav__item:hover {
+  background: var(--dui-color-sunken);
+}
+.dui-sidenav__item--on {
+  background: var(--dui-color-surface);
+  border-color: var(--dui-color-line);
+  border-left-color: var(--dui-color-accent);
+  color: var(--dui-color-text);
+  font-weight: 600;
+}
+.dui-sidenav__label {
+  flex: 1;
+}
+.dui-sidenav__count {
+  color: var(--dui-color-text-3);
+  font-weight: 400;
+}
+.dui-sidenav__note {
+  margin: 0;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+/* Yan panel (Tur 61-C, ekran kuralı "sayfa içinde kayan kutu YOK"): kendi içinde kaymaz ve yapışmaz — orta alanla
+   birlikte sayfada akar (yapışık + ekran boyu sınırlı panel kısa pencerede iç kaydırma kutusuna dönüşüyordu). */
+.dui-sidenav-layout__side {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  min-width: 0;
+}
+/* Tur 61-A3 (denetim Ş3): yan panel / ray ekrana sığıyorsa sayfaya yapışık (`useSigarsaYapis` sınıfı verir); sığmıyorsa
+   akar. Kendi içinde kaymaz; ızgara/flex hücresinde satır boyuna gerilmez (yoksa yapışacak yer kalmaz). */
+.dui-yapisik {
+  align-self: start;
+  min-width: 0;
+}
+@media screen {
+  .dui-yapisik--sigar {
+    position: sticky;
+    top: calc(var(--dui-sticky-top, 0px) + 12px);
+  }
+}
+/* Üç bölge (sol panel · orta · sağ panel): sol 48 px şeride daralabilir */
+.dui-sidenav-layout--uc {
+  grid-template-columns: 240px minmax(0, 1fr) 240px;
+  gap: 20px;
+}
+.dui-sidenav-layout--uc.dui-sidenav-layout--dar {
+  grid-template-columns: 48px minmax(0, 1fr) 240px;
+}
+.dui-sidenav-layout__side--dar {
+  justify-items: center;
+  padding-top: 4px;
+}
+.dui-sidenav-layout__toggle {
+  display: flex;
+  justify-content: flex-end;
+}
+/* orta bölgenin sonuç çubuğu: yapışık, orta ile birlikte kayar ama üstte kalır. Tur 49-T: yüksekliği jeton (36) — altındaki
+   tablonun yapışık başlığı çubuğun hemen altında durur (`--dui-tablo-ust` = kabuk + çubuk; sabit px yok), tek satır */
+.dui-sidenav-layout__bar {
+  position: sticky;
+  top: var(--dui-sticky-top, 0px);
+  z-index: 3;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  box-sizing: border-box;
+  height: var(--dui-findrow-h);
+  padding: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  background: var(--dui-color-bg);
+  border-bottom: 1px solid var(--dui-color-line);
+  font-size: var(--dui-type-small);
+}
+.dui-sidenav-layout__bar > * {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dui-sidenav-layout__main:has(> .dui-sidenav-layout__bar) {
+  --dui-tablo-ust: calc(var(--dui-sticky-top, 0px) + var(--dui-findrow-h));
+}
+.dui-sidenav-layout__main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+@media (max-width: 1023px) {
+  .dui-sidenav-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dui-sidenav-layout--uc,
+  .dui-sidenav-layout--uc.dui-sidenav-layout--dar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dui-sidenav,
+  .dui-sidenav-layout__side {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+  .dui-sidenav__list {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .dui-sidenav__item {
+    width: auto;
+  }
+}
+
+/* ── Bırakma alanı ────────────────────────────────────────────────── */
+.dui-drop {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 6px;
+  min-height: 160px;
+  padding: 24px;
+  border: 2px dashed var(--dui-color-accent);
+  border-radius: var(--dui-radius-l);
+  background: var(--dui-color-accent-soft);
+  text-align: center;
+}
+.dui-drop--over {
+  background: var(--dui-color-accent-tint);
+}
+/* Tur 18E3: dosya girdisi görünmez (.dui-sr) — klavyeyle odaklanınca halka bırakma alanının kendisinde görünür
+   (ürünün genel odak halkası, ui.css :focus-visible ile aynı belirteç; kesik kenar düz çizgiye döner). */
+.dui-drop:has(input:focus-visible) {
+  outline: 2px solid var(--dui-color-accent);
+  outline-offset: 2px;
+  border-style: solid;
+}
+.dui-drop--off {
+  opacity: 0.6;
+}
+.dui-drop__icon {
+  color: var(--dui-color-accent);
+  transform: rotate(180deg);
+}
+.dui-drop__title {
+  font-weight: 600;
+}
+.dui-drop__sub {
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-drop__pick {
+  cursor: pointer;
+}
+
+/* ── Giriş kalıbı ─────────────────────────────────────────────────── */
+.dui-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(360px, 1fr);
+  min-height: 100vh;
+  background: var(--dui-color-bg);
+}
+.dui-split__aside {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 24px;
+  padding: 56px 64px;
+}
+.dui-split__pitch {
+  align-self: center;
+  display: grid;
+  gap: 16px;
+  max-width: 560px;
+}
+.dui-split__sentence {
+  margin: 0;
+  font-size: 38px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+.dui-split__sub {
+  margin: 0;
+  font-size: var(--dui-type-md);
+  color: var(--dui-color-text-2);
+}
+.dui-split__foot {
+  margin: 0;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-split__main {
+  position: relative;
+  display: grid;
+  align-content: center;
+  padding: 48px 56px;
+  background: var(--dui-color-surface);
+  border-left: 1px solid var(--dui-color-line);
+}
+.dui-split__corner {
+  position: absolute;
+  right: 24px;
+  bottom: 16px;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-split__main > form {
+  display: grid;
+  gap: 16px;
+  width: min(380px, 100%);
+}
+@media (max-width: 1023px) {
+  .dui-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dui-split__aside {
+    padding: 24px;
+  }
+  .dui-split__sentence {
+    font-size: var(--dui-type-title);
+  }
+  .dui-split__main {
+    border-left: 0;
+    border-top: 1px solid var(--dui-color-line);
+    padding: 24px;
+  }
+  .dui-split__corner {
+    position: static;
+    justify-self: end;
+    margin-top: 16px;
+  }
+}
+.dui-gate {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: var(--dui-color-bg);
+}
+.dui-gate__bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: var(--dui-shell-h);
+  padding: 0 28px;
+  background: var(--dui-color-surface);
+  border-bottom: 1px solid var(--dui-color-line);
+}
+.dui-gate__end {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  font-size: var(--dui-type-small);
+}
+.dui-gate__body {
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+}
+.dui-gate__body > form {
+  display: grid;
+  gap: 16px;
+  width: min(560px, 100%);
+  padding: 28px 32px;
+  background: var(--dui-color-surface);
+  border: 1px solid var(--dui-color-line);
+  border-radius: var(--dui-radius-xl);
+  box-shadow: 0 12px 32px var(--dui-color-shadow);
+}
+/* ── Tur 94-C: karşılama ekranı (WelcomeScreen) + büyük seçim kartı (PickOption) ── */
+.dui-welcome {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) 32px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--dui-color-bg);
+}
+.dui-welcome--bar {
+  grid-template-rows: minmax(0, 1fr) 44px;
+}
+.dui-welcome__main {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  min-height: 0;
+}
+.dui-welcome__col {
+  display: grid;
+  gap: 20px;
+  width: min(1040px, 100%);
+}
+.dui-welcome__col > .dui-brand {
+  font-size: var(--dui-type-md);
+}
+.dui-welcome__title {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.25;
+  font-weight: 600;
+}
+.dui-welcome__col > form {
+  display: grid;
+  gap: 20px;
+  padding: 28px 32px;
+  background: var(--dui-color-surface);
+  border: 1px solid var(--dui-color-line);
+  border-radius: var(--dui-radius-xl);
+  box-shadow: 0 12px 32px var(--dui-color-shadow);
+}
+.dui-welcome__fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 24px;
+}
+.dui-welcome__foot {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 0 16px;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-welcome--bar .dui-welcome__foot {
+  background: var(--dui-color-surface);
+  border-top: 1px solid var(--dui-color-line);
+}
+.dui-welcome__center {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  color: var(--dui-color-text-2);
+}
+.dui-welcome__center code {
+  padding: 3px 10px;
+  font-family: var(--dui-font-num);
+  font-size: var(--dui-type-num);
+  color: var(--dui-color-text);
+  background: var(--dui-color-sunken);
+  border-radius: var(--dui-radius-s);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dui-welcome__center .dui-btn {
+  min-height: 28px;
+  height: 28px;
+  padding-inline: 10px;
+}
+.dui-welcome__corner {
+  justify-self: end;
+}
+.dui-pick {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.dui-pick__legend {
+  padding: 0;
+  margin: 0 0 12px;
+  font-size: var(--dui-type-section);
+  font-weight: 600;
+}
+.dui-pick__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.dui-pick__opt {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas: 'icon title radio' 'preview preview preview';
+  align-items: center;
+  gap: 12px 10px;
+  padding: 16px 18px;
+  background: var(--dui-color-surface);
+  border: 1px solid var(--dui-color-line);
+  border-radius: var(--dui-radius-xl);
+  cursor: pointer;
+}
+.dui-pick__opt--on {
+  background: color-mix(in srgb, var(--dui-color-accent) 9%, var(--dui-color-surface));
+  border-color: var(--dui-color-accent);
+  box-shadow: 0 0 0 1px var(--dui-color-accent);
+}
+.dui-pick__icon {
+  grid-area: icon;
+  display: inline-flex;
+  color: var(--dui-color-text-2);
+}
+.dui-pick__opt--on .dui-pick__icon {
+  color: var(--dui-color-accent);
+}
+.dui-pick__title {
+  grid-area: title;
+  font-size: var(--dui-type-section);
+  font-weight: 600;
+}
+.dui-pick__radio {
+  grid-area: radio;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--dui-color-accent);
+}
+.dui-pick__preview {
+  grid-area: preview;
+  height: 120px;
+  box-sizing: border-box;
+  background: var(--dui-color-surface);
+  border: 1px solid var(--dui-color-line);
+  border-radius: var(--dui-radius-l);
+  overflow: hidden;
+}
+/* önizleme süsleri: kutucuklar + çubuklar · başlıklı mini tablo (yalnız görsel; içerik çağırandan) */
+.dui-pick__kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 32px 1fr;
+  gap: 8px;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+}
+.dui-pick__kpi {
+  display: grid;
+  align-content: center;
+  gap: 5px;
+  padding: 0 8px;
+  background: var(--dui-color-sunken);
+  border-radius: var(--dui-radius-s);
+}
+.dui-pick__kpi::before,
+.dui-pick__kpi::after {
+  content: '';
+  height: 4px;
+  width: 55%;
+  background: var(--dui-color-ribbon);
+  border-radius: 2px;
+}
+.dui-pick__kpi::after {
+  height: 8px;
+  width: 72%;
+  background: var(--dui-color-text);
+}
+.dui-pick__kpi:nth-child(2)::before { width: 45%; }
+.dui-pick__kpi:nth-child(2)::after { width: 60%; }
+.dui-pick__kpi:nth-child(3)::before { width: 62%; }
+.dui-pick__kpi:nth-child(3)::after { width: 50%; background: var(--dui-color-warning); }
+.dui-pick__bars {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 100%;
+  fill: var(--dui-color-ribbon);
+}
+.dui-pick__bars .dui-pick__bar--on {
+  fill: var(--dui-color-accent);
+}
+.dui-pick__table {
+  display: grid;
+  grid-template-rows: 28px repeat(3, 1fr);
+  height: 100%;
+}
+.dui-pick__tr {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1fr;
+  align-items: center;
+  border-bottom: 1px solid var(--dui-color-sunken);
+}
+.dui-pick__tr:last-child {
+  border-bottom: 0;
+}
+.dui-pick__th {
+  background: var(--dui-color-sunken);
+  border-bottom-color: var(--dui-color-line);
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-pick__th > span {
+  padding: 0 10px;
+}
+.dui-pick__th > span:last-child {
+  text-align: right;
+}
+.dui-pick__tr:not(.dui-pick__th) > span {
+  margin: 0 10px;
+  height: 6px;
+  width: 60%;
+  background: var(--dui-color-line);
+  border-radius: 2px;
+}
+.dui-pick__tr:not(.dui-pick__th) > span:nth-child(2) { width: 75%; }
+.dui-pick__tr:not(.dui-pick__th) > span:last-child { justify-self: end; width: 50%; }
+@media screen and (max-width: 767px) {
+  .dui-welcome {
+    grid-template-rows: minmax(0, 1fr) 36px;
+    background: var(--dui-color-surface);
+  }
+  .dui-welcome--bar {
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+  .dui-welcome__main {
+    place-items: start stretch;
+    padding: 16px 16px 8px;
+  }
+  .dui-welcome__col {
+    gap: 16px;
+  }
+  .dui-welcome__title {
+    font-size: 20px;
+    line-height: 1.3;
+  }
+  .dui-welcome__col > form {
+    gap: 16px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .dui-welcome__fields {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .dui-welcome__col input:not([type='radio']) {
+    min-height: 44px;
+    font-size: var(--dui-type-md);
+  }
+  .dui-welcome__col .dui-input .dui-btn {
+    width: 42px;
+    height: 42px;
+  }
+  .dui-welcome__col > form > .dui-btn--primary {
+    min-height: 48px;
+  }
+  .dui-welcome__foot {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 0 10px 4px;
+  }
+  .dui-welcome__foot > span:first-child {
+    display: none;
+  }
+  .dui-welcome--bar .dui-welcome__foot {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+    padding: 8px 12px;
+  }
+  .dui-welcome--bar .dui-welcome__corner {
+    justify-self: end;
+  }
+  .dui-welcome__center {
+    gap: 8px;
+  }
+  .dui-welcome__center > span:not(.dui-icon) {
+    display: none;
+  }
+  .dui-pick__legend {
+    margin-bottom: 10px;
+    font-size: var(--dui-type-md);
+  }
+  .dui-pick__grid {
+    gap: 12px;
+  }
+  .dui-pick__opt {
+    grid-template-columns: 1fr auto;
+    grid-template-areas: 'icon radio' 'title title' 'preview preview';
+    align-content: start;
+    gap: 8px;
+    padding: 12px 14px;
+  }
+  .dui-pick__title {
+    font-size: var(--dui-type-md);
+    line-height: 1.3;
+  }
+  .dui-pick__radio {
+    width: 22px;
+    height: 22px;
+  }
+  .dui-pick__preview {
+    height: 64px;
+    border-radius: var(--dui-radius-m);
+  }
+  .dui-pick__kpis {
+    grid-template-rows: 1fr;
+    padding: 6px;
+  }
+  .dui-pick__kpi {
+    display: none;
+  }
+  .dui-pick__table {
+    grid-template-rows: 16px repeat(3, 1fr);
+  }
+  .dui-pick__th > span {
+    visibility: hidden;
+  }
+  .dui-pick__tr:not(.dui-pick__th) > span {
+    margin: 0 6px;
+    height: 5px;
+  }
+}
+.dui-form-title {
+  margin: 0;
+  font-size: var(--dui-type-title);
+  font-weight: 600;
+}
+.dui-form-sub {
+  margin: 0;
+  font-size: var(--dui-type-body);
+  color: var(--dui-color-text-2);
+}
+.dui-btn--block {
+  width: 100%;
+  justify-content: center;
+  height: 44px;
+}
+
+/* ── Düz tablo (az satırlı, satır içi denetimli tablolar; sanal değil) ─ */
+.dui-ptable-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--dui-color-line);
+  border-radius: var(--dui-radius-l);
+  background: var(--dui-color-surface);
+}
+.dui-ptable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--dui-type-body);
+}
+.dui-ptable th {
+  position: sticky;
+  top: 0;
+  text-align: left;
+  font-weight: 500;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+  background: var(--dui-color-sunken);
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--dui-color-line);
+  white-space: nowrap;
+}
+.dui-ptable td {
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--dui-color-line);
+  vertical-align: middle;
+}
+.dui-ptable tr:last-child td {
+  border-bottom: 0;
+}
+.dui-ptable td.dui-ptable__end,
+.dui-ptable th.dui-ptable__end {
+  text-align: right;
+}
+.dui-ptable td.dui-ptable__orta,
+.dui-ptable th.dui-ptable__orta {
+  text-align: center;
+}
+.dui-ptable__group td {
+  background: var(--dui-color-surface);
+  font-weight: 600;
+  padding-top: 14px;
+}
+.dui-ptable tr[aria-selected='true'] td,
+.dui-ptable__row--warn td {
+  background: var(--dui-color-accent-soft);
+}
+.dui-ptable__row--warn td:first-child {
+  box-shadow: inset 3px 0 0 var(--dui-color-warning);
+}
+.dui-ptable__row--click {
+  cursor: pointer;
+}
+.dui-ptable__row--click:hover td {
+  background: var(--dui-color-sunken);
+}
+/* Düz tablo — sayfa (sheet) görünümü: sabit başlık + sabit ilk sütun, iki yönde kayar, sütun vurgusu/solukluğu.
+   Bağlı bir listeyle (ör. eşleme satırı) ortak vurgu `data-vurgu`, ikincil sütun `data-soluk` ile işaretlenir. */
+/* Tur 61-C: önizleme kabı dikeyde kaymaz (örnek satırlar sayfada akar). Tur 61-A3 (denetim Ş1): başlık SAYFAYA göre
+   yapışık — kap yatayda taşmıyorsa `overflow-x: clip` (kaydıran değil, sticky sayfaya bağlanır); taşıyorsa (`--tasar`,
+   SheetGrid ölçer) yalnız yatay kayar ve başlık `--dui-tasar-dy` ile tutulur (gruplu tablonun ortak kancası). */
+.dui-ptable-wrap--sheet {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+@media screen {
+  .dui-ptable-wrap--sheet:not(.dui-ptable-wrap--tasar) {
+    overflow-x: clip;
+    overflow-y: visible;
+  }
+  .dui-ptable-wrap--sheet {
+    scroll-margin-top: var(--dui-tablo-ust, var(--dui-sticky-top, 0px));
+  }
+  /* Tur 72 (karar: "kendi içinde kaysın, dibi sayfanın tabanına otursun"): ızgara kendi kutusunda iki yönde kayar; boy =
+     ekranın yapışık şerit altı (SheetGrid ölçer). Yatay çubuk kutunun dibinde — ekranda. Başlıklar KUTUYA yapışır. */
+  .dui-ptable-wrap--sheet.dui-sheetgrid--kutu,
+  .dui-ptable-wrap--sheet.dui-sheetgrid--kutu:not(.dui-ptable-wrap--tasar) {
+    overflow: auto;
+    max-height: var(--dui-sheetgrid-h, 70vh);
+  }
+}
+.dui-ptable--sheet {
+  width: max-content;
+  min-width: 100%;
+}
+.dui-ptable--sheet th,
+.dui-ptable--sheet td {
+  padding: 6px 10px;
+  white-space: nowrap;
+}
+.dui-ptable--sheet th:first-child,
+.dui-ptable--sheet td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--dui-color-surface);
+  border-right: 1px solid var(--dui-color-line);
+}
+.dui-ptable--sheet th:first-child {
+  z-index: 2;
+  background: var(--dui-color-sunken);
+}
+.dui-ptable--sheet [data-soluk='true'] {
+  color: var(--dui-color-text-3);
+}
+.dui-ptable--sheet td[data-vurgu='true'],
+.dui-ptable--sheet th[data-vurgu='true'] {
+  background: var(--dui-color-accent-soft);
+}
+/* Tur 75 (karar: "seçili sütun yeşil olduğunda sütun başlığı gene üstüne biniyor"): yumuşak vurgu yarı saydam; yapışık
+   başlık hücresinde altından kayan satırlar görünüyordu. Başlıkta vurgu, hücrenin kendi opak zemininin ÜSTÜNE boyanır. */
+.dui-ptable--sheet thead th[data-vurgu='true'] {
+  background: linear-gradient(var(--dui-color-accent-soft), var(--dui-color-accent-soft)), var(--dui-color-sunken);
+}
+.dui-ptable--sheet thead td[data-vurgu='true'] {
+  background: linear-gradient(var(--dui-color-accent-soft), var(--dui-color-accent-soft)), var(--dui-color-surface);
+}
+.dui-ptable--sheet th[data-vurgu='true'] {
+  box-shadow: inset 0 -2px 0 var(--dui-color-accent);
+}
+.dui-ptable__colbtn {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.dui-ptable__colbtn:focus-visible {
+  outline: 2px solid var(--dui-color-accent);
+  outline-offset: 2px;
+}
+.dui-ptable__sub {
+  display: block;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+
+/* ── Sayfa yerleşimleri ───────────────────────────────────────────── */
+.dui-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+/* araç çubuğunda seçim kutusu içeriği kadar (etiket kutunun içinde: "Sıralama: …"); tam genişliğe yayılmaz */
+.dui-toolbar > .dui-select {
+  width: auto;
+}
+.dui-toolbar__end {
+  margin-left: auto;
+  display: inline-flex;
+  gap: 8px;
+}
+/* Tur 83 (telefon ölçümü, kök neden 4: sığmayan düğme alt satıra tek başına iniyordu): yalnız düğmeden oluşan araç çubuğu ve
+   sayfa başı eylemlerinde düğmeler telefonda bulundukları satırı paylaşarak doldurur — alt satıra inen düğme yarım satırda
+   yetim kalmaz, satırlar hizalı. Seçim kutusu/arama/metin içeren çubuğa dokunulmaz. */
+@media (max-width: 767px) {
+  .dui-toolbar:has(> .dui-btn + .dui-btn):not(:has(> :not(.dui-btn))) > .dui-btn,
+  .dui-pagehead__actions:has(> .dui-btn + .dui-btn):not(:has(> :not(.dui-btn))) > .dui-btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+}
+.dui-main-side {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 1279px) {
+  .dui-main-side {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.dui-sechead {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.dui-sechead__title {
+  margin: 0;
+  font-size: var(--dui-type-section);
+  font-weight: 600;
+}
+.dui-sechead__sub {
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-sechead__end {
+  margin-left: auto;
+  display: inline-flex;
+  gap: 8px;
+}
+.dui-mono-box {
+  font-family: var(--dui-font-num);
+  font-size: var(--dui-type-num);
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--dui-color-text-2);
+}
+fieldset.dui-stack {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+fieldset.dui-stack > legend {
+  padding: 0;
+  margin-bottom: 4px;
+}
+.dui-field .dui-select select,
+.dui-field .dui-ssel__trigger {
+  min-height: 40px;
+}
+/* seçili kart (tek seçimli kart grubu) */
+.dui-card--on {
+  border-color: var(--dui-color-accent);
+  box-shadow: inset 0 0 0 1px var(--dui-color-accent);
+}
+
+/* Seçim kartları (ChoiceGrid) — mesaj7 rapor-olusturucu-r2 "Grafik": iki sütun, seçili kart vurgu kenarı */
+.dui-choice {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.dui-choice__opt {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 8px;
+  border: 1px solid var(--dui-color-line);
+  border-radius: var(--dui-radius-m);
+  background: none;
+  color: var(--dui-color-text-2);
+  font: inherit;
+  font-size: var(--dui-type-small);
+  text-align: left;
+  cursor: pointer;
+}
+.dui-choice__opt--on {
+  border-color: var(--dui-color-accent);
+  color: var(--dui-color-accent);
+}
+.dui-choice__opt:focus-visible {
+  outline: 2px solid var(--dui-color-accent);
+  outline-offset: 1px;
+}
+.dui-choice__label {
+  font-weight: 500;
+  color: var(--dui-color-text);
+}
+.dui-choice__hint {
+  color: var(--dui-color-text-3);
+}
+
+/* Aramalı seçici (SearchSelect): tetikleyici .dui-select kutusunu, panel .dui-pop__panel'i paylaşır — yalnız düzen */
+.dui-ssel__trigger {
+  display: flex;
+  align-items: center;
+  text-align: left;
+}
+.dui-ssel__trigger:disabled {
+  cursor: default;
+  background: var(--dui-color-sunken);
+}
+.dui-ssel__value {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+.dui-ssel__panel {
+  padding: 8px;
+  gap: 6px;
+  z-index: 40;
+}
+.dui-ssel__search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.dui-ssel__search > svg {
+  position: absolute;
+  left: 10px;
+  color: var(--dui-color-text-3);
+  pointer-events: none;
+}
+.dui-ssel__search .dui-textinput {
+  padding-left: 30px;
+}
+.dui-ssel__list {
+  max-height: 320px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.dui-ssel__group {
+  padding: 8px 8px 4px;
+  font-size: var(--dui-type-small);
+  font-weight: 600;
+  color: var(--dui-color-text-3);
+}
+.dui-ssel__opt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: var(--dui-hit-min);
+  padding: 0 8px;
+  border-radius: var(--dui-radius-m);
+  cursor: pointer;
+}
+.dui-ssel__opt--active {
+  background: var(--dui-color-accent-soft);
+}
+.dui-ssel__opt[aria-selected='true'] {
+  font-weight: 600;
+  color: var(--dui-color-accent);
+}
+.dui-ssel__opt[aria-disabled='true'] {
+  color: var(--dui-color-text-3);
+  cursor: default;
+}
+.dui-ssel__empty {
+  padding: 10px 8px;
+  color: var(--dui-color-text-3);
+  font-size: var(--dui-type-small);
+}
+
+/* Sayfa ızgarası (SheetGrid, Mesaj 19): başlık üstünde denetim bölgesi (seçici + tek satır işaret) başlıkla birlikte
+   üstte sabit; hücre işareti köşede küçük üçgen + hafif zemin; ardışık gizli sütunlar dar şeritte. Yeni renk yok. */
+.dui-sheetgrid thead tr:first-child > * {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: var(--dui-color-surface);
+}
+.dui-sheetgrid thead tr.dui-sheetgrid__top + tr > * {
+  position: sticky;
+  top: var(--dui-sheetgrid-top, 58px);
+  z-index: 3;
+}
+/* Tur 61-A3: yapışma sayfaya göre — taşmayan kapta kabuğun yapışık şeridinin altı, taşan kapta JS'in yazdığı kaydırma payı */
+@media screen {
+  .dui-sheetgrid:not(.dui-ptable-wrap--tasar) thead tr:first-child > * {
+    top: var(--dui-tablo-ust, var(--dui-sticky-top, 0px));
+  }
+  .dui-sheetgrid:not(.dui-ptable-wrap--tasar) thead tr.dui-sheetgrid__top + tr > * {
+    top: calc(var(--dui-tablo-ust, var(--dui-sticky-top, 0px)) + var(--dui-sheetgrid-top, 58px));
+  }
+  .dui-sheetgrid.dui-ptable-wrap--tasar thead tr:first-child > * {
+    top: var(--dui-tasar-dy, 0px);
+  }
+  .dui-sheetgrid.dui-ptable-wrap--tasar thead tr.dui-sheetgrid__top + tr > * {
+    top: calc(var(--dui-tasar-dy, 0px) + var(--dui-sheetgrid-top, 58px));
+  }
+  /* Tur 72: kutulu ızgarada yapışma kutunun üstüne göre (sayfa payı yok) */
+  .dui-sheetgrid.dui-sheetgrid--kutu:not(.dui-ptable-wrap--tasar) thead tr:first-child > * {
+    top: 0;
+  }
+  .dui-sheetgrid.dui-sheetgrid--kutu:not(.dui-ptable-wrap--tasar) thead tr.dui-sheetgrid__top + tr > * {
+    top: var(--dui-sheetgrid-top, 58px);
+  }
+}
+/* köşe (satır no) hücreleri sütun başlıklarının ÜSTÜNDE: seçici, ikinci başlık satırının kuralından daha özgül olmalı
+   (eskiden z-index 3'e düşüyor, kaydırınca sütun başlığı satır no başlığının üstüne biniyordu) */
+.dui-sheetgrid thead tr.dui-sheetgrid__top + tr > :first-child,
+.dui-sheetgrid thead tr > :first-child {
+  left: 0;
+  z-index: 4;
+}
+/* sabit alan yalnız satır no: not (ör. "en küçük X") dar sütunda kısaltılır, tamamı ipucunda */
+.dui-ptable--sheet th:first-child,
+.dui-ptable--sheet td:first-child {
+  width: 1%;
+  max-width: 96px;
+}
+.dui-sheetgrid__note {
+  display: block;
+  max-width: 76px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* sütun vurgusu <col> üzerinde: gezinme gövdeyi yeniden çizmez; hücre zemini (işaret, uyarı satırı) üstte kalır */
+.dui-ptable--sheet col[data-vurgu='true'] {
+  background: var(--dui-color-accent-soft);
+}
+.dui-sheetgrid__ctl {
+  padding: 6px 8px 4px;
+  min-width: 120px;
+  max-width: 180px;
+  vertical-align: bottom;
+  border-bottom: 0;
+}
+.dui-sheetgrid__ctl .dui-ssel {
+  width: 100%;
+  min-width: 0;
+}
+.dui-sheetgrid__ctl .dui-ssel__value {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+.dui-sheetgrid__mark {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 3px;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dui-sheetgrid__mark [data-tone='uyari'],
+.dui-sheetgrid__mark[data-tone='uyari'] {
+  color: var(--dui-color-warning);
+}
+.dui-sheetgrid__mark [data-tone='tehlike'],
+.dui-sheetgrid__mark[data-tone='tehlike'] {
+  color: var(--dui-color-danger);
+}
+.dui-sheetgrid__dots {
+  display: inline-flex;
+  gap: 2px;
+}
+.dui-sheetgrid__dots > span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--dui-color-line);
+}
+.dui-sheetgrid__dots > span[data-on='true'] {
+  background: var(--dui-color-text-2);
+}
+.dui-sheetgrid__diff {
+  display: inline-block;
+  margin-top: 3px;
+  padding: 0 6px;
+  border-radius: var(--dui-radius-pill);
+  background: var(--dui-color-accent-soft);
+  color: var(--dui-color-text);
+  font-size: var(--dui-type-small);
+  white-space: nowrap;
+}
+.dui-sheetgrid td[data-hata='true'] {
+  position: relative;
+  background: color-mix(in srgb, var(--dui-color-danger) 8%, transparent);
+}
+.dui-sheetgrid td[data-hata='true']::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  border-style: solid;
+  border-width: 0 7px 7px 0;
+  border-color: transparent var(--dui-color-danger) transparent transparent;
+}
+.dui-sheetgrid__strip {
+  width: 34px;
+  min-width: 34px;
+  padding: 0 !important;
+  background: var(--dui-hatch-bg, var(--dui-color-sunken));
+  text-align: center;
+}
+.dui-sheetgrid__stripbtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  width: 100%;
+  min-height: 44px;
+  padding: 4px 2px;
+  border: 0;
+  background: none;
+  color: var(--dui-color-text-2);
+  font-size: var(--dui-type-small);
+  cursor: pointer;
+  writing-mode: vertical-rl;
+}
+.dui-sheetgrid__stripbtn:focus-visible {
+  outline: 2px solid var(--dui-color-accent);
+  outline-offset: -2px;
+}
+.dui-sheetgrid__drop {
+  display: block;
+}
+.dui-sheetgrid__num {
+  position: relative;
+}
+.dui-sheetgrid__lead {
+  margin-right: 6px;
+  color: var(--dui-color-text-3);
+  font-family: var(--dui-font-num);
+  font-size: var(--dui-type-small);
+}
+.dui-sheetgrid__menu {
+  position: absolute;
+  left: 100%;
+  top: 0;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 200px;
+  padding: 6px;
+}
+.dui-sheetgrid__menuitem {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: var(--dui-radius-s);
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.dui-sheetgrid__menuitem:hover:not(:disabled),
+.dui-sheetgrid__menuitem:focus-visible {
+  background: var(--dui-color-accent-soft);
+}
+.dui-sheetgrid__menuitem:disabled {
+  color: var(--dui-color-text-3);
+  cursor: not-allowed;
+}
+.dui-sheetgrid tr[data-soluk='true'] td {
+  color: var(--dui-color-text-3);
+}
+.dui-sheetgrid__span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 60ch;
+}
+.dui-sheetgrid tr.dui-sheetgrid__rule td {
+  border-bottom: 2px solid var(--dui-color-text-2);
+}
+/* Sütun haritası: her sütun bir kutu; görünür bölüm çerçeveli */
+.dui-colmap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  align-items: center;
+}
+.dui-colmap__box {
+  width: 10px;
+  height: 14px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: var(--dui-color-line);
+  cursor: pointer;
+}
+.dui-colmap__box[data-tone='on'] {
+  background: var(--dui-color-text-2);
+}
+.dui-colmap__box[data-tone='warning'] {
+  background: var(--dui-color-warning);
+}
+.dui-colmap__box[data-tone='danger'] {
+  background: var(--dui-color-danger);
+}
+.dui-colmap__box[data-visible='true'] {
+  outline: 2px solid var(--dui-color-accent);
+  outline-offset: 1px;
+}
+.dui-colmap__box:focus-visible {
+  outline: 2px solid var(--dui-color-accent);
+}
+/* Zorunlu şerit: üstte sabit; eksik çip kırmızı (renk tek anlam) */
+.dui-reqstrip {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--dui-space-2);
+  padding: var(--dui-space-2) 0;
+  background: var(--dui-color-bg);
+}
+.dui-reqchip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 30px;
+  padding: 2px 10px;
+  border: 1px solid var(--dui-color-line);
+  border-radius: var(--dui-radius-pill);
+  background: var(--dui-color-surface);
+  color: var(--dui-color-text);
+  font: inherit;
+  font-size: var(--dui-type-small);
+  cursor: pointer;
+}
+.dui-reqchip[data-eksik='true'] {
+  border-color: var(--dui-color-danger);
+  color: var(--dui-color-danger);
+}
+.dui-reqchip:focus-visible {
+  outline: 2px solid var(--dui-color-accent);
+  outline-offset: 2px;
+}
+/* Izgara + sağ ray (1440): ray ~296 px; dar ekranda ray üstte katlanır */
+.dui-gridrail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 296px;
+  gap: var(--dui-space-4);
+  align-items: start;
+}
+/* Tur 75 (karar: "sağdaki alan aşağı doğru uzuyor, kendi içinde kaysın; ekrana otursun"): geniş ekranda ray, ızgara
+   kartının boyunu alır (kendi içeriği satırı uzatmaz) ve kendi içinde kayar. Dar ekranda ray üstte katlanır, akar. */
+@media (min-width: 1101px) {
+  .dui-gridrail--sigdir > :last-child {
+    align-self: stretch;
+    contain: size;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    position: static;
+  }
+}
+/* Tur 76: aynı kalıp yan panelli ana ızgarada (`dui-main-side`). Geniş ekranda ızgara ekranın kalan boyunda durur
+   (`--dui-yan-h`, sayfa ölçer) → yan panel o boya oturur, kendi içinde kayar; sayfa ekranı aşmaz. Tek sütunda (<1280)
+   panel akar: boy sınırı ve iç kaydırma kalkar. */
+@media (min-width: 1280px) {
+  .dui-main-side.dui-gridrail--sigdir {
+    min-height: var(--dui-yan-h, auto);
+  }
+}
+@media (max-width: 1279px) {
+  .dui-main-side.dui-gridrail--sigdir > :last-child {
+    align-self: auto;
+    contain: none;
+    overflow-y: visible;
+  }
+}
+@media (max-width: 1100px) {
+  .dui-gridrail {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dui-gridrail > :last-child {
+    order: -1;
+  }
+}
+.dui-fieldrail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dui-space-2);
+}
+/* Tur 61-C (ekran kuralı "sayfa içinde kayan kutu YOK"): alan listesi kendi içinde kaymaz — sayfa akar; süzgeç
+   (Segmented) ve arama listeyi daraltır */
+.dui-fieldrail__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dui-space-2);
+}
+.dui-fieldrail__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 120px);
+  gap: 6px;
+  align-items: center;
+  font-size: var(--dui-type-small);
+}
+.dui-fieldrail__row[data-eksik='true'] > :first-child {
+  color: var(--dui-color-danger);
+}
+
+/* Tarih alanı (Tur 39): GG.AA.YYYY maskeli yazım + takvim; tarayıcı diline bağlı yerel tarih kutusunun yerine */
+.dui-tarih { position: relative; display: inline-flex; align-items: center; min-width: 0; flex: 1; }
+.dui-tarih > .dui-tarih__girdi { flex: 1; min-width: 11ch; width: 100%; padding-right: 30px; font-variant-numeric: tabular-nums; }
+.dui-tarih > .dui-tarih__girdi[aria-invalid="true"] { border-color: var(--dui-color-danger); }
+.dui-tarih__dugme { position: absolute; right: 2px; top: 50%; transform: translateY(-50%); display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border: 0; border-radius: var(--dui-radius-s); background: none; color: var(--dui-color-text-3); cursor: pointer; }
+.dui-tarih__dugme:hover:not(:disabled), .dui-tarih__dugme:focus-visible { background: var(--dui-color-sunken); color: var(--dui-color-text); }
+.dui-tarih__takvim { position: absolute; top: calc(100% + 4px); left: 0; z-index: 50; width: 252px; padding: var(--dui-space-2); border: 1px solid var(--dui-color-line); border-radius: var(--dui-radius-m); background: var(--dui-color-surface); box-shadow: 0 8px 24px -8px var(--dui-color-shadow); font-size: var(--dui-type-small); }
+.dui-tarih__bas { display: flex; align-items: center; justify-content: space-between; gap: var(--dui-space-1); margin-bottom: var(--dui-space-1); }
+.dui-tarih__ay { font-weight: 600; }
+.dui-tarih__ok, .dui-tarih__gun, .dui-tarih__bugun { border: 0; background: none; color: inherit; font: inherit; cursor: pointer; border-radius: var(--dui-radius-s); }
+.dui-tarih__ok { display: inline-flex; padding: 4px; color: var(--dui-color-text-3); }
+.dui-tarih__ok:hover, .dui-tarih__ok:focus-visible { background: var(--dui-color-sunken); color: var(--dui-color-text); }
+.dui-tarih__izgara { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.dui-tarih__izgara th { padding: 2px 0; font-size: var(--dui-type-small); font-weight: 500; color: var(--dui-color-text-3); text-align: center; }
+.dui-tarih__izgara td { padding: 1px; text-align: center; }
+.dui-tarih__gun { width: 100%; height: 28px; font-variant-numeric: tabular-nums; }
+.dui-tarih__gun:hover, .dui-tarih__gun:focus-visible { background: var(--dui-color-sunken); }
+.dui-tarih__gun--bugun { box-shadow: inset 0 0 0 1px var(--dui-color-line); }
+.dui-tarih__gun[aria-pressed="true"] { background: var(--dui-color-accent); color: var(--dui-color-on-accent); }
+.dui-tarih__alt { display: flex; justify-content: flex-end; padding-top: var(--dui-space-1); }
+.dui-tarih__bugun { padding: 2px 4px; color: var(--dui-color-accent); }

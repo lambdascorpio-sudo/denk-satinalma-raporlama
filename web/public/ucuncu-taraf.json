@@ -1,0 +1,86 @@
+[
+  {
+    "ad": "aiofiles",
+    "surum": "24.1.0",
+    "lisans": "Apache Software License",
+    "tur": "python"
+  },
+  {
+    "ad": "fastapi",
+    "surum": "0.115.5",
+    "lisans": "MIT License",
+    "tur": "python"
+  },
+  {
+    "ad": "openpyxl",
+    "surum": "3.1.5",
+    "lisans": "MIT License",
+    "tur": "python"
+  },
+  {
+    "ad": "python-calamine",
+    "surum": "0.8.2",
+    "lisans": "MIT",
+    "tur": "python"
+  },
+  {
+    "ad": "python-multipart",
+    "surum": "0.0.12",
+    "lisans": "Apache-2.0",
+    "tur": "python"
+  },
+  {
+    "ad": "uvicorn",
+    "surum": "0.32.1",
+    "lisans": "BSD License",
+    "tur": "python"
+  },
+  {
+    "ad": "@fontsource/ibm-plex-sans",
+    "surum": "5.3.0",
+    "lisans": "OFL-1.1",
+    "tur": "web"
+  },
+  {
+    "ad": "@fontsource/jetbrains-mono",
+    "surum": "5.3.0",
+    "lisans": "OFL-1.1",
+    "tur": "web"
+  },
+  {
+    "ad": "@tanstack/react-query",
+    "surum": "5.103.2",
+    "lisans": "MIT",
+    "tur": "web"
+  },
+  {
+    "ad": "d3-sankey",
+    "surum": "0.12.3",
+    "lisans": "BSD-3-Clause",
+    "tur": "web"
+  },
+  {
+    "ad": "d3-shape",
+    "surum": "3.2.0",
+    "lisans": "ISC",
+    "tur": "web"
+  },
+  {
+    "ad": "react",
+    "surum": "18.3.1",
+    "lisans": "MIT",
+    "tur": "web"
+  },
+  {
+    "ad": "react-dom",
+    "surum": "18.3.1",
+    "lisans": "MIT",
+    "tur": "web"
+  },
+  {
+    "ad": "react-router",
+    "surum": "7.18.4",
+    "lisans": "MIT",
+    "tur": "web"
+  }
+]

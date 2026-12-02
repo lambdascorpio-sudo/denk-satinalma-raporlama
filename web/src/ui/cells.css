@@ -1,0 +1,144 @@
+/* Denk UI — yoğun tablo hücre yardımcıları (Cells.tsx). Yalnız mevcut belirteçler. */
+.dui-cellstack {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 1px;
+  line-height: 1.25;
+}
+.dui-cellstack__row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.dui-cellstack__sub {
+  color: var(--dui-color-text-3);
+  font-size: var(--dui-type-small);
+}
+.dui-overflow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  max-width: 100%;
+  white-space: nowrap;
+}
+/* ilk rozet daralır (üç nokta), "+N" hiçbir zaman kesilmez */
+.dui-overflow > :first-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dui-overflow > :first-child .dui-chip__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dui-overflow > :not(:first-child) {
+  flex-shrink: 0;
+}
+/* sarmalayıcı: tablo sığmazsa yalnız kendi içinde yatay kayar, sayfa taşmaz (odak halkası içeride çizilir) */
+.dui-minitable-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+.dui-minitable-wrap:focus-visible {
+  outline-offset: -2px;
+}
+@media print {
+  .dui-minitable-wrap {
+    overflow: visible;
+  }
+}
+.dui-minitable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--dui-type-small);
+}
+.dui-minitable th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--dui-color-text-3);
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--dui-color-line);
+}
+.dui-minitable td {
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--dui-color-line);
+  white-space: nowrap;
+}
+/* Tur 88-D (768 ölçümü: ayar küçük tablosu yatay kayıyordu): tablette yazı hücresi sarar, sayı/sağa hizalı hücre bölünmez.
+   Telefon kart düzeni (mobil.css, ≤767) ve masaüstü değişmez. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .dui-minitable td {
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+  .dui-minitable td.dui-minitable--end,
+  .dui-minitable td.dui-num {
+    white-space: nowrap;
+  }
+}
+.dui-minitable .dui-minitable--end {
+  text-align: right;
+}
+.dui-minitable .dui-minitable--orta {
+  text-align: center;
+}
+/* dar kart (telefon): sabit düzen — ilk sütun kalan genişlik, diğerleri sabit pay; hücre taşmaz, metin kırpılır */
+.dui-minitable--dar {
+  table-layout: fixed;
+}
+.dui-minitable--dar th:not(:first-child),
+.dui-minitable--dar td:not(:first-child) {
+  width: 40%;
+}
+.dui-minitable--dar td {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dui-factstrip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+}
+.dui-factstrip__label {
+  color: var(--dui-color-text-3);
+}
+.dui-factstrip__items {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+.dui-factstrip__end {
+  margin-left: auto;
+}
+.dui-fact {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.dui-fact__label {
+  color: var(--dui-color-text);
+}
+/* Tur 60 — MiniTable satır uyarısı (ör. toplam satırı) ve hücre içi ikinci satır (soluk küçük not) */
+.dui-minitable__uyari td {
+  background: var(--dui-color-accent-soft);
+}
+.dui-minitable__uyari td:first-child {
+  box-shadow: inset 3px 0 0 var(--dui-color-warning);
+}
+.dui-hucre-alt {
+  display: block;
+  font-size: var(--dui-type-small);
+  color: var(--dui-color-text-3);
+  white-space: normal;
+}
+.dui-hucre-alt--hata {
+  color: var(--dui-color-danger);
+}

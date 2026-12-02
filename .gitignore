@@ -1,0 +1,43 @@
+# Ortam
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Musteri verisi — ASLA depoya girmez (tedarikci, VKN, tutar)
+data/
+uploads/
+Veri/
+*.db
+*.db-wal
+*.db-shm
+*.xlsx
+!sablon_*.xlsx
+
+# Loglar
+*.log
+server_*.txt
+srv_*.txt
+
+# Sistem
+.env
+Thumbs.db
+.DS_Store
+
+# Yeni arayüz (React) — derleme ve bağımlılıklar depoya girmez
+web/dist/
+web/node_modules/
+
+# Yayin ayari — kuruluma ozel (alan adi, vekil IP). Ornek: denk.ini.ornek
+denk.ini
+denk.ini.tmp
+
+# Tur 14: sentetik ERP döküm derlemi (uydurma veri, uret.py üretir) — testler bu dosyalara bağlı
+!tests/fixtures/erp_dokumleri/*.xlsx
+
+# Ekran kanıtı müşteri adı taşır, depoya girmez
+.kanit/
+
+# Tur 94-D: kurulum dosyasi derleme onbellegi (python.org / jrsoftware indirmeleri) ve ciktisi
+kurulum/onbellek/
+kurulum/cikti/

@@ -1,0 +1,24 @@
+{
+ "dosya": "sap_siparis.csv",
+ "veri_turu": "orders",
+ "satir": 5000,
+ "esleme": {
+  "order_no": "Purchasing Doc.",
+  "company_code": "Company Code",
+  "order_date": "Doc. Date",
+  "supplier_code": "Vendor",
+  "supplier_name": "Vendor Name",
+  "supplier_vkn": "Tax Number 1",
+  "product_code": "Material",
+  "product_name": "Short Text",
+  "quantity": "Quantity",
+  "unit": "Order Unit",
+  "unit_price": "Net Price",
+  "currency": "Currency",
+  "exchange_rate": "Exchange Rate",
+  "amount_excl_tax": "Net Value",
+  "amount_incl_tax": "Gross Value",
+  "received_qty": "Received Qty",
+  "termin_tarihi": "Delivery Date"
+ }
+}

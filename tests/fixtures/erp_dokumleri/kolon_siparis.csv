@@ -1,0 +1,401 @@
+﻿Sipariş No,Firma Kodu,Tedarikçi Adı,Kolon4,Kolon5,Malzeme Adı,Kolon7,Kolon8,Kolon9,Kolon10,Kolon11,Kolon12,Kolon13,Kolon14,Kolon15
+4500010007.0,02,Uyd Özgür Metal Tic. A.Ş.,2047381240,31.03.2024,Filtre Kartuş 15,"30,00",ADET,"61,49",TRY,"1,0000","1.844,70","2.213,64",kullanici2,Teslim Edildi
+4500010007.0,02,Uyd Özgür Metal Tic. A.Ş.,2047381240,31.03.2024,Hidrolik Yağ Sınıf 8,"5,00",LT,"29,00",TRY,"1,0000","145,00","159,50",kullanici1,Teslim Edildi
+4500010007.0,02,Uyd Özgür Metal Tic. A.Ş.,2047381240,31.03.2024,Cıvata M27x40,"48,00",ADET,"94,75",TRY,"1,0000","4.548,00","5.457,60",sistem,Teslim Edildi
+4500010007.0,02,Uyd Özgür Metal Tic. A.Ş.,2047381240,31.03.2024,Boya Astar Tip 7,"300,00",KG,"86,00",TRY,"1,0000","25.800,00","26.058,00",kullanici1,Teslim Edildi
+4500010014.0,01,Uyd Poyraz Kimya Tic. A.Ş.,38779012658,22.01.2025,Rulman 6205,"10,00",ADET,"25,57",TRY,"1,0000","255,70","306,84",kullanici2,Teslim Edildi
+4500010021.0,01,Uyd Yıldız Lojistik Tic. A.Ş.,0032863831,13.04.2025,Cıvata M8x40,"36,00",ADET,"27,00",TRY,"1,0000","972,00","1.166,40",kullanici2,Kısmi Teslim
+4500010021.0,01,Uyd Yıldız Lojistik Tic. A.Ş.,0032863831,13.04.2025,Temizlik Sıvısı 2,"188,592",LT,"8,53",TRY,"1,0000","1.608,69","1.930,43",kullanici1,Kısmi Teslim
+4500010021.0,01,Uyd Yıldız Lojistik Tic. A.Ş.,0032863831,13.04.2025,"Kablo 3x18,5 mm","6,00",M,"23,42",TRY,"1,0000","140,52","168,62",kullanici1,Teslim Edildi
+4500010021.0,01,Uyd Yıldız Lojistik Tic. A.Ş.,0032863831,13.04.2025,Temizlik Sıvısı 8,"4,872",LT,"4,94",TRY,"1,0000","24,07","24,31",kullanici2,Teslim Edildi
+4500010021.0,01,Uyd Yıldız Lojistik Tic. A.Ş.,0032863831,13.04.2025,Boya Astar Tip 27,"100,00",KG,"33,17",TRY,"1,0000","3.317,00","3.980,40",operator3,Kısmi Teslim
+4500010021.0,01,Uyd Yıldız Lojistik Tic. A.Ş.,0032863831,13.04.2025,Temizlik Sıvısı 24,"36,00",LT,"42,61",TRY,"1,0000","1.533,96","1.840,75",kullanici2,Kısmi Teslim
+4500010028.0,03,Uyd Deniz Yapı San. ve Tic. Ltd. Şti.,9095145471,04.04.2025,Rulman 6228,"6,00",ADET,"16,33",TRY,"1,0000","97,98","107,78",kullanici1,Teslim Edildi
+4500010028.0,03,Uyd Deniz Yapı San. ve Tic. Ltd. Şti.,9095145471,04.04.2025,Cıvata M18x40,"4,00",ADET,"145,24",TRY,"1,0000","580,96","697,15",operator3,Teslim Edildi
+4500010028.0,03,Uyd Deniz Yapı San. ve Tic. Ltd. Şti.,9095145471,04.04.2025,Hidrolik Yağ Sınıf 12,"6,691",LT,"16,24",TRY,"1,0000","108,66","130,39",yonetici,Teslim Edildi
+4500010035.0,02,Uyd Karan Metal Ltd. Şti.,6311732960,20.05.2024,Cıvata M8x40,"600,00",ADET,"65,98",TRY,"1,0000","39.588,00","39.983,88",operator3,Bekleniyor
+4500010035.0,02,Uyd Karan Metal Ltd. Şti.,6311732960,20.05.2024,Karton Koli No 20,"1,00",ADET,"69,73",TRY,"1,0000","69,73","83,68",operator3,Bekleniyor
+4500010035.0,02,Uyd Karan Metal Ltd. Şti.,6311732960,20.05.2024,Temizlik Sıvısı 30,"188,748",LT,"14,00",TRY,"1,0000","2.642,47","3.170,96",yonetici,Teslim Edildi
+4500010035.0,02,Uyd Karan Metal Ltd. Şti.,6311732960,20.05.2024,Karton Koli No 7,"9,00",ADET,"13,15",TRY,"1,0000","118,35","130,19",operator3,Teslim Edildi
+4500010035.0,02,Uyd Karan Metal Ltd. Şti.,6311732960,20.05.2024,Hidrolik Yağ Sınıf 30,"150,00",LT,"24,18",TRY,"1,0000","3.627,00","3.989,70",operator3,Bekleniyor
+4500010035.0,02,Uyd Karan Metal Ltd. Şti.,6311732960,20.05.2024,Boya Astar Tip 14,"4,755",KG,"23,03",TRY,"1,0000","109,51","120,46",kullanici2,Teslim Edildi
+4500010042.0,01,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,14.09.2024,Cıvata M13x40,"600,00",ADET,"21,38",USD,"32,6744","12.828,00","15.393,60",kullanici2,Teslim Edildi
+4500010042.0,01,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,14.09.2024,Hidrolik Yağ Sınıf 8,"84,005",LT,"67,32",USD,"32,6744","5.655,22","5.711,77",operator3,Teslim Edildi
+4500010042.0,01,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,14.09.2024,Filtre Kartuş 4,"20,00",ADET,"22,00",USD,"32,6744","440,00","528,00",operator3,Teslim Edildi
+4500010049.0,02,Uyd Özgür Plastik San. ve Tic. Ltd. Şti.,84965771366,20.04.2024,Hidrolik Yağ Sınıf 18,"2,00",LT,"100,00",TRY,"1,0000","200,00","202,00",kullanici2,Teslim Edildi
+4500010049.0,02,Uyd Özgür Plastik San. ve Tic. Ltd. Şti.,84965771366,20.04.2024,Eldiven Nitril No 17,"15,00",PAKET,"52,37",TRY,"1,0000","785,55","942,66",operator3,Teslim Edildi
+4500010056.0,03,Uyd Özgür Metal Tic. A.Ş.,3471406946,09.11.2024,Eldiven Nitril No 23,"48,00",PAKET,"15,00",TRY,"1,0000","720,00","864,00",sistem,Teslim Edildi
+4500010056.0,03,Uyd Özgür Metal Tic. A.Ş.,3471406946,09.11.2024,Boya Astar Tip 23,"5,00",KG,"6,17",TRY,"1,0000","30,85","37,02",yonetici,Bekleniyor
+4500010056.0,03,Uyd Özgür Metal Tic. A.Ş.,3471406946,09.11.2024,"Kablo 3x11,5 mm","1.500,00",M,"31,13",TRY,"1,0000","46.695,00","56.034,00",kullanici2,Bekleniyor
+4500010056.0,03,Uyd Özgür Metal Tic. A.Ş.,3471406946,09.11.2024,"Kablo 3x2,5 mm","2,00",M,"86,17",TRY,"1,0000","172,34","206,81",sistem,Kısmi Teslim
+4500010056.0,03,Uyd Özgür Metal Tic. A.Ş.,3471406946,09.11.2024,Hidrolik Yağ Sınıf 15,"72,513",LT,"35,93",TRY,"1,0000","2.605,39","2.865,93",yonetici,Teslim Edildi
+4500010056.0,03,Uyd Özgür Metal Tic. A.Ş.,3471406946,09.11.2024,Boya Astar Tip 6,"235,941",KG,"1,55",TRY,"1,0000","365,71","438,85",yonetici,Kısmi Teslim
+4500010063.0,01,Uyd Deniz Teknik A.Ş.,26140991664,01.06.2025,Kaynak Teli 29 mm,"12,00",KG,"12,70",TRY,"1,0000","152,40","182,88",yonetici,Bekleniyor
+4500010063.0,01,Uyd Deniz Teknik A.Ş.,26140991664,01.06.2025,Boya Astar Tip 8,"15,00",KG,"81,36",TRY,"1,0000","1.220,40","1.464,48",kullanici1,Teslim Edildi
+4500010063.0,01,Uyd Deniz Teknik A.Ş.,26140991664,01.06.2025,Karton Koli No 7,"36,00",ADET,"86,39",TRY,"1,0000","3.110,04","3.141,14",yonetici,Kısmi Teslim
+4500010063.0,01,Uyd Deniz Teknik A.Ş.,26140991664,01.06.2025,Temizlik Sıvısı 11,"5,00",LT,"5,79",TRY,"1,0000","28,95","34,74",sistem,Teslim Edildi
+4500010063.0,01,Uyd Deniz Teknik A.Ş.,26140991664,01.06.2025,Conta Seti 25,"300,00",SET,"508,37",TRY,"1,0000","152.511,00","167.762,10",operator3,Teslim Edildi
+4500010070.0,03,Uyd Özgür Lojistik San. ve Tic. Ltd. Şti.,2168275216,08.03.2024,Boya Astar Tip 6,"10,00",KG,"81,38",TRY,"1,0000","813,80","821,94",yonetici,Kısmi Teslim
+4500010077.0,02,Uyd Ilgaz Kimya A.Ş.,6615573792,06.04.2025,Cıvata M28x40,"500,00",ADET,"110,55",TRY,"1,0000","55.275,00","66.330,00",sistem,Kısmi Teslim
+4500010077.0,02,Uyd Ilgaz Kimya A.Ş.,6615573792,06.04.2025,Cıvata M23x40,"36,00",ADET,"5,04",TRY,"1,0000","181,44","199,58",operator3,Kısmi Teslim
+4500010077.0,02,Uyd Ilgaz Kimya A.Ş.,6615573792,06.04.2025,Karton Koli No 7,"750,00",ADET,"13,86",TRY,"1,0000","10.395,00","11.434,50",yonetici,Teslim Edildi
+4500010077.0,02,Uyd Ilgaz Kimya A.Ş.,6615573792,06.04.2025,Boya Astar Tip 23,"750,00",KG,"20,75",TRY,"1,0000","15.562,50","15.718,12",yonetici,Teslim Edildi
+4500010077.0,02,Uyd Ilgaz Kimya A.Ş.,6615573792,06.04.2025,Rulman 6205,"1.000,00",ADET,"8,87",TRY,"1,0000","8.870,00","10.644,00",kullanici1,Bekleniyor
+4500010077.0,02,Uyd Ilgaz Kimya A.Ş.,6615573792,06.04.2025,Filtre Kartuş 4,"6,00",ADET,"24,17",TRY,"1,0000","145,02","159,52",yonetici,Teslim Edildi
+4500010084.0,03,Uyd Deniz Yapı San. ve Tic. Ltd. Şti.,9095145471,03.07.2025,Rulman 6228,"6,00",ADET,"7,00",TRY,"1,0000","42,00","42,42",kullanici1,Kısmi Teslim
+4500010084.0,03,Uyd Deniz Yapı San. ve Tic. Ltd. Şti.,9095145471,03.07.2025,Temizlik Sıvısı 2,"128,527",LT,"29,05",TRY,"1,0000","3.733,71","4.480,45",kullanici2,Bekleniyor
+4500010084.0,03,Uyd Deniz Yapı San. ve Tic. Ltd. Şti.,9095145471,03.07.2025,Filtre Kartuş 21,"600,00",ADET,"14,00",TRY,"1,0000","8.400,00","10.080,00",kullanici2,Teslim Edildi
+4500010091.0,01,Uyd Güneş Metal Ltd. Şti.,2931375859,12.06.2024,Kaynak Teli 30 mm,"215,638",KG,"8,90",TRY,"1,0000","1.919,18","1.938,37",sistem,Teslim Edildi
+4500010091.0,01,Uyd Güneş Metal Ltd. Şti.,2931375859,12.06.2024,Hidrolik Yağ Sınıf 12,"150,00",LT,"15,71",TRY,"1,0000","2.356,50","2.827,80",kullanici2,Kısmi Teslim
+4500010091.0,01,Uyd Güneş Metal Ltd. Şti.,2931375859,12.06.2024,Somun M17,"20,00",ADET,"6,85",TRY,"1,0000","137,00","164,40",sistem,Kısmi Teslim
+4500010091.0,01,Uyd Güneş Metal Ltd. Şti.,2931375859,12.06.2024,Boya Astar Tip 21,"36,214",KG,"11,24",TRY,"1,0000","407,05","411,12",kullanici1,Teslim Edildi
+4500010098.0,02,Uyd Yıldız Plastik A.Ş.,2152738065,18.10.2024,Kaynak Teli 25 mm,"40,00",KG,"217,16",TRY,"1,0000","8.686,40","10.423,68",operator3,Kısmi Teslim
+4500010098.0,02,Uyd Yıldız Plastik A.Ş.,2152738065,18.10.2024,Temizlik Sıvısı 30,"196,047",LT,"5,26",TRY,"1,0000","1.031,21","1.134,33",sistem,Teslim Edildi
+4500010098.0,02,Uyd Yıldız Plastik A.Ş.,2152738065,18.10.2024,Karton Koli No 26,"24,00",ADET,"19,11",TRY,"1,0000","458,64","550,37",yonetici,Teslim Edildi
+4500010098.0,02,Uyd Yıldız Plastik A.Ş.,2152738065,18.10.2024,Rulman 6228,"5,00",ADET,"54,88",TRY,"1,0000","274,40","329,28",kullanici2,Bekleniyor
+4500010098.0,02,Uyd Yıldız Plastik A.Ş.,2152738065,18.10.2024,Hidrolik Yağ Sınıf 18,"10,00",LT,"12,22",TRY,"1,0000","122,20","123,42",kullanici1,Teslim Edildi
+4500010105.0,02,Uyd Özgür Lojistik A.Ş.,8758269801,22.06.2025,Temizlik Sıvısı 24,"6,00",LT,"18,00",TRY,"1,0000","108,00","109,08",kullanici1,Kısmi Teslim
+4500010112.0,02,Uyd Özgür Metal Tic. A.Ş.,2047381240,11.12.2024,Cıvata M28x40,"2,00",ADET,"30,00",TRY,"1,0000","60,00","72,00",yonetici,Teslim Edildi
+4500010112.0,02,Uyd Özgür Metal Tic. A.Ş.,2047381240,11.12.2024,Eldiven Nitril No 30,"24,00",PAKET,"148,17",TRY,"1,0000","3.556,08","4.267,30",kullanici1,Teslim Edildi
+4500010112.0,02,Uyd Özgür Metal Tic. A.Ş.,2047381240,11.12.2024,"Kablo 3x19,5 mm","200,00",M,"35,92",TRY,"1,0000","7.184,00","7.902,40",kullanici1,Kısmi Teslim
+4500010112.0,02,Uyd Özgür Metal Tic. A.Ş.,2047381240,11.12.2024,Eldiven Nitril No 13,"300,00",PAKET,"39,23",TRY,"1,0000","11.769,00","14.122,80",yonetici,Bekleniyor
+4500010112.0,02,Uyd Özgür Metal Tic. A.Ş.,2047381240,11.12.2024,Karton Koli No 19,"30,00",ADET,"4,42",TRY,"1,0000","132,60","159,12",sistem,Teslim Edildi
+4500010112.0,02,Uyd Özgür Metal Tic. A.Ş.,2047381240,11.12.2024,Kaynak Teli 15 mm,"6,00",KG,"8,11",TRY,"1,0000","48,66","49,15",operator3,Bekleniyor
+4500010119.0,01,Uyd Özgür Ambalaj A.Ş.,5061599821,04.08.2025,Rulman 6209,"40,00",ADET,"48,57",TRY,"1,0000","1.942,80","2.331,36",yonetici,Teslim Edildi
+4500010119.0,01,Uyd Özgür Ambalaj A.Ş.,5061599821,04.08.2025,Kaynak Teli 28 mm,"6,00",KG,"38,05",TRY,"1,0000","228,30","273,96",sistem,Teslim Edildi
+4500010126.0,01,Uyd Atlas Makina A.Ş.,6110023304,26.12.2024,Eldiven Nitril No 23,"4,00",PAKET,"4,15",TRY,"1,0000","16,60","19,92",kullanici2,Teslim Edildi
+4500010126.0,01,Uyd Atlas Makina A.Ş.,6110023304,26.12.2024,Hidrolik Yağ Sınıf 3,"193,035",LT,"10,30",TRY,"1,0000","1.988,26","2.385,91",kullanici2,Bekleniyor
+4500010126.0,01,Uyd Atlas Makina A.Ş.,6110023304,26.12.2024,"Kablo 3x11,5 mm","60,00",M,"345,88",TRY,"1,0000","20.752,80","20.960,33",sistem,Teslim Edildi
+4500010126.0,01,Uyd Atlas Makina A.Ş.,6110023304,26.12.2024,Cıvata M28x40,"72,00",ADET,"91,96",TRY,"1,0000","6.621,12","7.945,34",sistem,Kısmi Teslim
+4500010133.0,02,Uyd Poyraz Elektrik San. ve Tic. Ltd. Şti.,8941488595,13.08.2024,Hidrolik Yağ Sınıf 13,"174,641",LT,"54,67",EUR,"34,3800","9.547,62","9.643,10",operator3,Kısmi Teslim
+4500010133.0,02,Uyd Poyraz Elektrik San. ve Tic. Ltd. Şti.,8941488595,13.08.2024,Conta Seti 19,"500,00",SET,"5,85",EUR,"34,3800","2.925,00","3.510,00",kullanici1,Bekleniyor
+4500010133.0,02,Uyd Poyraz Elektrik San. ve Tic. Ltd. Şti.,8941488595,13.08.2024,Filtre Kartuş 4,"6,00",ADET,"40,20",EUR,"34,3800","241,20","289,44",kullanici2,Teslim Edildi
+4500010133.0,02,Uyd Poyraz Elektrik San. ve Tic. Ltd. Şti.,8941488595,13.08.2024,Eldiven Nitril No 13,"24,00",PAKET,"6,85",EUR,"34,3800","164,40","197,28",operator3,Teslim Edildi
+4500010133.0,02,Uyd Poyraz Elektrik San. ve Tic. Ltd. Şti.,8941488595,13.08.2024,Kaynak Teli 17 mm,"24,00",KG,"19,01",EUR,"34,3800","456,24","460,80",operator3,Teslim Edildi
+4500010133.0,02,Uyd Poyraz Elektrik San. ve Tic. Ltd. Şti.,8941488595,13.08.2024,Kaynak Teli 4 mm,"59,102",KG,"40,03",EUR,"34,3800","2.365,85","2.839,02",kullanici2,Teslim Edildi
+4500010140.0,01,Uyd Güneş Metal Ltd. Şti.,2931375859,25.03.2025,Hidrolik Yağ Sınıf 30,"29,036",LT,"180,04",TRY,"1,0000","5.227,64","5.279,92",operator3,Kısmi Teslim
+4500010140.0,01,Uyd Güneş Metal Ltd. Şti.,2931375859,25.03.2025,Somun M19,"750,00",ADET,"40,00",TRY,"1,0000","30.000,00","36.000,00",yonetici,Kısmi Teslim
+4500010140.0,01,Uyd Güneş Metal Ltd. Şti.,2931375859,25.03.2025,Rulman 6224,"4,00",ADET,"34,94",TRY,"1,0000","139,76","141,16",yonetici,Teslim Edildi
+4500010140.0,01,Uyd Güneş Metal Ltd. Şti.,2931375859,25.03.2025,Boya Astar Tip 21,"600,00",KG,"78,57",TRY,"1,0000","47.142,00","51.856,20",operator3,Bekleniyor
+4500010140.0,01,Uyd Güneş Metal Ltd. Şti.,2931375859,25.03.2025,Conta Seti 19,"200,00",SET,"27,86",TRY,"1,0000","5.572,00","6.686,40",yonetici,Teslim Edildi
+4500010140.0,01,Uyd Güneş Metal Ltd. Şti.,2931375859,25.03.2025,Kaynak Teli 29 mm,"66,933",KG,"20,22",TRY,"1,0000","1.353,39","1.366,92",kullanici1,Bekleniyor
+4500010147.0,01,Uyd Pınar Yapı A.Ş.,0784547481,11.03.2025,Eldiven Nitril No 30,"3,00",PAKET,"9,47",TRY,"1,0000","28,41","34,09",operator3,Teslim Edildi
+4500010147.0,01,Uyd Pınar Yapı A.Ş.,0784547481,11.03.2025,"Kablo 3x11,5 mm","24,00",M,"6,00",TRY,"1,0000","144,00","172,80",yonetici,Teslim Edildi
+4500010147.0,01,Uyd Pınar Yapı A.Ş.,0784547481,11.03.2025,Kaynak Teli 14 mm,"70,254",KG,"1.981,68",TRY,"1,0000","139.220,95","140.613,16",kullanici2,Bekleniyor
+4500010147.0,01,Uyd Pınar Yapı A.Ş.,0784547481,11.03.2025,Karton Koli No 30,"500,00",ADET,"128,74",TRY,"1,0000","64.370,00","77.244,00",kullanici1,Teslim Edildi
+4500010147.0,01,Uyd Pınar Yapı A.Ş.,0784547481,11.03.2025,Temizlik Sıvısı 15,"2,00",LT,"2,03",TRY,"1,0000","4,06","4,87",yonetici,Kısmi Teslim
+4500010154.0,02,Uyd Çınar Teknik Tic. A.Ş.,3747662993,12.08.2024,Temizlik Sıvısı 13,"20,00",LT,"19,33",TRY,"1,0000","386,60","390,47",yonetici,Kısmi Teslim
+4500010154.0,02,Uyd Çınar Teknik Tic. A.Ş.,3747662993,12.08.2024,Cıvata M21x40,"10,00",ADET,"9,90",TRY,"1,0000","99,00","118,80",yonetici,Kısmi Teslim
+4500010154.0,02,Uyd Çınar Teknik Tic. A.Ş.,3747662993,12.08.2024,Cıvata M2x40,"1.000,00",ADET,"509,50",TRY,"1,0000","509.500,00","611.400,00",kullanici1,Teslim Edildi
+4500010161.0,03,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,22.01.2024,Cıvata M21x40,"60,00",ADET,"61,46",USD,"33,7965","3.687,60","4.056,36",operator3,Bekleniyor
+4500010161.0,03,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,22.01.2024,Karton Koli No 20,"30,00",ADET,"363,41",USD,"33,7965","10.902,30","11.992,53",kullanici1,Bekleniyor
+4500010161.0,03,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,22.01.2024,Cıvata M8x40,"200,00",ADET,"76,69",USD,"33,7965","15.338,00","18.405,60",operator3,Teslim Edildi
+4500010161.0,03,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,22.01.2024,Boya Astar Tip 28,"1.500,00",KG,"1,76",USD,"33,7965","2.640,00","2.666,40",kullanici1,Teslim Edildi
+4500010161.0,03,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,22.01.2024,Somun M21,"12,00",ADET,"32,64",USD,"33,7965","391,68","470,02",kullanici1,Teslim Edildi
+4500010168.0,01,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,23.06.2025,Kaynak Teli 17 mm,"32,636",KG,"669,14",USD,"34,0174","21.838,05","26.205,66",yonetici,Teslim Edildi
+4500010168.0,01,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,23.06.2025,Karton Koli No 19,"400,00",ADET,"63,00",USD,"34,0174","25.200,00","30.240,00",kullanici1,Teslim Edildi
+4500010168.0,01,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,23.06.2025,Cıvata M9x40,"300,00",ADET,"221,78",USD,"34,0174","66.534,00","67.199,34",operator3,Teslim Edildi
+4500010168.0,01,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,23.06.2025,Rulman 6205,"600,00",ADET,"48,00",USD,"34,0174","28.800,00","29.088,00",kullanici2,Teslim Edildi
+4500010168.0,01,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,23.06.2025,Karton Koli No 26,"400,00",ADET,"29,14",USD,"34,0174","11.656,00","13.987,20",yonetici,Teslim Edildi
+4500010168.0,01,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,23.06.2025,Conta Seti 19,"250,00",SET,"142,79",USD,"34,0174","35.697,50","39.267,25",sistem,Teslim Edildi
+4500010175.0,01,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,22.03.2024,Hidrolik Yağ Sınıf 13,"223,011",LT,"199,27",TRY,"1,0000","44.439,40","53.327,28",yonetici,Teslim Edildi
+4500010175.0,01,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,22.03.2024,Temizlik Sıvısı 2,"400,00",LT,"4,12",TRY,"1,0000","1.648,00","1.977,60",yonetici,Teslim Edildi
+4500010175.0,01,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,22.03.2024,Hidrolik Yağ Sınıf 16,"3,00",LT,"5,00",TRY,"1,0000","15,00","15,15",kullanici1,Bekleniyor
+4500010175.0,01,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,22.03.2024,Cıvata M8x40,"48,00",ADET,"3,24",TRY,"1,0000","155,52","186,62",sistem,Teslim Edildi
+4500010175.0,01,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,22.03.2024,Rulman 6211,"6,00",ADET,"6,03",TRY,"1,0000","36,18","36,54",kullanici1,Teslim Edildi
+4500010182.0,03,Uyd Ilgaz Kimya Ltd. Şti.,5977550240,30.08.2024,Somun M26,"48,00",ADET,"13,94",TRY,"1,0000","669,12","802,94",yonetici,Teslim Edildi
+4500010189.0,03,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,30.06.2024,Filtre Kartuş 20,"5,00",ADET,"7,60",USD,"31,9987","38,00","41,80",kullanici1,Teslim Edildi
+4500010189.0,03,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,30.06.2024,Boya Astar Tip 21,"27,029",KG,"4,41",USD,"31,9987","119,20","143,04",sistem,Teslim Edildi
+4500010189.0,03,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,30.06.2024,Cıvata M28x40,"10,00",ADET,"359,43",USD,"31,9987","3.594,30","3.953,73",yonetici,Kısmi Teslim
+4500010196.0,02,Uyd Deniz Teknik A.Ş.,26140991664,08.05.2024,Cıvata M20x40,"9,00",ADET,"98,58",TRY,"1,0000","887,22","1.064,66",kullanici2,Kısmi Teslim
+4500010196.0,02,Uyd Deniz Teknik A.Ş.,26140991664,08.05.2024,Rulman 6205,"6,00",ADET,"124,85",TRY,"1,0000","749,10","898,92",sistem,Bekleniyor
+4500010203.0,02,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,15.12.2024,Kaynak Teli 15 mm,"200,00",KG,"89,30",USD,"33,3409","17.860,00","21.432,00",yonetici,Kısmi Teslim
+4500010203.0,02,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,15.12.2024,Eldiven Nitril No 30,"36,00",PAKET,"23,75",USD,"33,3409","855,00","1.026,00",operator3,Bekleniyor
+4500010203.0,02,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,15.12.2024,Conta Seti 22,"500,00",SET,"47,57",USD,"33,3409","23.785,00","28.542,00",kullanici1,Teslim Edildi
+4500010203.0,02,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,15.12.2024,Temizlik Sıvısı 2,"243,317",LT,"4,85",USD,"33,3409","1.180,09","1.416,11",sistem,Teslim Edildi
+4500010203.0,02,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,15.12.2024,Hidrolik Yağ Sınıf 8,"30,00",LT,"15,49",USD,"33,3409","464,70","557,64",kullanici1,Kısmi Teslim
+4500010203.0,02,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,15.12.2024,Hidrolik Yağ Sınıf 8,"220,570",LT,"70,00",USD,"33,3409","15.439,90","18.527,88",kullanici1,Kısmi Teslim
+4500010210.0,02,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,27.03.2025,Somun M17,"9,00",ADET,"114,65",TRY,"1,0000","1.031,85","1.135,04",operator3,Kısmi Teslim
+4500010210.0,02,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,27.03.2025,Hidrolik Yağ Sınıf 30,"72,00",LT,"15,49",TRY,"1,0000","1.115,28","1.126,43",yonetici,Kısmi Teslim
+4500010210.0,02,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,27.03.2025,Eldiven Nitril No 4,"2,00",PAKET,"75,45",TRY,"1,0000","150,90","181,08",yonetici,Bekleniyor
+4500010217.0,01,Uyd Ilgaz Lojistik San. ve Tic. Ltd. Şti.,8073021570,14.05.2024,Boya Astar Tip 17,"500,00",KG,"358,84",TRY,"1,0000","179.420,00","215.304,00",operator3,Teslim Edildi
+4500010217.0,01,Uyd Ilgaz Lojistik San. ve Tic. Ltd. Şti.,8073021570,14.05.2024,Filtre Kartuş 24,"250,00",ADET,"1,67",TRY,"1,0000","417,50","501,00",kullanici1,Teslim Edildi
+4500010224.0,02,Uyd Poyraz Lojistik Ltd. Şti.,7620088958,30.04.2025,Filtre Kartuş 23,"3,00",ADET,"103,72",TRY,"1,0000","311,16","373,39",sistem,Bekleniyor
+4500010231.0,03,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,24.01.2025,Cıvata M22x40,"5,00",ADET,"19,53",TRY,"1,0000","97,65","107,42",operator3,Teslim Edildi
+4500010231.0,03,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,24.01.2025,Temizlik Sıvısı 4,"10,00",LT,"367,58",TRY,"1,0000","3.675,80","4.410,96",sistem,Teslim Edildi
+4500010231.0,03,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,24.01.2025,Rulman 6205,"15,00",ADET,"85,96",TRY,"1,0000","1.289,40","1.418,34",yonetici,Teslim Edildi
+4500010231.0,03,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,24.01.2025,Eldiven Nitril No 15,"20,00",PAKET,"17,35",TRY,"1,0000","347,00","416,40",operator3,Teslim Edildi
+4500010238.0,01,Uyd Deniz Teknik A.Ş.,26140991664,03.08.2024,Rulman 6228,"200,00",ADET,"3,50",TRY,"1,0000","700,00","840,00",sistem,Teslim Edildi
+4500010238.0,01,Uyd Deniz Teknik A.Ş.,26140991664,03.08.2024,Boya Astar Tip 28,"12,00",KG,"35,45",TRY,"1,0000","425,40","467,94",kullanici1,Teslim Edildi
+4500010238.0,01,Uyd Deniz Teknik A.Ş.,26140991664,03.08.2024,Eldiven Nitril No 14,"1,00",PAKET,"41,00",TRY,"1,0000","41,00","49,20",yonetici,Bekleniyor
+4500010238.0,01,Uyd Deniz Teknik A.Ş.,26140991664,03.08.2024,Somun M17,"400,00",ADET,"34,75",TRY,"1,0000","13.900,00","14.039,00",yonetici,Kısmi Teslim
+4500010238.0,01,Uyd Deniz Teknik A.Ş.,26140991664,03.08.2024,Cıvata M23x40,"60,00",ADET,"22,81",TRY,"1,0000","1.368,60","1.642,32",kullanici1,Kısmi Teslim
+4500010238.0,01,Uyd Deniz Teknik A.Ş.,26140991664,03.08.2024,"Kablo 3x2,5 mm","20,00",M,"11,27",TRY,"1,0000","225,40","270,48",operator3,Teslim Edildi
+4500010245.0,03,Uyd Güneş Lojistik A.Ş.,4172323098,24.06.2024,Eldiven Nitril No 17,"15,00",PAKET,"79,16",TRY,"1,0000","1.187,40","1.424,88",sistem,Kısmi Teslim
+4500010245.0,03,Uyd Güneş Lojistik A.Ş.,4172323098,24.06.2024,Somun M17,"60,00",ADET,"5,07",TRY,"1,0000","304,20","365,04",yonetici,Teslim Edildi
+4500010252.0,01,Uyd Deniz Ambalaj San. ve Tic. Ltd. Şti.,1056167014,08.11.2024,Cıvata M28x40,"5,00",ADET,"135,01",EUR,"37,9906","675,05","742,56",sistem,Teslim Edildi
+4500010252.0,01,Uyd Deniz Ambalaj San. ve Tic. Ltd. Şti.,1056167014,08.11.2024,Temizlik Sıvısı 24,"750,00",LT,"13,88",EUR,"37,9906","10.410,00","11.451,00",kullanici1,Kısmi Teslim
+4500010252.0,01,Uyd Deniz Ambalaj San. ve Tic. Ltd. Şti.,1056167014,08.11.2024,"Kablo 3x19,5 mm","48,00",M,"4,12",EUR,"37,9906","197,76","217,54",kullanici2,Kısmi Teslim
+4500010252.0,01,Uyd Deniz Ambalaj San. ve Tic. Ltd. Şti.,1056167014,08.11.2024,Filtre Kartuş 23,"400,00",ADET,"9,68",EUR,"37,9906","3.872,00","4.646,40",operator3,Teslim Edildi
+4500010259.0,03,Uyd Karan Metal Ltd. Şti.,6311732960,17.12.2024,Temizlik Sıvısı 11,"1.500,00",LT,"80,43",TRY,"1,0000","120.645,00","121.851,45",kullanici2,Teslim Edildi
+4500010266.0,01,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,23.10.2024,Kaynak Teli 28 mm,"172,798",KG,"20,88",TRY,"1,0000","3.608,02","3.644,10",yonetici,Teslim Edildi
+4500010273.0,02,Uyd Güneş Ambalaj San. ve Tic. Ltd. Şti.,9566254651,09.07.2025,Kaynak Teli 4 mm,"137,263",KG,"7,83",TRY,"1,0000","1.074,77","1.182,25",sistem,Teslim Edildi
+4500010273.0,02,Uyd Güneş Ambalaj San. ve Tic. Ltd. Şti.,9566254651,09.07.2025,Filtre Kartuş 20,"300,00",ADET,"24,95",TRY,"1,0000","7.485,00","8.982,00",operator3,Kısmi Teslim
+4500010273.0,02,Uyd Güneş Ambalaj San. ve Tic. Ltd. Şti.,9566254651,09.07.2025,Temizlik Sıvısı 30,"1.000,00",LT,"4,29",TRY,"1,0000","4.290,00","5.148,00",operator3,Teslim Edildi
+4500010273.0,02,Uyd Güneş Ambalaj San. ve Tic. Ltd. Şti.,9566254651,09.07.2025,Boya Astar Tip 7,"1.500,00",KG,"88,01",TRY,"1,0000","132.015,00","158.418,00",kullanici2,Bekleniyor
+4500010273.0,02,Uyd Güneş Ambalaj San. ve Tic. Ltd. Şti.,9566254651,09.07.2025,Somun M26,"500,00",ADET,"61,00",TRY,"1,0000","30.500,00","36.600,00",sistem,Teslim Edildi
+4500010280.0,01,Uyd Ormanlı Metal A.Ş.,4224754011,10.04.2024,Kaynak Teli 28 mm,"35,045",KG,"114,67",USD,"35,3668","4.018,61","4.822,33",operator3,Bekleniyor
+4500010280.0,01,Uyd Ormanlı Metal A.Ş.,4224754011,10.04.2024,Temizlik Sıvısı 24,"150,00",LT,"43,34",USD,"35,3668","6.501,00","7.801,20",yonetici,Kısmi Teslim
+4500010287.0,01,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,28.01.2024,Eldiven Nitril No 17,"6,00",PAKET,"28,80",TRY,"1,0000","172,80","207,36",operator3,Bekleniyor
+4500010287.0,01,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,28.01.2024,Hidrolik Yağ Sınıf 19,"500,00",LT,"33,88",TRY,"1,0000","16.940,00","17.109,40",kullanici1,Teslim Edildi
+4500010287.0,01,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,28.01.2024,Eldiven Nitril No 14,"40,00",PAKET,"3,96",TRY,"1,0000","158,40","174,24",sistem,Teslim Edildi
+4500010294.0,02,Uyd Güneş Yapı San. ve Tic. Ltd. Şti.,6527558288,24.01.2025,Kaynak Teli 17 mm,"60,00",KG,"36,12",EUR,"36,4541","2.167,20","2.600,64",operator3,Teslim Edildi
+4500010294.0,02,Uyd Güneş Yapı San. ve Tic. Ltd. Şti.,6527558288,24.01.2025,"Kablo 3x11,5 mm","40,00",M,"35,28",EUR,"36,4541","1.411,20","1.693,44",kullanici2,Teslim Edildi
+4500010294.0,02,Uyd Güneş Yapı San. ve Tic. Ltd. Şti.,6527558288,24.01.2025,Somun M19,"6,00",ADET,"43,16",EUR,"36,4541","258,96","310,75",operator3,Teslim Edildi
+4500010294.0,02,Uyd Güneş Yapı San. ve Tic. Ltd. Şti.,6527558288,24.01.2025,Temizlik Sıvısı 2,"3,00",LT,"17,63",EUR,"36,4541","52,89","53,42",kullanici1,Kısmi Teslim
+4500010294.0,02,Uyd Güneş Yapı San. ve Tic. Ltd. Şti.,6527558288,24.01.2025,Karton Koli No 13,"500,00",ADET,"129,02",EUR,"36,4541","64.510,00","77.412,00",kullanici2,Bekleniyor
+4500010294.0,02,Uyd Güneş Yapı San. ve Tic. Ltd. Şti.,6527558288,24.01.2025,Somun M19,"200,00",ADET,"7,03",EUR,"36,4541","1.406,00","1.687,20",sistem,Teslim Edildi
+4500010301.0,01,Uyd Ilgaz Kimya Ltd. Şti.,5977550240,17.02.2025,Hidrolik Yağ Sınıf 8,"4,00",LT,"3,00",EUR,"34,8150","12,00","12,12",kullanici1,Teslim Edildi
+4500010301.0,01,Uyd Ilgaz Kimya Ltd. Şti.,5977550240,17.02.2025,Somun M5,"20,00",ADET,"9,52",EUR,"34,8150","190,40","192,30",sistem,Bekleniyor
+4500010301.0,01,Uyd Ilgaz Kimya Ltd. Şti.,5977550240,17.02.2025,Boya Astar Tip 21,"85,594",KG,"24,00",EUR,"34,8150","2.054,26","2.074,80",yonetici,Kısmi Teslim
+4500010301.0,01,Uyd Ilgaz Kimya Ltd. Şti.,5977550240,17.02.2025,Rulman 6204,"24,00",ADET,"77,57",EUR,"34,8150","1.861,68","2.234,02",operator3,Teslim Edildi
+4500010308.0,03,Uyd Ilgaz Kimya A.Ş.,6615573792,10.02.2024,Boya Astar Tip 24,"5,00",KG,"31,92",TRY,"1,0000","159,60","191,52",kullanici2,Teslim Edildi
+4500010308.0,03,Uyd Ilgaz Kimya A.Ş.,6615573792,10.02.2024,Eldiven Nitril No 15,"300,00",PAKET,"7,28",TRY,"1,0000","2.184,00","2.402,40",operator3,Teslim Edildi
+4500010308.0,03,Uyd Ilgaz Kimya A.Ş.,6615573792,10.02.2024,Karton Koli No 4,"9,00",ADET,"56,90",TRY,"1,0000","512,10","517,22",kullanici1,Teslim Edildi
+4500010308.0,03,Uyd Ilgaz Kimya A.Ş.,6615573792,10.02.2024,Filtre Kartuş 21,"60,00",ADET,"358,61",TRY,"1,0000","21.516,60","25.819,92",operator3,Kısmi Teslim
+4500010308.0,03,Uyd Ilgaz Kimya A.Ş.,6615573792,10.02.2024,Hidrolik Yağ Sınıf 5,"30,00",LT,"39,59",TRY,"1,0000","1.187,70","1.425,24",operator3,Bekleniyor
+4500010308.0,03,Uyd Ilgaz Kimya A.Ş.,6615573792,10.02.2024,Temizlik Sıvısı 13,"211,488",LT,"73,92",TRY,"1,0000","15.633,19","18.759,83",yonetici,Bekleniyor
+4500010315.0,01,Uyd Ilgaz Kimya Ltd. Şti.,5977550240,27.07.2024,Hidrolik Yağ Sınıf 5,"750,00",LT,"17,65",TRY,"1,0000","13.237,50","14.561,25",sistem,Kısmi Teslim
+4500010315.0,01,Uyd Ilgaz Kimya Ltd. Şti.,5977550240,27.07.2024,Hidrolik Yağ Sınıf 5,"220,547",LT,"75,77",TRY,"1,0000","16.710,85","16.877,96",sistem,Teslim Edildi
+4500010315.0,01,Uyd Ilgaz Kimya Ltd. Şti.,5977550240,27.07.2024,Rulman 6205,"60,00",ADET,"6,03",TRY,"1,0000","361,80","397,98",sistem,Kısmi Teslim
+4500010322.0,01,Uyd Özgür Lojistik A.Ş.,8758269801,14.11.2024,Hidrolik Yağ Sınıf 13,"79,048",LT,"2,03",USD,"31,6944","160,47","192,56",yonetici,Teslim Edildi
+4500010329.0,01,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,14.01.2024,Eldiven Nitril No 15,"36,00",PAKET,"8,47",TRY,"1,0000","304,92","365,90",sistem,Teslim Edildi
+4500010336.0,03,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,13.02.2024,Conta Seti 22,"150,00",SET,"98,71",EUR,"36,9461","14.806,50","16.287,15",kullanici1,Teslim Edildi
+4500010336.0,03,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,13.02.2024,"Kablo 3x30,5 mm","1.000,00",M,"6,00",EUR,"36,9461","6.000,00","6.060,00",yonetici,Teslim Edildi
+4500010336.0,03,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,13.02.2024,Cıvata M8x40,"4,00",ADET,"9,81",EUR,"36,9461","39,24","39,63",sistem,Teslim Edildi
+4500010336.0,03,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,13.02.2024,Cıvata M8x40,"1,00",ADET,"23,23",EUR,"36,9461","23,23","27,88",kullanici1,Bekleniyor
+4500010336.0,03,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,13.02.2024,"Kablo 3x18,5 mm","1.500,00",M,"36,15",EUR,"36,9461","54.225,00","65.070,00",kullanici1,Kısmi Teslim
+4500010343.0,01,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,05.10.2024,Rulman 6209,"200,00",ADET,"41,78",TRY,"1,0000","8.356,00","10.027,20",kullanici2,Teslim Edildi
+4500010343.0,01,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,05.10.2024,Kaynak Teli 4 mm,"150,00",KG,"260,32",TRY,"1,0000","39.048,00","39.438,48",yonetici,Teslim Edildi
+4500010343.0,01,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,05.10.2024,Somun M17,"1.500,00",ADET,"60,29",TRY,"1,0000","90.435,00","91.339,35",kullanici2,Kısmi Teslim
+4500010343.0,01,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,05.10.2024,Conta Seti 22,"20,00",SET,"43,58",TRY,"1,0000","871,60","1.045,92",kullanici2,Teslim Edildi
+4500010343.0,01,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,05.10.2024,Rulman 6213,"2,00",ADET,"101,00",TRY,"1,0000","202,00","242,40",sistem,Teslim Edildi
+4500010343.0,01,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,05.10.2024,Somun M26,"3,00",ADET,"62,87",TRY,"1,0000","188,61","207,47",sistem,Kısmi Teslim
+4500010350.0,01,Uyd Ilgaz Teknik Tic. A.Ş.,10332245314,15.08.2025,"Kablo 3x2,5 mm","9,00",M,"35,14",TRY,"1,0000","316,26","379,51",sistem,Teslim Edildi
+4500010350.0,01,Uyd Ilgaz Teknik Tic. A.Ş.,10332245314,15.08.2025,Hidrolik Yağ Sınıf 2,"36,00",LT,"15,80",TRY,"1,0000","568,80","682,56",sistem,Teslim Edildi
+4500010357.0,03,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,01.07.2025,Rulman 6213,"1,00",ADET,"55,59",TRY,"1,0000","55,59","66,71",operator3,Bekleniyor
+4500010364.0,01,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,27.09.2024,Kaynak Teli 15 mm,"87,925",KG,"22,46",TRY,"1,0000","1.974,80","2.369,76",operator3,Teslim Edildi
+4500010364.0,01,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,27.09.2024,Somun M19,"6,00",ADET,"103,34",TRY,"1,0000","620,04","744,05",yonetici,Teslim Edildi
+4500010364.0,01,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,27.09.2024,Boya Astar Tip 7,"208,426",KG,"360,63",TRY,"1,0000","75.164,67","82.681,14",kullanici2,Teslim Edildi
+4500010364.0,01,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,27.09.2024,Cıvata M23x40,"1.000,00",ADET,"66,07",TRY,"1,0000","66.070,00","79.284,00",sistem,Teslim Edildi
+4500010364.0,01,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,27.09.2024,"Kablo 3x11,5 mm","1,00",M,"26,49",TRY,"1,0000","26,49","26,75",sistem,Bekleniyor
+4500010371.0,03,Uyd Özgür Plastik San. ve Tic. Ltd. Şti.,84965771366,03.07.2025,Eldiven Nitril No 14,"20,00",PAKET,"15,44",EUR,"37,9107","308,80","339,68",kullanici1,Kısmi Teslim
+4500010378.0,01,Uyd Çınar Kimya Tic. A.Ş.,2040560868,13.05.2025,Somun M17,"20,00",ADET,"93,57",TRY,"1,0000","1.871,40","2.245,68",sistem,Teslim Edildi
+4500010385.0,02,Uyd Kaya Makina Ltd. Şti.,7183066998,15.07.2024,Karton Koli No 4,"6,00",ADET,"58,79",TRY,"1,0000","352,74","388,01",yonetici,Teslim Edildi
+4500010385.0,02,Uyd Kaya Makina Ltd. Şti.,7183066998,15.07.2024,Temizlik Sıvısı 21,"100,00",LT,"70,92",TRY,"1,0000","7.092,00","7.162,92",sistem,Bekleniyor
+4500010385.0,02,Uyd Kaya Makina Ltd. Şti.,7183066998,15.07.2024,"Kablo 3x18,5 mm","30,00",M,"8,79",TRY,"1,0000","263,70","316,44",kullanici2,Teslim Edildi
+4500010385.0,02,Uyd Kaya Makina Ltd. Şti.,7183066998,15.07.2024,Hidrolik Yağ Sınıf 7,"11,146",LT,"14,24",TRY,"1,0000","158,72","160,31",operator3,Bekleniyor
+4500010385.0,02,Uyd Kaya Makina Ltd. Şti.,7183066998,15.07.2024,Hidrolik Yağ Sınıf 30,"54,209",LT,"155,95",TRY,"1,0000","8.453,89","10.144,67",yonetici,Kısmi Teslim
+4500010385.0,02,Uyd Kaya Makina Ltd. Şti.,7183066998,15.07.2024,Conta Seti 22,"300,00",SET,"159,83",TRY,"1,0000","47.949,00","48.428,49",sistem,Kısmi Teslim
+4500010392.0,01,Uyd Irmak Hırdavat Ltd. Şti.,2907200642,06.07.2024,Karton Koli No 7,"10,00",ADET,"232,92",TRY,"1,0000","2.329,20","2.562,12",sistem,Bekleniyor
+4500010392.0,01,Uyd Irmak Hırdavat Ltd. Şti.,2907200642,06.07.2024,Boya Astar Tip 6,"150,377",KG,"105,92",TRY,"1,0000","15.927,93","19.113,52",yonetici,Teslim Edildi
+4500010392.0,01,Uyd Irmak Hırdavat Ltd. Şti.,2907200642,06.07.2024,Hidrolik Yağ Sınıf 30,"89,908",LT,"22,93",TRY,"1,0000","2.061,59","2.473,91",kullanici1,Bekleniyor
+4500010392.0,01,Uyd Irmak Hırdavat Ltd. Şti.,2907200642,06.07.2024,Hidrolik Yağ Sınıf 15,"129,414",LT,"13,13",TRY,"1,0000","1.699,21","1.716,20",operator3,Teslim Edildi
+4500010392.0,01,Uyd Irmak Hırdavat Ltd. Şti.,2907200642,06.07.2024,Boya Astar Tip 14,"246,229",KG,"14,78",TRY,"1,0000","3.639,26","4.367,11",operator3,Teslim Edildi
+4500010392.0,01,Uyd Irmak Hırdavat Ltd. Şti.,2907200642,06.07.2024,Cıvata M22x40,"150,00",ADET,"47,89",TRY,"1,0000","7.183,50","8.620,20",kullanici2,Kısmi Teslim
+4500010399.0,02,Uyd Ormanlı Elektrik A.Ş.,7170307602,24.06.2024,Boya Astar Tip 7,"8,290",KG,"157,63",TRY,"1,0000","1.306,75","1.568,10",operator3,Bekleniyor
+4500010399.0,02,Uyd Ormanlı Elektrik A.Ş.,7170307602,24.06.2024,Boya Astar Tip 17,"159,837",KG,"36,67",TRY,"1,0000","5.861,22","6.447,34",operator3,Kısmi Teslim
+4500010406.0,03,Uyd Özgür Metal Tic. A.Ş.,2047381240,29.07.2024,Kaynak Teli 30 mm,"2,00",KG,"6,41",USD,"35,0680","12,82","14,10",kullanici2,Bekleniyor
+4500010406.0,03,Uyd Özgür Metal Tic. A.Ş.,2047381240,29.07.2024,Boya Astar Tip 8,"6,00",KG,"63,91",USD,"35,0680","383,46","460,15",kullanici1,Bekleniyor
+4500010406.0,03,Uyd Özgür Metal Tic. A.Ş.,2047381240,29.07.2024,Conta Seti 14,"5,00",SET,"6,62",USD,"35,0680","33,10","36,41",yonetici,Teslim Edildi
+4500010406.0,03,Uyd Özgür Metal Tic. A.Ş.,2047381240,29.07.2024,Eldiven Nitril No 14,"24,00",PAKET,"40,75",USD,"35,0680","978,00","1.173,60",sistem,Teslim Edildi
+4500010406.0,03,Uyd Özgür Metal Tic. A.Ş.,2047381240,29.07.2024,Boya Astar Tip 21,"2,00",KG,"25,76",USD,"35,0680","51,52","61,82",kullanici2,Bekleniyor
+4500010413.0,01,Uyd Güneş Yapı San. ve Tic. Ltd. Şti.,6527558288,04.07.2025,Boya Astar Tip 23,"600,00",KG,"33,07",TRY,"1,0000","19.842,00","20.040,42",kullanici1,Teslim Edildi
+4500010413.0,01,Uyd Güneş Yapı San. ve Tic. Ltd. Şti.,6527558288,04.07.2025,Somun M21,"10,00",ADET,"97,50",TRY,"1,0000","975,00","1.170,00",kullanici1,Teslim Edildi
+4500010420.0,01,Uyd Atlas Makina A.Ş.,6110023304,15.12.2024,Kaynak Teli 18 mm,"209,430",KG,"424,77",TRY,"1,0000","88.959,58","97.855,54",operator3,Teslim Edildi
+4500010420.0,01,Uyd Atlas Makina A.Ş.,6110023304,15.12.2024,Temizlik Sıvısı 24,"100,00",LT,"41,36",TRY,"1,0000","4.136,00","4.549,60",kullanici2,Teslim Edildi
+4500010420.0,01,Uyd Atlas Makina A.Ş.,6110023304,15.12.2024,Boya Astar Tip 24,"15,00",KG,"30,77",TRY,"1,0000","461,55","466,17",kullanici1,Kısmi Teslim
+4500010427.0,03,Uyd Özgür Kimya Ltd. Şti.,96039547654,03.09.2024,Eldiven Nitril No 4,"10,00",PAKET,"119,00",TRY,"1,0000","1.190,00","1.201,90",yonetici,Kısmi Teslim
+4500010427.0,03,Uyd Özgür Kimya Ltd. Şti.,96039547654,03.09.2024,Boya Astar Tip 23,"40,00",KG,"281,05",TRY,"1,0000","11.242,00","13.490,40",sistem,Teslim Edildi
+4500010427.0,03,Uyd Özgür Kimya Ltd. Şti.,96039547654,03.09.2024,Cıvata M2x40,"24,00",ADET,"34,73",TRY,"1,0000","833,52","841,86",kullanici2,Teslim Edildi
+4500010427.0,03,Uyd Özgür Kimya Ltd. Şti.,96039547654,03.09.2024,Hidrolik Yağ Sınıf 30,"30,00",LT,"128,92",TRY,"1,0000","3.867,60","3.906,28",kullanici2,Teslim Edildi
+4500010434.0,02,Uyd Poyraz Kimya San. ve Tic. Ltd. Şti.,5029921488,10.03.2025,Cıvata M26x40,"500,00",ADET,"63,04",USD,"32,8850","31.520,00","37.824,00",operator3,Bekleniyor
+4500010441.0,01,Uyd Ilgaz Kimya A.Ş.,6615573792,09.07.2025,Boya Astar Tip 27,"500,00",KG,"38,52",TRY,"1,0000","19.260,00","23.112,00",kullanici2,Kısmi Teslim
+4500010441.0,01,Uyd Ilgaz Kimya A.Ş.,6615573792,09.07.2025,Conta Seti 13,"3,00",SET,"385,81",TRY,"1,0000","1.157,43","1.169,00",sistem,Teslim Edildi
+4500010441.0,01,Uyd Ilgaz Kimya A.Ş.,6615573792,09.07.2025,Temizlik Sıvısı 26,"187,226",LT,"5,00",TRY,"1,0000","936,13","1.123,36",kullanici1,Bekleniyor
+4500010441.0,01,Uyd Ilgaz Kimya A.Ş.,6615573792,09.07.2025,Somun M21,"20,00",ADET,"16,31",TRY,"1,0000","326,20","329,46",operator3,Teslim Edildi
+4500010441.0,01,Uyd Ilgaz Kimya A.Ş.,6615573792,09.07.2025,"Kablo 3x24,5 mm","750,00",M,"50,28",TRY,"1,0000","37.710,00","38.087,10",yonetici,Kısmi Teslim
+4500010441.0,01,Uyd Ilgaz Kimya A.Ş.,6615573792,09.07.2025,"Kablo 3x20,5 mm","150,00",M,"86,41",TRY,"1,0000","12.961,50","15.553,80",kullanici2,Teslim Edildi
+4500010448.0,03,Uyd Ormanlı Metal A.Ş.,4224754011,13.03.2025,Somun M17,"36,00",ADET,"44,33",USD,"35,4328","1.595,88","1.915,06",yonetici,Kısmi Teslim
+4500010448.0,03,Uyd Ormanlı Metal A.Ş.,4224754011,13.03.2025,Filtre Kartuş 4,"50,00",ADET,"5,92",USD,"35,4328","296,00","355,20",kullanici2,Teslim Edildi
+4500010455.0,01,Uyd Bulut Metal Ltd. Şti.,0364262120,23.06.2024,Hidrolik Yağ Sınıf 13,"6,067",LT,"64,00",TRY,"1,0000","388,29","427,12",operator3,Kısmi Teslim
+4500010455.0,01,Uyd Bulut Metal Ltd. Şti.,0364262120,23.06.2024,Eldiven Nitril No 17,"60,00",PAKET,"533,57",TRY,"1,0000","32.014,20","38.417,04",sistem,Kısmi Teslim
+4500010455.0,01,Uyd Bulut Metal Ltd. Şti.,0364262120,23.06.2024,Boya Astar Tip 6,"214,772",KG,"73,24",TRY,"1,0000","15.729,90","15.887,20",kullanici2,Teslim Edildi
+4500010455.0,01,Uyd Bulut Metal Ltd. Şti.,0364262120,23.06.2024,Boya Astar Tip 6,"202,685",KG,"87,11",TRY,"1,0000","17.655,89","21.187,07",sistem,Teslim Edildi
+4500010455.0,01,Uyd Bulut Metal Ltd. Şti.,0364262120,23.06.2024,Eldiven Nitril No 28,"500,00",PAKET,"34,50",TRY,"1,0000","17.250,00","18.975,00",kullanici2,Kısmi Teslim
+4500010455.0,01,Uyd Bulut Metal Ltd. Şti.,0364262120,23.06.2024,Filtre Kartuş 8,"500,00",ADET,"82,00",TRY,"1,0000","41.000,00","49.200,00",yonetici,Kısmi Teslim
+4500010462.0,03,Uyd Poyraz Lojistik Ltd. Şti.,7620088958,28.04.2024,Karton Koli No 13,"2,00",ADET,"44,36",TRY,"1,0000","88,72","106,46",yonetici,Teslim Edildi
+4500010462.0,03,Uyd Poyraz Lojistik Ltd. Şti.,7620088958,28.04.2024,Eldiven Nitril No 27,"10,00",PAKET,"122,14",TRY,"1,0000","1.221,40","1.465,68",yonetici,Teslim Edildi
+4500010462.0,03,Uyd Poyraz Lojistik Ltd. Şti.,7620088958,28.04.2024,Cıvata M28x40,"150,00",ADET,"23,04",TRY,"1,0000","3.456,00","4.147,20",yonetici,Bekleniyor
+4500010462.0,03,Uyd Poyraz Lojistik Ltd. Şti.,7620088958,28.04.2024,Kaynak Teli 30 mm,"112,032",KG,"68,98",TRY,"1,0000","7.727,97","9.273,56",sistem,Kısmi Teslim
+4500010469.0,03,Uyd Özgür Metal Tic. A.Ş.,3471406946,26.07.2024,Kaynak Teli 18 mm,"100,00",KG,"33,46",TRY,"1,0000","3.346,00","3.680,60",kullanici2,Teslim Edildi
+4500010476.0,01,Uyd Özgür Ambalaj A.Ş.,5061599821,23.01.2025,Eldiven Nitril No 14,"6,00",PAKET,"257,40",TRY,"1,0000","1.544,40","1.559,84",yonetici,Teslim Edildi
+4500010483.0,01,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,28.11.2024,Karton Koli No 26,"5,00",ADET,"26,78",TRY,"1,0000","133,90","135,24",kullanici1,Teslim Edildi
+4500010483.0,01,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,28.11.2024,Eldiven Nitril No 23,"750,00",PAKET,"113,19",TRY,"1,0000","84.892,50","85.741,43",yonetici,Bekleniyor
+4500010483.0,01,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,28.11.2024,Kaynak Teli 15 mm,"24,00",KG,"21,04",TRY,"1,0000","504,96","605,95",operator3,Bekleniyor
+4500010490.0,01,Uyd Poyraz Kimya Tic. A.Ş.,38779012658,29.11.2024,Eldiven Nitril No 12,"24,00",PAKET,"7,62",TRY,"1,0000","182,88","184,71",yonetici,Kısmi Teslim
+4500010490.0,01,Uyd Poyraz Kimya Tic. A.Ş.,38779012658,29.11.2024,Cıvata M12x40,"30,00",ADET,"94,88",TRY,"1,0000","2.846,40","3.131,04",kullanici2,Teslim Edildi
+4500010490.0,01,Uyd Poyraz Kimya Tic. A.Ş.,38779012658,29.11.2024,Cıvata M9x40,"60,00",ADET,"68,15",TRY,"1,0000","4.089,00","4.497,90",kullanici1,Teslim Edildi
+4500010490.0,01,Uyd Poyraz Kimya Tic. A.Ş.,38779012658,29.11.2024,"Kablo 3x11,5 mm","500,00",M,"246,64",TRY,"1,0000","123.320,00","147.984,00",yonetici,Kısmi Teslim
+4500010497.0,03,Uyd Ilgaz Kimya Ltd. Şti.,5977550240,05.04.2024,Karton Koli No 19,"40,00",ADET,"12,05",TRY,"1,0000","482,00","486,82",operator3,Kısmi Teslim
+4500010497.0,03,Uyd Ilgaz Kimya Ltd. Şti.,5977550240,05.04.2024,Conta Seti 28,"15,00",SET,"33,19",TRY,"1,0000","497,85","502,83",yonetici,Bekleniyor
+4500010497.0,03,Uyd Ilgaz Kimya Ltd. Şti.,5977550240,05.04.2024,Karton Koli No 20,"1,00",ADET,"27,95",TRY,"1,0000","27,95","33,54",kullanici2,Teslim Edildi
+4500010504.0,03,Uyd Pınar Yapı A.Ş.,9857229690,02.12.2024,Filtre Kartuş 21,"250,00",ADET,"27,06",TRY,"1,0000","6.765,00","7.441,50",kullanici1,Kısmi Teslim
+4500010504.0,03,Uyd Pınar Yapı A.Ş.,9857229690,02.12.2024,Hidrolik Yağ Sınıf 12,"205,477",LT,"32,36",TRY,"1,0000","6.649,24","7.314,16",sistem,Teslim Edildi
+4500010504.0,03,Uyd Pınar Yapı A.Ş.,9857229690,02.12.2024,Karton Koli No 20,"2,00",ADET,"3,66",TRY,"1,0000","7,32","8,78",kullanici1,Teslim Edildi
+4500010504.0,03,Uyd Pınar Yapı A.Ş.,9857229690,02.12.2024,Cıvata M26x40,"300,00",ADET,"41,34",TRY,"1,0000","12.402,00","13.642,20",sistem,Teslim Edildi
+4500010511.0,01,Uyd Pınar Teknik San. ve Tic. Ltd. Şti.,0329792327,22.05.2024,Kaynak Teli 14 mm,"72,00",KG,"124,42",USD,"33,7193","8.958,24","9.047,82",yonetici,Kısmi Teslim
+4500010511.0,01,Uyd Pınar Teknik San. ve Tic. Ltd. Şti.,0329792327,22.05.2024,Kaynak Teli 15 mm,"4,00",KG,"8,69",USD,"33,7193","34,76","41,71",yonetici,Kısmi Teslim
+4500010511.0,01,Uyd Pınar Teknik San. ve Tic. Ltd. Şti.,0329792327,22.05.2024,Temizlik Sıvısı 21,"166,703",LT,"40,03",USD,"33,7193","6.673,12","7.340,43",kullanici1,Teslim Edildi
+4500010511.0,01,Uyd Pınar Teknik San. ve Tic. Ltd. Şti.,0329792327,22.05.2024,Somun M19,"150,00",ADET,"2,45",USD,"33,7193","367,50","404,25",operator3,Teslim Edildi
+4500010511.0,01,Uyd Pınar Teknik San. ve Tic. Ltd. Şti.,0329792327,22.05.2024,"Kablo 3x2,5 mm","15,00",M,"6,52",USD,"33,7193","97,80","117,36",yonetici,Teslim Edildi
+4500010511.0,01,Uyd Pınar Teknik San. ve Tic. Ltd. Şti.,0329792327,22.05.2024,Filtre Kartuş 23,"200,00",ADET,"9,76",USD,"33,7193","1.952,00","2.147,20",yonetici,Teslim Edildi
+4500010518.0,01,Uyd Poyraz Elektrik San. ve Tic. Ltd. Şti.,8941488595,04.04.2025,Filtre Kartuş 21,"24,00",ADET,"49,00",TRY,"1,0000","1.176,00","1.411,20",sistem,Teslim Edildi
+4500010525.0,01,Uyd Çınar Teknik Tic. A.Ş.,3747662993,16.05.2024,Cıvata M28x40,"1.000,00",ADET,"61,26",TRY,"1,0000","61.260,00","73.512,00",operator3,Teslim Edildi
+4500010532.0,03,Uyd Güneş Ambalaj San. ve Tic. Ltd. Şti.,9566254651,09.02.2024,Filtre Kartuş 13,"3,00",ADET,"517,81",TRY,"1,0000","1.553,43","1.864,12",yonetici,Teslim Edildi
+4500010532.0,03,Uyd Güneş Ambalaj San. ve Tic. Ltd. Şti.,9566254651,09.02.2024,Rulman 6209,"20,00",ADET,"82,06",TRY,"1,0000","1.641,20","1.969,44",yonetici,Kısmi Teslim
+4500010532.0,03,Uyd Güneş Ambalaj San. ve Tic. Ltd. Şti.,9566254651,09.02.2024,"Kablo 3x24,5 mm","500,00",M,"36,00",TRY,"1,0000","18.000,00","21.600,00",yonetici,Teslim Edildi
+4500010532.0,03,Uyd Güneş Ambalaj San. ve Tic. Ltd. Şti.,9566254651,09.02.2024,Cıvata M20x40,"40,00",ADET,"7,08",TRY,"1,0000","283,20","339,84",yonetici,Kısmi Teslim
+4500010539.0,02,Uyd Ilgaz Lojistik San. ve Tic. Ltd. Şti.,8073021570,10.05.2024,Conta Seti 26,"100,00",SET,"82,23",TRY,"1,0000","8.223,00","8.305,23",sistem,Bekleniyor
+4500010539.0,02,Uyd Ilgaz Lojistik San. ve Tic. Ltd. Şti.,8073021570,10.05.2024,Filtre Kartuş 21,"2,00",ADET,"185,20",TRY,"1,0000","370,40","374,10",kullanici1,Teslim Edildi
+4500010539.0,02,Uyd Ilgaz Lojistik San. ve Tic. Ltd. Şti.,8073021570,10.05.2024,Rulman 6209,"600,00",ADET,"23,06",TRY,"1,0000","13.836,00","15.219,60",kullanici2,Kısmi Teslim
+4500010539.0,02,Uyd Ilgaz Lojistik San. ve Tic. Ltd. Şti.,8073021570,10.05.2024,Karton Koli No 19,"500,00",ADET,"2,77",TRY,"1,0000","1.385,00","1.523,50",operator3,Kısmi Teslim
+4500010546.0,02,Uyd Deniz Yapı San. ve Tic. Ltd. Şti.,9095145471,02.08.2025,Eldiven Nitril No 30,"1,00",PAKET,"5,10",USD,"33,2800","5,10","6,12",yonetici,Bekleniyor
+4500010546.0,02,Uyd Deniz Yapı San. ve Tic. Ltd. Şti.,9095145471,02.08.2025,Eldiven Nitril No 23,"150,00",PAKET,"99,04",USD,"33,2800","14.856,00","17.827,20",yonetici,Teslim Edildi
+4500010553.0,01,Uyd Pınar Yapı A.Ş.,9857229690,10.01.2025,Karton Koli No 7,"1,00",ADET,"1.545,07",TRY,"1,0000","1.545,07","1.560,52",operator3,Bekleniyor
+4500010553.0,01,Uyd Pınar Yapı A.Ş.,9857229690,10.01.2025,Temizlik Sıvısı 2,"300,00",LT,"119,00",TRY,"1,0000","35.700,00","36.057,00",sistem,Teslim Edildi
+4500010560.0,02,Uyd Çınar Teknik Tic. A.Ş.,3747662993,04.04.2024,Eldiven Nitril No 23,"3,00",PAKET,"205,00",USD,"34,2291","615,00","738,00",yonetici,Teslim Edildi
+4500010560.0,02,Uyd Çınar Teknik Tic. A.Ş.,3747662993,04.04.2024,"Kablo 3x18,5 mm","60,00",M,"8,84",USD,"34,2291","530,40","636,48",sistem,Teslim Edildi
+4500010560.0,02,Uyd Çınar Teknik Tic. A.Ş.,3747662993,04.04.2024,Somun M5,"15,00",ADET,"42,00",USD,"34,2291","630,00","636,30",kullanici1,Kısmi Teslim
+4500010567.0,03,Uyd Irmak Hırdavat Ltd. Şti.,2907200642,09.01.2024,Hidrolik Yağ Sınıf 2,"185,097",LT,"24,10",TRY,"1,0000","4.460,84","4.906,92",kullanici2,Teslim Edildi
+4500010567.0,03,Uyd Irmak Hırdavat Ltd. Şti.,2907200642,09.01.2024,Eldiven Nitril No 27,"72,00",PAKET,"10,23",TRY,"1,0000","736,56","743,93",kullanici2,Teslim Edildi
+4500010567.0,03,Uyd Irmak Hırdavat Ltd. Şti.,2907200642,09.01.2024,Hidrolik Yağ Sınıf 16,"24,00",LT,"258,30",TRY,"1,0000","6.199,20","7.439,04",kullanici2,Kısmi Teslim
+4500010567.0,03,Uyd Irmak Hırdavat Ltd. Şti.,2907200642,09.01.2024,Cıvata M2x40,"250,00",ADET,"22,58",TRY,"1,0000","5.645,00","6.774,00",sistem,Kısmi Teslim
+4500010567.0,03,Uyd Irmak Hırdavat Ltd. Şti.,2907200642,09.01.2024,Conta Seti 14,"20,00",SET,"511,55",TRY,"1,0000","10.231,00","12.277,20",sistem,Teslim Edildi
+4500010574.0,03,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,12.04.2025,Boya Astar Tip 21,"77,070",KG,"57,98",TRY,"1,0000","4.468,52","5.362,22",yonetici,Teslim Edildi
+4500010574.0,03,Uyd Kaya Teknik San. ve Tic. Ltd. Şti.,8893418342,12.04.2025,Temizlik Sıvısı 8,"88,995",LT,"3,72",TRY,"1,0000","331,06","397,27",kullanici1,Teslim Edildi
+4500010581.0,01,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,07.09.2024,Somun M17,"40,00",ADET,"223,07",TRY,"1,0000","8.922,80","9.815,08",yonetici,Teslim Edildi
+4500010581.0,01,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,07.09.2024,Cıvata M28x40,"9,00",ADET,"9,72",TRY,"1,0000","87,48","104,98",operator3,Teslim Edildi
+4500010581.0,01,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,07.09.2024,Filtre Kartuş 13,"300,00",ADET,"202,32",TRY,"1,0000","60.696,00","66.765,60",operator3,Kısmi Teslim
+4500010581.0,01,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,07.09.2024,"Kablo 3x11,5 mm","48,00",M,"19,53",TRY,"1,0000","937,44","1.124,93",yonetici,Teslim Edildi
+4500010581.0,01,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,07.09.2024,Boya Astar Tip 7,"400,00",KG,"3,54",TRY,"1,0000","1.416,00","1.699,20",operator3,Teslim Edildi
+4500010581.0,01,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,07.09.2024,Cıvata M28x40,"24,00",ADET,"45,33",TRY,"1,0000","1.087,92","1.305,50",kullanici2,Teslim Edildi
+4500010588.0,01,Uyd Güneş Kimya Ltd. Şti.,4279287756,26.04.2024,Boya Astar Tip 8,"100,00",KG,"30,33",TRY,"1,0000","3.033,00","3.063,33",operator3,Teslim Edildi
+4500010588.0,01,Uyd Güneş Kimya Ltd. Şti.,4279287756,26.04.2024,Cıvata M9x40,"750,00",ADET,"7,16",TRY,"1,0000","5.370,00","6.444,00",yonetici,Bekleniyor
+4500010588.0,01,Uyd Güneş Kimya Ltd. Şti.,4279287756,26.04.2024,Eldiven Nitril No 30,"300,00",PAKET,"6,21",TRY,"1,0000","1.863,00","1.881,63",kullanici1,Kısmi Teslim
+4500010588.0,01,Uyd Güneş Kimya Ltd. Şti.,4279287756,26.04.2024,Hidrolik Yağ Sınıf 7,"36,00",LT,"74,00",TRY,"1,0000","2.664,00","3.196,80",operator3,Teslim Edildi
+4500010595.0,02,Uyd Ergin Ambalaj San. ve Tic. Ltd. Şti.,7416299867,12.03.2024,Temizlik Sıvısı 26,"3,00",LT,"12,00",TRY,"1,0000","36,00","39,60",kullanici2,Bekleniyor
+4500010595.0,02,Uyd Ergin Ambalaj San. ve Tic. Ltd. Şti.,7416299867,12.03.2024,Temizlik Sıvısı 26,"131,957",LT,"114,54",TRY,"1,0000","15.114,35","15.265,49",operator3,Teslim Edildi
+4500010595.0,02,Uyd Ergin Ambalaj San. ve Tic. Ltd. Şti.,7416299867,12.03.2024,Rulman 6223,"24,00",ADET,"207,37",TRY,"1,0000","4.976,88","5.026,65",kullanici2,Teslim Edildi
+4500010602.0,01,Uyd Poyraz Elektrik San. ve Tic. Ltd. Şti.,8941488595,08.05.2025,Boya Astar Tip 23,"15,483",KG,"11,04",USD,"32,0826","170,93","205,12",sistem,Teslim Edildi
+4500010602.0,01,Uyd Poyraz Elektrik San. ve Tic. Ltd. Şti.,8941488595,08.05.2025,Hidrolik Yağ Sınıf 13,"20,00",LT,"11,53",USD,"32,0826","230,60","276,72",operator3,Teslim Edildi
+4500010602.0,01,Uyd Poyraz Elektrik San. ve Tic. Ltd. Şti.,8941488595,08.05.2025,Eldiven Nitril No 12,"50,00",PAKET,"111,70",USD,"32,0826","5.585,00","6.702,00",operator3,Teslim Edildi
+4500010609.0,02,Uyd Özgür Lojistik San. ve Tic. Ltd. Şti.,2168275216,03.04.2024,Kaynak Teli 4 mm,"144,326",KG,"11,27",TRY,"1,0000","1.626,55","1.642,82",kullanici2,Teslim Edildi
+4500010609.0,02,Uyd Özgür Lojistik San. ve Tic. Ltd. Şti.,2168275216,03.04.2024,Hidrolik Yağ Sınıf 2,"65,416",LT,"395,22",TRY,"1,0000","25.853,71","31.024,45",yonetici,Bekleniyor
+4500010609.0,02,Uyd Özgür Lojistik San. ve Tic. Ltd. Şti.,2168275216,03.04.2024,Eldiven Nitril No 12,"3,00",PAKET,"32,93",TRY,"1,0000","98,79","108,67",sistem,Bekleniyor
+4500010609.0,02,Uyd Özgür Lojistik San. ve Tic. Ltd. Şti.,2168275216,03.04.2024,Eldiven Nitril No 13,"36,00",PAKET,"41,24",TRY,"1,0000","1.484,64","1.499,49",kullanici2,Bekleniyor
+4500010616.0,02,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,21.08.2024,Boya Astar Tip 24,"500,00",KG,"2,33",EUR,"35,3643","1.165,00","1.398,00",kullanici2,Teslim Edildi
+4500010616.0,02,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,21.08.2024,Temizlik Sıvısı 11,"600,00",LT,"927,73",EUR,"35,3643","556.638,00","667.965,60",yonetici,Teslim Edildi
+4500010616.0,02,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,21.08.2024,Cıvata M8x40,"1.500,00",ADET,"49,95",EUR,"35,3643","74.925,00","82.417,50",sistem,Kısmi Teslim
+4500010616.0,02,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,21.08.2024,Boya Astar Tip 6,"114,035",KG,"56,58",EUR,"35,3643","6.452,10","7.742,52",kullanici1,Bekleniyor
+4500010616.0,02,Uyd Yıldız Ambalaj Tic. A.Ş.,2447978914,21.08.2024,Somun M17,"30,00",ADET,"17,00",EUR,"35,3643","510,00","561,00",kullanici2,Kısmi Teslim
+4500010623.0,03,Uyd Özgür Metal Tic. A.Ş.,2047381240,26.07.2025,Filtre Kartuş 4,"10,00",ADET,"13,58",TRY,"1,0000","135,80","162,96",kullanici2,Teslim Edildi
+4500010623.0,03,Uyd Özgür Metal Tic. A.Ş.,2047381240,26.07.2025,Boya Astar Tip 7,"600,00",KG,"345,88",TRY,"1,0000","207.528,00","249.033,60",yonetici,Kısmi Teslim
+4500010630.0,01,Uyd Karan Metal Ltd. Şti.,6311732960,23.10.2024,"Kablo 3x2,5 mm","50,00",M,"105,14",TRY,"1,0000","5.257,00","6.308,40",yonetici,Teslim Edildi
+4500010630.0,01,Uyd Karan Metal Ltd. Şti.,6311732960,23.10.2024,Eldiven Nitril No 15,"20,00",PAKET,"69,56",TRY,"1,0000","1.391,20","1.669,44",kullanici2,Teslim Edildi
+4500010630.0,01,Uyd Karan Metal Ltd. Şti.,6311732960,23.10.2024,Cıvata M26x40,"1,00",ADET,"135,99",TRY,"1,0000","135,99","163,19",sistem,Teslim Edildi
+4500010630.0,01,Uyd Karan Metal Ltd. Şti.,6311732960,23.10.2024,Somun M17,"200,00",ADET,"4,30",TRY,"1,0000","860,00","946,00",operator3,Teslim Edildi
+4500010630.0,01,Uyd Karan Metal Ltd. Şti.,6311732960,23.10.2024,Eldiven Nitril No 11,"72,00",PAKET,"6,50",TRY,"1,0000","468,00","472,68",yonetici,Teslim Edildi
+4500010630.0,01,Uyd Karan Metal Ltd. Şti.,6311732960,23.10.2024,Conta Seti 19,"1,00",SET,"81,57",TRY,"1,0000","81,57","97,88",yonetici,Teslim Edildi
+4500010637.0,03,Uyd Çınar Teknik Tic. A.Ş.,3747662993,20.01.2024,Hidrolik Yağ Sınıf 5,"2,00",LT,"49,87",USD,"35,3819","99,74","109,71",yonetici,Teslim Edildi
+4500010644.0,02,Uyd Yıldız Plastik A.Ş.,2152738065,30.01.2025,Temizlik Sıvısı 4,"137,342",LT,"72,34",TRY,"1,0000","9.935,32","11.922,38",yonetici,Kısmi Teslim
+4500010644.0,02,Uyd Yıldız Plastik A.Ş.,2152738065,30.01.2025,Temizlik Sıvısı 30,"70,888",LT,"15,87",TRY,"1,0000","1.124,99","1.349,99",kullanici2,Kısmi Teslim
+4500010644.0,02,Uyd Yıldız Plastik A.Ş.,2152738065,30.01.2025,Filtre Kartuş 21,"4,00",ADET,"172,83",TRY,"1,0000","691,32","829,58",operator3,Kısmi Teslim
+4500010644.0,02,Uyd Yıldız Plastik A.Ş.,2152738065,30.01.2025,Boya Astar Tip 6,"78,735",KG,"14,60",TRY,"1,0000","1.149,53","1.264,48",yonetici,Teslim Edildi
+4500010644.0,02,Uyd Yıldız Plastik A.Ş.,2152738065,30.01.2025,Eldiven Nitril No 23,"20,00",PAKET,"312,49",TRY,"1,0000","6.249,80","7.499,76",operator3,Kısmi Teslim
+4500010651.0,01,Uyd Çınar Teknik Tic. A.Ş.,3747662993,13.02.2024,Karton Koli No 19,"500,00",ADET,"8,18",TRY,"1,0000","4.090,00","4.908,00",operator3,Kısmi Teslim
+4500010658.0,03,Uyd Ilgaz Teknik Tic. A.Ş.,10332245314,10.04.2024,Temizlik Sıvısı 13,"20,028",LT,"27,65",TRY,"1,0000","553,77","559,31",yonetici,Kısmi Teslim
+4500010658.0,03,Uyd Ilgaz Teknik Tic. A.Ş.,10332245314,10.04.2024,Filtre Kartuş 20,"10,00",ADET,"30,17",TRY,"1,0000","301,70","304,72",operator3,Kısmi Teslim
+4500010665.0,03,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,12.01.2025,Temizlik Sıvısı 4,"145,321",LT,"45,00",TRY,"1,0000","6.539,44","7.847,33",operator3,Teslim Edildi
+4500010665.0,03,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,12.01.2025,Somun M17,"10,00",ADET,"22,05",TRY,"1,0000","220,50","264,60",kullanici1,Teslim Edildi
+4500010665.0,03,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,12.01.2025,Eldiven Nitril No 23,"2,00",PAKET,"34,82",TRY,"1,0000","69,64","83,57",kullanici2,Teslim Edildi
+4500010665.0,03,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,12.01.2025,Boya Astar Tip 17,"153,438",KG,"17,59",TRY,"1,0000","2.698,97","2.968,87",yonetici,Teslim Edildi
+4500010665.0,03,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,12.01.2025,Eldiven Nitril No 17,"36,00",PAKET,"6,48",TRY,"1,0000","233,28","256,61",kullanici2,Bekleniyor
+4500010665.0,03,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,12.01.2025,Cıvata M20x40,"50,00",ADET,"44,00",TRY,"1,0000","2.200,00","2.420,00",kullanici2,Kısmi Teslim
+4500010672.0,02,Uyd Kaya Makina Ltd. Şti.,5329261262,27.01.2024,Kaynak Teli 28 mm,"40,00",KG,"7,09",TRY,"1,0000","283,60","311,96",sistem,Kısmi Teslim
+4500010672.0,02,Uyd Kaya Makina Ltd. Şti.,5329261262,27.01.2024,Eldiven Nitril No 4,"24,00",PAKET,"74,53",TRY,"1,0000","1.788,72","1.806,61",kullanici1,Bekleniyor
+4500010672.0,02,Uyd Kaya Makina Ltd. Şti.,5329261262,27.01.2024,Temizlik Sıvısı 4,"20,00",LT,"27,02",TRY,"1,0000","540,40","545,80",kullanici2,Teslim Edildi
+4500010672.0,02,Uyd Kaya Makina Ltd. Şti.,5329261262,27.01.2024,Kaynak Teli 30 mm,"84,291",KG,"22,63",TRY,"1,0000","1.907,51","2.289,01",sistem,Teslim Edildi
+4500010672.0,02,Uyd Kaya Makina Ltd. Şti.,5329261262,27.01.2024,Boya Astar Tip 28,"90,633",KG,"250,00",TRY,"1,0000","22.658,25","22.884,83",operator3,Teslim Edildi
+4500010672.0,02,Uyd Kaya Makina Ltd. Şti.,5329261262,27.01.2024,Rulman 6205,"500,00",ADET,"1,82",TRY,"1,0000","910,00","1.001,00",operator3,Teslim Edildi
+4500010679.0,01,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,13.07.2024,Hidrolik Yağ Sınıf 12,"150,00",LT,"28,28",TRY,"1,0000","4.242,00","4.666,20",kullanici2,Bekleniyor
+4500010679.0,01,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,13.07.2024,Boya Astar Tip 27,"30,418",KG,"34,83",TRY,"1,0000","1.059,46","1.271,35",kullanici2,Teslim Edildi
+4500010679.0,01,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,13.07.2024,Boya Astar Tip 7,"62,261",KG,"6,90",TRY,"1,0000","429,60","515,52",yonetici,Kısmi Teslim
+4500010679.0,01,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,13.07.2024,Cıvata M23x40,"24,00",ADET,"94,49",TRY,"1,0000","2.267,76","2.721,31",operator3,Teslim Edildi
+4500010679.0,01,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,13.07.2024,Filtre Kartuş 25,"1,00",ADET,"12,87",TRY,"1,0000","12,87","15,44",yonetici,Teslim Edildi
+4500010679.0,01,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,13.07.2024,Karton Koli No 12,"24,00",ADET,"125,89",TRY,"1,0000","3.021,36","3.051,57",kullanici2,Kısmi Teslim
+4500010686.0,02,Uyd Özgür Plastik San. ve Tic. Ltd. Şti.,84965771366,15.02.2025,Eldiven Nitril No 11,"36,00",PAKET,"100,41",TRY,"1,0000","3.614,76","4.337,71",kullanici2,Kısmi Teslim
+4500010686.0,02,Uyd Özgür Plastik San. ve Tic. Ltd. Şti.,84965771366,15.02.2025,Temizlik Sıvısı 24,"50,00",LT,"3,07",TRY,"1,0000","153,50","184,20",yonetici,Kısmi Teslim
+4500010686.0,02,Uyd Özgür Plastik San. ve Tic. Ltd. Şti.,84965771366,15.02.2025,Temizlik Sıvısı 13,"72,00",LT,"194,12",TRY,"1,0000","13.976,64","16.771,97",operator3,Kısmi Teslim
+4500010686.0,02,Uyd Özgür Plastik San. ve Tic. Ltd. Şti.,84965771366,15.02.2025,Somun M17,"300,00",ADET,"14,83",TRY,"1,0000","4.449,00","5.338,80",kullanici2,Teslim Edildi
+4500010686.0,02,Uyd Özgür Plastik San. ve Tic. Ltd. Şti.,84965771366,15.02.2025,Boya Astar Tip 27,"145,147",KG,"111,97",TRY,"1,0000","16.252,11","19.502,53",sistem,Teslim Edildi
+4500010693.0,01,Uyd Özgür Plastik San. ve Tic. Ltd. Şti.,84965771366,26.03.2024,Boya Astar Tip 8,"100,00",KG,"394,00",TRY,"1,0000","39.400,00","43.340,00",kullanici2,Kısmi Teslim
+4500010693.0,01,Uyd Özgür Plastik San. ve Tic. Ltd. Şti.,84965771366,26.03.2024,Cıvata M2x40,"100,00",ADET,"100,11",TRY,"1,0000","10.011,00","12.013,20",sistem,Teslim Edildi
+4500010693.0,01,Uyd Özgür Plastik San. ve Tic. Ltd. Şti.,84965771366,26.03.2024,Cıvata M27x40,"6,00",ADET,"65,52",TRY,"1,0000","393,12","471,74",sistem,Bekleniyor
+4500010700.0,02,Uyd Deniz Yapı Ltd. Şti.,39139078550,06.11.2024,Filtre Kartuş 4,"100,00",ADET,"198,58",TRY,"1,0000","19.858,00","23.829,60",sistem,Kısmi Teslim
+4500010707.0,01,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,05.05.2025,Boya Astar Tip 8,"36,783",KG,"18,99",TRY,"1,0000","698,51","838,21",operator3,Kısmi Teslim
+4500010707.0,01,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,05.05.2025,"Kablo 3x24,5 mm","40,00",M,"5,00",TRY,"1,0000","200,00","220,00",sistem,Kısmi Teslim
+4500010707.0,01,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,05.05.2025,Boya Astar Tip 24,"240,429",KG,"13,66",TRY,"1,0000","3.284,26","3.612,69",kullanici1,Kısmi Teslim
+4500010707.0,01,Uyd Atlas Lojistik Tic. A.Ş.,64061358968,05.05.2025,Cıvata M23x40,"50,00",ADET,"87,82",TRY,"1,0000","4.391,00","5.269,20",sistem,Kısmi Teslim
+4500010714.0,03,Uyd Sefa Ambalaj San. ve Tic. Ltd. Şti.,40345116554,05.03.2025,Hidrolik Yağ Sınıf 2,"2,00",LT,"13,67",EUR,"37,3799","27,34","27,61",kullanici1,Teslim Edildi
+4500010714.0,03,Uyd Sefa Ambalaj San. ve Tic. Ltd. Şti.,40345116554,05.03.2025,Cıvata M9x40,"1.000,00",ADET,"298,25",EUR,"37,3799","298.250,00","357.900,00",operator3,Teslim Edildi
+4500010714.0,03,Uyd Sefa Ambalaj San. ve Tic. Ltd. Şti.,40345116554,05.03.2025,Conta Seti 22,"12,00",SET,"31,33",EUR,"37,3799","375,96","451,15",kullanici1,Teslim Edildi
+4500010714.0,03,Uyd Sefa Ambalaj San. ve Tic. Ltd. Şti.,40345116554,05.03.2025,"Kablo 3x19,5 mm","400,00",M,"23,00",EUR,"37,3799","9.200,00","11.040,00",kullanici2,Teslim Edildi
+4500010721.0,02,Uyd Pınar Yapı A.Ş.,9857229690,18.10.2024,Boya Astar Tip 24,"20,00",KG,"27,17",TRY,"1,0000","543,40","652,08",kullanici1,Teslim Edildi
+4500010728.0,03,Uyd Kaya Kimya Ltd. Şti.,6728414244,25.10.2024,Temizlik Sıvısı 15,"6,00",LT,"136,28",TRY,"1,0000","817,68","981,22",operator3,Kısmi Teslim
+4500010728.0,03,Uyd Kaya Kimya Ltd. Şti.,6728414244,25.10.2024,Karton Koli No 20,"40,00",ADET,"18,95",TRY,"1,0000","758,00","833,80",yonetici,Teslim Edildi
+4500010735.0,01,Uyd Özgür Metal Tic. A.Ş.,3471406946,17.11.2024,Rulman 6223,"600,00",ADET,"133,89",TRY,"1,0000","80.334,00","96.400,80",operator3,Teslim Edildi
+4500010735.0,01,Uyd Özgür Metal Tic. A.Ş.,3471406946,17.11.2024,Hidrolik Yağ Sınıf 10,"500,00",LT,"250,90",TRY,"1,0000","125.450,00","137.995,00",sistem,Teslim Edildi
+4500010735.0,01,Uyd Özgür Metal Tic. A.Ş.,3471406946,17.11.2024,Rulman 6228,"24,00",ADET,"10,65",TRY,"1,0000","255,60","258,16",operator3,Kısmi Teslim
+4500010742.0,03,Uyd Güneş Ambalaj San. ve Tic. Ltd. Şti.,9566254651,31.07.2024,Temizlik Sıvısı 12,"100,00",LT,"3,88",TRY,"1,0000","388,00","465,60",sistem,Kısmi Teslim
+4500010749.0,02,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,24.12.2024,Boya Astar Tip 28,"50,00",KG,"33,66",TRY,"1,0000","1.683,00","1.851,30",sistem,Bekleniyor
+4500010749.0,02,Uyd Güneş Kimya San. ve Tic. Ltd. Şti.,8145421248,24.12.2024,Hidrolik Yağ Sınıf 18,"15,00",LT,"61,60",TRY,"1,0000","924,00","1.108,80",operator3,Teslim Edildi
+4500010756.0,03,Uyd Ormanlı Ambalaj Ltd. Şti.,2472292622,23.01.2024,"Kablo 3x2,5 mm","600,00",M,"31,70",TRY,"1,0000","19.020,00","19.210,20",operator3,Bekleniyor
+4500010763.0,03,Uyd Yıldız Ambalaj Ltd. Şti.,47567334346,09.12.2024,"Kablo 3x2,5 mm","400,00",M,"21,26",USD,"31,6548","8.504,00","10.204,80",operator3,Teslim Edildi
+4500010770.0,01,Uyd Özgür Elektrik San. ve Tic. Ltd. Şti.,5228173161,07.01.2025,Filtre Kartuş 23,"100,00",ADET,"111,00",TRY,"1,0000","11.100,00","13.320,00",yonetici,Teslim Edildi
+4500010770.0,01,Uyd Özgür Elektrik San. ve Tic. Ltd. Şti.,5228173161,07.01.2025,Filtre Kartuş 21,"15,00",ADET,"9,93",TRY,"1,0000","148,95","178,74",sistem,Teslim Edildi
+4500010770.0,01,Uyd Özgür Elektrik San. ve Tic. Ltd. Şti.,5228173161,07.01.2025,Hidrolik Yağ Sınıf 12,"200,00",LT,"12,44",TRY,"1,0000","2.488,00","2.512,88",yonetici,Kısmi Teslim
+4500010770.0,01,Uyd Özgür Elektrik San. ve Tic. Ltd. Şti.,5228173161,07.01.2025,Karton Koli No 4,"72,00",ADET,"6,63",TRY,"1,0000","477,36","482,13",kullanici1,Teslim Edildi
+4500010770.0,01,Uyd Özgür Elektrik San. ve Tic. Ltd. Şti.,5228173161,07.01.2025,Karton Koli No 2,"72,00",ADET,"2,88",TRY,"1,0000","207,36","248,83",yonetici,Bekleniyor
+4500010770.0,01,Uyd Özgür Elektrik San. ve Tic. Ltd. Şti.,5228173161,07.01.2025,Conta Seti 14,"100,00",SET,"133,74",TRY,"1,0000","13.374,00","13.507,74",sistem,Teslim Edildi
+4500010777.0,03,Uyd Çınar Kimya Tic. A.Ş.,2040560868,04.03.2025,Karton Koli No 2,"750,00",ADET,"69,49",EUR,"37,0987","52.117,50","62.541,00",kullanici2,Teslim Edildi
+4500010777.0,03,Uyd Çınar Kimya Tic. A.Ş.,2040560868,04.03.2025,Temizlik Sıvısı 30,"15,00",LT,"169,00",EUR,"37,0987","2.535,00","2.788,50",yonetici,Teslim Edildi
+4500010784.0,02,Uyd Ormanlı Metal A.Ş.,4224754011,05.05.2024,Temizlik Sıvısı 8,"10,00",LT,"17,01",TRY,"1,0000","170,10","204,12",kullanici1,Bekleniyor
+4500010784.0,02,Uyd Ormanlı Metal A.Ş.,4224754011,05.05.2024,Filtre Kartuş 20,"60,00",ADET,"210,06",TRY,"1,0000","12.603,60","12.729,64",kullanici2,Kısmi Teslim
+4500010784.0,02,Uyd Ormanlı Metal A.Ş.,4224754011,05.05.2024,Eldiven Nitril No 23,"250,00",PAKET,"25,74",TRY,"1,0000","6.435,00","7.722,00",yonetici,Teslim Edildi
+4500010784.0,02,Uyd Ormanlı Metal A.Ş.,4224754011,05.05.2024,Rulman 6227,"15,00",ADET,"98,20",TRY,"1,0000","1.473,00","1.767,60",kullanici2,Kısmi Teslim
+4500010784.0,02,Uyd Ormanlı Metal A.Ş.,4224754011,05.05.2024,Rulman 6223,"150,00",ADET,"30,43",TRY,"1,0000","4.564,50","5.477,40",kullanici1,Teslim Edildi
+4500010784.0,02,Uyd Ormanlı Metal A.Ş.,4224754011,05.05.2024,Boya Astar Tip 6,"3,00",KG,"19,33",TRY,"1,0000","57,99","63,79",kullanici1,Kısmi Teslim
+4500010791.0,03,Uyd Özgür Kimya Ltd. Şti.,96039547654,06.02.2024,Kaynak Teli 17 mm,"55,222",KG,"288,32",TRY,"1,0000","15.921,61","17.513,77",sistem,Bekleniyor
+4500010798.0,01,Uyd Güneş Metal Ltd. Şti.,2931375859,08.01.2024,Hidrolik Yağ Sınıf 16,"233,691",LT,"7,95",EUR,"35,7061","1.857,84","2.043,62",kullanici1,Teslim Edildi
+4500010798.0,01,Uyd Güneş Metal Ltd. Şti.,2931375859,08.01.2024,Temizlik Sıvısı 21,"1.500,00",LT,"21,75",EUR,"35,7061","32.625,00","39.150,00",kullanici1,Bekleniyor
+4500010805.0,03,Uyd Güneş Metal Ltd. Şti.,2931375859,19.04.2024,Rulman 6205,"15,00",ADET,"11,33",USD,"33,7651","169,95","203,94",yonetici,Teslim Edildi
+4500010805.0,03,Uyd Güneş Metal Ltd. Şti.,2931375859,19.04.2024,Karton Koli No 24,"40,00",ADET,"121,06",USD,"33,7651","4.842,40","5.326,64",sistem,Teslim Edildi
+4500010805.0,03,Uyd Güneş Metal Ltd. Şti.,2931375859,19.04.2024,Temizlik Sıvısı 8,"20,00",LT,"204,95",USD,"33,7651","4.099,00","4.918,80",sistem,Kısmi Teslim
+4500010805.0,03,Uyd Güneş Metal Ltd. Şti.,2931375859,19.04.2024,Karton Koli No 30,"100,00",ADET,"40,04",USD,"33,7651","4.004,00","4.804,80",yonetici,Teslim Edildi
+4500010805.0,03,Uyd Güneş Metal Ltd. Şti.,2931375859,19.04.2024,Cıvata M26x40,"40,00",ADET,"9,37",USD,"33,7651","374,80","378,55",operator3,Teslim Edildi
+4500010812.0,03,Uyd Pınar Hırdavat A.Ş.,5762205196,03.07.2025,Karton Koli No 20,"3,00",ADET,"12,12",TRY,"1,0000","36,36","43,63",kullanici2,Bekleniyor
+4500010812.0,03,Uyd Pınar Hırdavat A.Ş.,5762205196,03.07.2025,Eldiven Nitril No 11,"250,00",PAKET,"3,47",TRY,"1,0000","867,50","1.041,00",kullanici2,Bekleniyor
+4500010812.0,03,Uyd Pınar Hırdavat A.Ş.,5762205196,03.07.2025,Somun M17,"400,00",ADET,"21,00",TRY,"1,0000","8.400,00","10.080,00",sistem,Teslim Edildi
+4500010819.0,03,Uyd Özgür Kimya Ltd. Şti.,96039547654,14.05.2024,Cıvata M26x40,"50,00",ADET,"14,30",TRY,"1,0000","715,00","786,50",operator3,Teslim Edildi
+4500010826.0,02,Uyd Pınar Yapı A.Ş.,0784547481,23.01.2025,Cıvata M18x40,"9,00",ADET,"56,99",USD,"35,1250","512,91","518,04",kullanici1,Teslim Edildi

@@ -1,0 +1,28 @@
+{
+ "dosya": "logo_siparis.xlsx",
+ "veri_turu": "orders",
+ "satir": 800,
+ "esleme": {
+  "company_code": "Firma Kodu",
+  "order_no": "Sipariş No",
+  "order_date": "Sipariş Tarihi",
+  "request_date": "Talep Tarihi",
+  "supplier_code": "Cari Hesap Kodu",
+  "supplier_name": "Cari Hesap Ünvanı",
+  "supplier_vkn": "Vergi No",
+  "product_code": "Malzeme Kodu",
+  "product_name": "Malzeme Açıklaması",
+  "quantity": "Miktar",
+  "unit": "Birim",
+  "unit_price": "Birim Fiyat",
+  "currency": "Döviz",
+  "exchange_rate": "Kur",
+  "amount_excl_tax": "Tutar",
+  "amount_incl_tax": "KDV Dahil Tutar",
+  "received_qty": "Gelen Miktar",
+  "delivery_status": "Teslim Durumu",
+  "invoice_status": "Fatura Durumu",
+  "invoice_date": "Fatura Tarihi",
+  "depo": "Ambar"
+ }
+}

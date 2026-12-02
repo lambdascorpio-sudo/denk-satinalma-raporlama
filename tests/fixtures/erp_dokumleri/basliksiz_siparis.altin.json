@@ -1,0 +1,32 @@
+{
+ "dosya": "basliksiz_siparis.csv",
+ "veri_turu": "orders",
+ "satir": 250,
+ "esleme": {
+  "order_no": "Sütun 1",
+  "approval_date": "Sütun 2",
+  "supplier_name": "Sütun 3",
+  "supplier_vkn": "Sütun 4",
+  "product_code": "Sütun 5",
+  "product_name": "Sütun 6",
+  "quantity": "Sütun 7",
+  "unit": "Sütun 8",
+  "unit_price": "Sütun 9",
+  "currency": "Sütun 10",
+  "amount_excl_tax": "Sütun 11"
+ },
+ "basliksiz": true,
+ "ilk_satir": [
+  "4500010007",
+  "16.07.2025",
+  "Uyd Ada Makina San. ve Tic. Ltd. Şti.",
+  "2630276167",
+  "MLZ-10137",
+  "Conta Seti 5",
+  "100,00",
+  "SET",
+  "11,84",
+  "TRY",
+  "1.184,00"
+ ]
+}
